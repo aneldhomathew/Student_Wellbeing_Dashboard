@@ -1,0 +1,3745 @@
+week_start,campus,complaint_type,case_count
+2023-12-04,Bannerghatta,Headache,15
+2023-12-04,Bannerghatta,Fatigue,7
+2023-12-04,Bannerghatta,Cold or fever,14
+2023-12-04,Bannerghatta,Digestive issues,6
+2023-12-04,Bannerghatta,Sports injury,7
+2023-12-04,Bannerghatta,Sleep-related concern,2
+2023-12-04,Bengaluru Central,Headache,50
+2023-12-04,Bengaluru Central,Fatigue,28
+2023-12-04,Bengaluru Central,Cold or fever,37
+2023-12-04,Bengaluru Central,Digestive issues,20
+2023-12-04,Bengaluru Central,Sports injury,17
+2023-12-04,Bengaluru Central,Sleep-related concern,31
+2023-12-04,Kengeri,Headache,28
+2023-12-04,Kengeri,Fatigue,15
+2023-12-04,Kengeri,Cold or fever,14
+2023-12-04,Kengeri,Digestive issues,14
+2023-12-04,Kengeri,Sports injury,9
+2023-12-04,Kengeri,Sleep-related concern,12
+2023-12-04,Yeshwanthpur,Headache,4
+2023-12-04,Yeshwanthpur,Fatigue,11
+2023-12-04,Yeshwanthpur,Cold or fever,5
+2023-12-04,Yeshwanthpur,Digestive issues,2
+2023-12-04,Yeshwanthpur,Sports injury,3
+2023-12-04,Yeshwanthpur,Sleep-related concern,4
+2023-12-11,Bannerghatta,Headache,16
+2023-12-11,Bannerghatta,Fatigue,7
+2023-12-11,Bannerghatta,Cold or fever,6
+2023-12-11,Bannerghatta,Digestive issues,5
+2023-12-11,Bannerghatta,Sports injury,3
+2023-12-11,Bannerghatta,Sleep-related concern,4
+2023-12-11,Bengaluru Central,Headache,47
+2023-12-11,Bengaluru Central,Fatigue,25
+2023-12-11,Bengaluru Central,Cold or fever,37
+2023-12-11,Bengaluru Central,Digestive issues,15
+2023-12-11,Bengaluru Central,Sports injury,19
+2023-12-11,Bengaluru Central,Sleep-related concern,22
+2023-12-11,Kengeri,Headache,20
+2023-12-11,Kengeri,Fatigue,23
+2023-12-11,Kengeri,Cold or fever,23
+2023-12-11,Kengeri,Digestive issues,9
+2023-12-11,Kengeri,Sports injury,12
+2023-12-11,Kengeri,Sleep-related concern,19
+2023-12-11,Yeshwanthpur,Headache,6
+2023-12-11,Yeshwanthpur,Fatigue,7
+2023-12-11,Yeshwanthpur,Cold or fever,6
+2023-12-11,Yeshwanthpur,Digestive issues,2
+2023-12-11,Yeshwanthpur,Sports injury,3
+2023-12-11,Yeshwanthpur,Sleep-related concern,5
+2023-12-18,Bannerghatta,Headache,7
+2023-12-18,Bannerghatta,Fatigue,8
+2023-12-18,Bannerghatta,Cold or fever,8
+2023-12-18,Bannerghatta,Digestive issues,6
+2023-12-18,Bannerghatta,Sports injury,8
+2023-12-18,Bannerghatta,Sleep-related concern,7
+2023-12-18,Bengaluru Central,Headache,34
+2023-12-18,Bengaluru Central,Fatigue,26
+2023-12-18,Bengaluru Central,Cold or fever,28
+2023-12-18,Bengaluru Central,Digestive issues,24
+2023-12-18,Bengaluru Central,Sports injury,12
+2023-12-18,Bengaluru Central,Sleep-related concern,27
+2023-12-18,Kengeri,Headache,21
+2023-12-18,Kengeri,Fatigue,23
+2023-12-18,Kengeri,Cold or fever,17
+2023-12-18,Kengeri,Digestive issues,13
+2023-12-18,Kengeri,Sports injury,7
+2023-12-18,Kengeri,Sleep-related concern,12
+2023-12-18,Yeshwanthpur,Headache,9
+2023-12-18,Yeshwanthpur,Fatigue,8
+2023-12-18,Yeshwanthpur,Cold or fever,5
+2023-12-18,Yeshwanthpur,Digestive issues,8
+2023-12-18,Yeshwanthpur,Sports injury,3
+2023-12-18,Yeshwanthpur,Sleep-related concern,7
+2023-12-25,Bannerghatta,Headache,9
+2023-12-25,Bannerghatta,Fatigue,3
+2023-12-25,Bannerghatta,Cold or fever,8
+2023-12-25,Bannerghatta,Digestive issues,4
+2023-12-25,Bannerghatta,Sports injury,6
+2023-12-25,Bannerghatta,Sleep-related concern,4
+2023-12-25,Bengaluru Central,Headache,48
+2023-12-25,Bengaluru Central,Fatigue,38
+2023-12-25,Bengaluru Central,Cold or fever,35
+2023-12-25,Bengaluru Central,Digestive issues,16
+2023-12-25,Bengaluru Central,Sports injury,17
+2023-12-25,Bengaluru Central,Sleep-related concern,25
+2023-12-25,Kengeri,Headache,19
+2023-12-25,Kengeri,Fatigue,22
+2023-12-25,Kengeri,Cold or fever,18
+2023-12-25,Kengeri,Digestive issues,8
+2023-12-25,Kengeri,Sports injury,15
+2023-12-25,Kengeri,Sleep-related concern,6
+2023-12-25,Yeshwanthpur,Headache,9
+2023-12-25,Yeshwanthpur,Fatigue,6
+2023-12-25,Yeshwanthpur,Cold or fever,9
+2023-12-25,Yeshwanthpur,Digestive issues,3
+2023-12-25,Yeshwanthpur,Sports injury,4
+2023-12-25,Yeshwanthpur,Sleep-related concern,4
+2024-01-01,Bannerghatta,Headache,8
+2024-01-01,Bannerghatta,Fatigue,7
+2024-01-01,Bannerghatta,Cold or fever,6
+2024-01-01,Bannerghatta,Digestive issues,2
+2024-01-01,Bannerghatta,Sports injury,5
+2024-01-01,Bannerghatta,Sleep-related concern,10
+2024-01-01,Bengaluru Central,Headache,39
+2024-01-01,Bengaluru Central,Fatigue,36
+2024-01-01,Bengaluru Central,Cold or fever,35
+2024-01-01,Bengaluru Central,Digestive issues,26
+2024-01-01,Bengaluru Central,Sports injury,15
+2024-01-01,Bengaluru Central,Sleep-related concern,34
+2024-01-01,Kengeri,Headache,19
+2024-01-01,Kengeri,Fatigue,14
+2024-01-01,Kengeri,Cold or fever,14
+2024-01-01,Kengeri,Digestive issues,7
+2024-01-01,Kengeri,Sports injury,9
+2024-01-01,Kengeri,Sleep-related concern,18
+2024-01-01,Yeshwanthpur,Headache,2
+2024-01-01,Yeshwanthpur,Fatigue,4
+2024-01-01,Yeshwanthpur,Cold or fever,4
+2024-01-01,Yeshwanthpur,Digestive issues,3
+2024-01-01,Yeshwanthpur,Sports injury,2
+2024-01-01,Yeshwanthpur,Sleep-related concern,3
+2024-01-08,Bannerghatta,Headache,8
+2024-01-08,Bannerghatta,Fatigue,7
+2024-01-08,Bannerghatta,Cold or fever,10
+2024-01-08,Bannerghatta,Digestive issues,6
+2024-01-08,Bannerghatta,Sports injury,3
+2024-01-08,Bannerghatta,Sleep-related concern,6
+2024-01-08,Bengaluru Central,Headache,38
+2024-01-08,Bengaluru Central,Fatigue,40
+2024-01-08,Bengaluru Central,Cold or fever,36
+2024-01-08,Bengaluru Central,Digestive issues,20
+2024-01-08,Bengaluru Central,Sports injury,12
+2024-01-08,Bengaluru Central,Sleep-related concern,24
+2024-01-08,Kengeri,Headache,23
+2024-01-08,Kengeri,Fatigue,26
+2024-01-08,Kengeri,Cold or fever,23
+2024-01-08,Kengeri,Digestive issues,14
+2024-01-08,Kengeri,Sports injury,13
+2024-01-08,Kengeri,Sleep-related concern,16
+2024-01-08,Yeshwanthpur,Headache,3
+2024-01-08,Yeshwanthpur,Fatigue,3
+2024-01-08,Yeshwanthpur,Cold or fever,4
+2024-01-08,Yeshwanthpur,Digestive issues,3
+2024-01-08,Yeshwanthpur,Sports injury,2
+2024-01-08,Yeshwanthpur,Sleep-related concern,3
+2024-01-15,Bannerghatta,Headache,9
+2024-01-15,Bannerghatta,Fatigue,11
+2024-01-15,Bannerghatta,Cold or fever,7
+2024-01-15,Bannerghatta,Digestive issues,9
+2024-01-15,Bannerghatta,Sports injury,4
+2024-01-15,Bannerghatta,Sleep-related concern,7
+2024-01-15,Bengaluru Central,Headache,48
+2024-01-15,Bengaluru Central,Fatigue,47
+2024-01-15,Bengaluru Central,Cold or fever,33
+2024-01-15,Bengaluru Central,Digestive issues,24
+2024-01-15,Bengaluru Central,Sports injury,19
+2024-01-15,Bengaluru Central,Sleep-related concern,31
+2024-01-15,Kengeri,Headache,23
+2024-01-15,Kengeri,Fatigue,15
+2024-01-15,Kengeri,Cold or fever,14
+2024-01-15,Kengeri,Digestive issues,11
+2024-01-15,Kengeri,Sports injury,15
+2024-01-15,Kengeri,Sleep-related concern,13
+2024-01-15,Yeshwanthpur,Headache,8
+2024-01-15,Yeshwanthpur,Fatigue,3
+2024-01-15,Yeshwanthpur,Cold or fever,3
+2024-01-15,Yeshwanthpur,Digestive issues,1
+2024-01-15,Yeshwanthpur,Sports injury,2
+2024-01-15,Yeshwanthpur,Sleep-related concern,2
+2024-01-22,Bannerghatta,Headache,11
+2024-01-22,Bannerghatta,Fatigue,7
+2024-01-22,Bannerghatta,Cold or fever,11
+2024-01-22,Bannerghatta,Digestive issues,5
+2024-01-22,Bannerghatta,Sports injury,3
+2024-01-22,Bannerghatta,Sleep-related concern,7
+2024-01-22,Bengaluru Central,Headache,30
+2024-01-22,Bengaluru Central,Fatigue,37
+2024-01-22,Bengaluru Central,Cold or fever,29
+2024-01-22,Bengaluru Central,Digestive issues,22
+2024-01-22,Bengaluru Central,Sports injury,17
+2024-01-22,Bengaluru Central,Sleep-related concern,21
+2024-01-22,Kengeri,Headache,17
+2024-01-22,Kengeri,Fatigue,13
+2024-01-22,Kengeri,Cold or fever,11
+2024-01-22,Kengeri,Digestive issues,11
+2024-01-22,Kengeri,Sports injury,11
+2024-01-22,Kengeri,Sleep-related concern,7
+2024-01-22,Yeshwanthpur,Headache,4
+2024-01-22,Yeshwanthpur,Fatigue,5
+2024-01-22,Yeshwanthpur,Cold or fever,7
+2024-01-22,Yeshwanthpur,Digestive issues,6
+2024-01-22,Yeshwanthpur,Sports injury,2
+2024-01-22,Yeshwanthpur,Sleep-related concern,4
+2024-01-29,Bannerghatta,Headache,15
+2024-01-29,Bannerghatta,Fatigue,8
+2024-01-29,Bannerghatta,Cold or fever,6
+2024-01-29,Bannerghatta,Digestive issues,3
+2024-01-29,Bannerghatta,Sports injury,4
+2024-01-29,Bannerghatta,Sleep-related concern,5
+2024-01-29,Bengaluru Central,Headache,40
+2024-01-29,Bengaluru Central,Fatigue,38
+2024-01-29,Bengaluru Central,Cold or fever,37
+2024-01-29,Bengaluru Central,Digestive issues,23
+2024-01-29,Bengaluru Central,Sports injury,17
+2024-01-29,Bengaluru Central,Sleep-related concern,30
+2024-01-29,Kengeri,Headache,20
+2024-01-29,Kengeri,Fatigue,24
+2024-01-29,Kengeri,Cold or fever,13
+2024-01-29,Kengeri,Digestive issues,8
+2024-01-29,Kengeri,Sports injury,4
+2024-01-29,Kengeri,Sleep-related concern,11
+2024-01-29,Yeshwanthpur,Headache,4
+2024-01-29,Yeshwanthpur,Fatigue,7
+2024-01-29,Yeshwanthpur,Cold or fever,2
+2024-01-29,Yeshwanthpur,Digestive issues,6
+2024-01-29,Yeshwanthpur,Sports injury,4
+2024-01-29,Yeshwanthpur,Sleep-related concern,8
+2024-02-05,Bannerghatta,Headache,12
+2024-02-05,Bannerghatta,Fatigue,8
+2024-02-05,Bannerghatta,Cold or fever,10
+2024-02-05,Bannerghatta,Digestive issues,5
+2024-02-05,Bannerghatta,Sports injury,5
+2024-02-05,Bannerghatta,Sleep-related concern,6
+2024-02-05,Bengaluru Central,Headache,50
+2024-02-05,Bengaluru Central,Fatigue,47
+2024-02-05,Bengaluru Central,Cold or fever,38
+2024-02-05,Bengaluru Central,Digestive issues,21
+2024-02-05,Bengaluru Central,Sports injury,19
+2024-02-05,Bengaluru Central,Sleep-related concern,27
+2024-02-05,Kengeri,Headache,22
+2024-02-05,Kengeri,Fatigue,24
+2024-02-05,Kengeri,Cold or fever,12
+2024-02-05,Kengeri,Digestive issues,11
+2024-02-05,Kengeri,Sports injury,6
+2024-02-05,Kengeri,Sleep-related concern,10
+2024-02-05,Yeshwanthpur,Headache,7
+2024-02-05,Yeshwanthpur,Fatigue,8
+2024-02-05,Yeshwanthpur,Cold or fever,7
+2024-02-05,Yeshwanthpur,Digestive issues,7
+2024-02-05,Yeshwanthpur,Sports injury,4
+2024-02-05,Yeshwanthpur,Sleep-related concern,6
+2024-02-12,Bannerghatta,Headache,11
+2024-02-12,Bannerghatta,Fatigue,8
+2024-02-12,Bannerghatta,Cold or fever,9
+2024-02-12,Bannerghatta,Digestive issues,4
+2024-02-12,Bannerghatta,Sports injury,7
+2024-02-12,Bannerghatta,Sleep-related concern,4
+2024-02-12,Bengaluru Central,Headache,39
+2024-02-12,Bengaluru Central,Fatigue,32
+2024-02-12,Bengaluru Central,Cold or fever,39
+2024-02-12,Bengaluru Central,Digestive issues,20
+2024-02-12,Bengaluru Central,Sports injury,20
+2024-02-12,Bengaluru Central,Sleep-related concern,21
+2024-02-12,Kengeri,Headache,20
+2024-02-12,Kengeri,Fatigue,15
+2024-02-12,Kengeri,Cold or fever,22
+2024-02-12,Kengeri,Digestive issues,15
+2024-02-12,Kengeri,Sports injury,10
+2024-02-12,Kengeri,Sleep-related concern,16
+2024-02-12,Yeshwanthpur,Headache,4
+2024-02-12,Yeshwanthpur,Fatigue,6
+2024-02-12,Yeshwanthpur,Cold or fever,5
+2024-02-12,Yeshwanthpur,Digestive issues,5
+2024-02-12,Yeshwanthpur,Sports injury,1
+2024-02-12,Yeshwanthpur,Sleep-related concern,2
+2024-02-19,Bannerghatta,Headache,7
+2024-02-19,Bannerghatta,Fatigue,15
+2024-02-19,Bannerghatta,Cold or fever,6
+2024-02-19,Bannerghatta,Digestive issues,5
+2024-02-19,Bannerghatta,Sports injury,4
+2024-02-19,Bannerghatta,Sleep-related concern,6
+2024-02-19,Bengaluru Central,Headache,47
+2024-02-19,Bengaluru Central,Fatigue,32
+2024-02-19,Bengaluru Central,Cold or fever,39
+2024-02-19,Bengaluru Central,Digestive issues,23
+2024-02-19,Bengaluru Central,Sports injury,18
+2024-02-19,Bengaluru Central,Sleep-related concern,29
+2024-02-19,Kengeri,Headache,25
+2024-02-19,Kengeri,Fatigue,6
+2024-02-19,Kengeri,Cold or fever,12
+2024-02-19,Kengeri,Digestive issues,17
+2024-02-19,Kengeri,Sports injury,10
+2024-02-19,Kengeri,Sleep-related concern,18
+2024-02-19,Yeshwanthpur,Headache,4
+2024-02-19,Yeshwanthpur,Fatigue,5
+2024-02-19,Yeshwanthpur,Cold or fever,2
+2024-02-19,Yeshwanthpur,Digestive issues,3
+2024-02-19,Yeshwanthpur,Sports injury,0
+2024-02-19,Yeshwanthpur,Sleep-related concern,6
+2024-02-26,Bannerghatta,Headache,11
+2024-02-26,Bannerghatta,Fatigue,3
+2024-02-26,Bannerghatta,Cold or fever,9
+2024-02-26,Bannerghatta,Digestive issues,6
+2024-02-26,Bannerghatta,Sports injury,2
+2024-02-26,Bannerghatta,Sleep-related concern,6
+2024-02-26,Bengaluru Central,Headache,42
+2024-02-26,Bengaluru Central,Fatigue,36
+2024-02-26,Bengaluru Central,Cold or fever,46
+2024-02-26,Bengaluru Central,Digestive issues,23
+2024-02-26,Bengaluru Central,Sports injury,9
+2024-02-26,Bengaluru Central,Sleep-related concern,28
+2024-02-26,Kengeri,Headache,21
+2024-02-26,Kengeri,Fatigue,20
+2024-02-26,Kengeri,Cold or fever,15
+2024-02-26,Kengeri,Digestive issues,15
+2024-02-26,Kengeri,Sports injury,17
+2024-02-26,Kengeri,Sleep-related concern,12
+2024-02-26,Yeshwanthpur,Headache,7
+2024-02-26,Yeshwanthpur,Fatigue,8
+2024-02-26,Yeshwanthpur,Cold or fever,10
+2024-02-26,Yeshwanthpur,Digestive issues,2
+2024-02-26,Yeshwanthpur,Sports injury,2
+2024-02-26,Yeshwanthpur,Sleep-related concern,3
+2024-03-04,Bannerghatta,Headache,13
+2024-03-04,Bannerghatta,Fatigue,7
+2024-03-04,Bannerghatta,Cold or fever,6
+2024-03-04,Bannerghatta,Digestive issues,3
+2024-03-04,Bannerghatta,Sports injury,2
+2024-03-04,Bannerghatta,Sleep-related concern,7
+2024-03-04,Bengaluru Central,Headache,37
+2024-03-04,Bengaluru Central,Fatigue,47
+2024-03-04,Bengaluru Central,Cold or fever,32
+2024-03-04,Bengaluru Central,Digestive issues,25
+2024-03-04,Bengaluru Central,Sports injury,28
+2024-03-04,Bengaluru Central,Sleep-related concern,19
+2024-03-04,Kengeri,Headache,19
+2024-03-04,Kengeri,Fatigue,19
+2024-03-04,Kengeri,Cold or fever,16
+2024-03-04,Kengeri,Digestive issues,14
+2024-03-04,Kengeri,Sports injury,9
+2024-03-04,Kengeri,Sleep-related concern,12
+2024-03-04,Yeshwanthpur,Headache,6
+2024-03-04,Yeshwanthpur,Fatigue,10
+2024-03-04,Yeshwanthpur,Cold or fever,3
+2024-03-04,Yeshwanthpur,Digestive issues,2
+2024-03-04,Yeshwanthpur,Sports injury,5
+2024-03-04,Yeshwanthpur,Sleep-related concern,6
+2024-03-11,Bannerghatta,Headache,11
+2024-03-11,Bannerghatta,Fatigue,8
+2024-03-11,Bannerghatta,Cold or fever,10
+2024-03-11,Bannerghatta,Digestive issues,5
+2024-03-11,Bannerghatta,Sports injury,8
+2024-03-11,Bannerghatta,Sleep-related concern,10
+2024-03-11,Bengaluru Central,Headache,34
+2024-03-11,Bengaluru Central,Fatigue,36
+2024-03-11,Bengaluru Central,Cold or fever,30
+2024-03-11,Bengaluru Central,Digestive issues,29
+2024-03-11,Bengaluru Central,Sports injury,15
+2024-03-11,Bengaluru Central,Sleep-related concern,22
+2024-03-11,Kengeri,Headache,21
+2024-03-11,Kengeri,Fatigue,22
+2024-03-11,Kengeri,Cold or fever,24
+2024-03-11,Kengeri,Digestive issues,18
+2024-03-11,Kengeri,Sports injury,10
+2024-03-11,Kengeri,Sleep-related concern,12
+2024-03-11,Yeshwanthpur,Headache,8
+2024-03-11,Yeshwanthpur,Fatigue,5
+2024-03-11,Yeshwanthpur,Cold or fever,4
+2024-03-11,Yeshwanthpur,Digestive issues,2
+2024-03-11,Yeshwanthpur,Sports injury,7
+2024-03-11,Yeshwanthpur,Sleep-related concern,4
+2024-03-18,Bannerghatta,Headache,13
+2024-03-18,Bannerghatta,Fatigue,12
+2024-03-18,Bannerghatta,Cold or fever,5
+2024-03-18,Bannerghatta,Digestive issues,6
+2024-03-18,Bannerghatta,Sports injury,3
+2024-03-18,Bannerghatta,Sleep-related concern,5
+2024-03-18,Bengaluru Central,Headache,40
+2024-03-18,Bengaluru Central,Fatigue,56
+2024-03-18,Bengaluru Central,Cold or fever,38
+2024-03-18,Bengaluru Central,Digestive issues,26
+2024-03-18,Bengaluru Central,Sports injury,31
+2024-03-18,Bengaluru Central,Sleep-related concern,49
+2024-03-18,Kengeri,Headache,23
+2024-03-18,Kengeri,Fatigue,32
+2024-03-18,Kengeri,Cold or fever,24
+2024-03-18,Kengeri,Digestive issues,18
+2024-03-18,Kengeri,Sports injury,16
+2024-03-18,Kengeri,Sleep-related concern,17
+2024-03-18,Yeshwanthpur,Headache,7
+2024-03-18,Yeshwanthpur,Fatigue,7
+2024-03-18,Yeshwanthpur,Cold or fever,4
+2024-03-18,Yeshwanthpur,Digestive issues,6
+2024-03-18,Yeshwanthpur,Sports injury,2
+2024-03-18,Yeshwanthpur,Sleep-related concern,6
+2024-03-25,Bannerghatta,Headache,19
+2024-03-25,Bannerghatta,Fatigue,12
+2024-03-25,Bannerghatta,Cold or fever,15
+2024-03-25,Bannerghatta,Digestive issues,5
+2024-03-25,Bannerghatta,Sports injury,8
+2024-03-25,Bannerghatta,Sleep-related concern,10
+2024-03-25,Bengaluru Central,Headache,39
+2024-03-25,Bengaluru Central,Fatigue,47
+2024-03-25,Bengaluru Central,Cold or fever,48
+2024-03-25,Bengaluru Central,Digestive issues,37
+2024-03-25,Bengaluru Central,Sports injury,22
+2024-03-25,Bengaluru Central,Sleep-related concern,54
+2024-03-25,Kengeri,Headache,18
+2024-03-25,Kengeri,Fatigue,28
+2024-03-25,Kengeri,Cold or fever,24
+2024-03-25,Kengeri,Digestive issues,18
+2024-03-25,Kengeri,Sports injury,15
+2024-03-25,Kengeri,Sleep-related concern,23
+2024-03-25,Yeshwanthpur,Headache,11
+2024-03-25,Yeshwanthpur,Fatigue,6
+2024-03-25,Yeshwanthpur,Cold or fever,8
+2024-03-25,Yeshwanthpur,Digestive issues,7
+2024-03-25,Yeshwanthpur,Sports injury,4
+2024-03-25,Yeshwanthpur,Sleep-related concern,8
+2024-04-01,Bannerghatta,Headache,17
+2024-04-01,Bannerghatta,Fatigue,15
+2024-04-01,Bannerghatta,Cold or fever,9
+2024-04-01,Bannerghatta,Digestive issues,11
+2024-04-01,Bannerghatta,Sports injury,4
+2024-04-01,Bannerghatta,Sleep-related concern,14
+2024-04-01,Bengaluru Central,Headache,44
+2024-04-01,Bengaluru Central,Fatigue,49
+2024-04-01,Bengaluru Central,Cold or fever,42
+2024-04-01,Bengaluru Central,Digestive issues,33
+2024-04-01,Bengaluru Central,Sports injury,20
+2024-04-01,Bengaluru Central,Sleep-related concern,39
+2024-04-01,Kengeri,Headache,31
+2024-04-01,Kengeri,Fatigue,27
+2024-04-01,Kengeri,Cold or fever,24
+2024-04-01,Kengeri,Digestive issues,12
+2024-04-01,Kengeri,Sports injury,11
+2024-04-01,Kengeri,Sleep-related concern,22
+2024-04-01,Yeshwanthpur,Headache,9
+2024-04-01,Yeshwanthpur,Fatigue,11
+2024-04-01,Yeshwanthpur,Cold or fever,10
+2024-04-01,Yeshwanthpur,Digestive issues,5
+2024-04-01,Yeshwanthpur,Sports injury,2
+2024-04-01,Yeshwanthpur,Sleep-related concern,11
+2024-04-08,Bannerghatta,Headache,7
+2024-04-08,Bannerghatta,Fatigue,14
+2024-04-08,Bannerghatta,Cold or fever,12
+2024-04-08,Bannerghatta,Digestive issues,5
+2024-04-08,Bannerghatta,Sports injury,7
+2024-04-08,Bannerghatta,Sleep-related concern,8
+2024-04-08,Bengaluru Central,Headache,57
+2024-04-08,Bengaluru Central,Fatigue,35
+2024-04-08,Bengaluru Central,Cold or fever,44
+2024-04-08,Bengaluru Central,Digestive issues,22
+2024-04-08,Bengaluru Central,Sports injury,24
+2024-04-08,Bengaluru Central,Sleep-related concern,45
+2024-04-08,Kengeri,Headache,21
+2024-04-08,Kengeri,Fatigue,23
+2024-04-08,Kengeri,Cold or fever,21
+2024-04-08,Kengeri,Digestive issues,16
+2024-04-08,Kengeri,Sports injury,13
+2024-04-08,Kengeri,Sleep-related concern,18
+2024-04-08,Yeshwanthpur,Headache,5
+2024-04-08,Yeshwanthpur,Fatigue,6
+2024-04-08,Yeshwanthpur,Cold or fever,5
+2024-04-08,Yeshwanthpur,Digestive issues,7
+2024-04-08,Yeshwanthpur,Sports injury,1
+2024-04-08,Yeshwanthpur,Sleep-related concern,7
+2024-04-15,Bannerghatta,Headache,12
+2024-04-15,Bannerghatta,Fatigue,12
+2024-04-15,Bannerghatta,Cold or fever,14
+2024-04-15,Bannerghatta,Digestive issues,8
+2024-04-15,Bannerghatta,Sports injury,3
+2024-04-15,Bannerghatta,Sleep-related concern,11
+2024-04-15,Bengaluru Central,Headache,51
+2024-04-15,Bengaluru Central,Fatigue,48
+2024-04-15,Bengaluru Central,Cold or fever,51
+2024-04-15,Bengaluru Central,Digestive issues,32
+2024-04-15,Bengaluru Central,Sports injury,25
+2024-04-15,Bengaluru Central,Sleep-related concern,48
+2024-04-15,Kengeri,Headache,24
+2024-04-15,Kengeri,Fatigue,27
+2024-04-15,Kengeri,Cold or fever,23
+2024-04-15,Kengeri,Digestive issues,15
+2024-04-15,Kengeri,Sports injury,9
+2024-04-15,Kengeri,Sleep-related concern,13
+2024-04-15,Yeshwanthpur,Headache,10
+2024-04-15,Yeshwanthpur,Fatigue,7
+2024-04-15,Yeshwanthpur,Cold or fever,8
+2024-04-15,Yeshwanthpur,Digestive issues,5
+2024-04-15,Yeshwanthpur,Sports injury,3
+2024-04-15,Yeshwanthpur,Sleep-related concern,8
+2024-04-22,Bannerghatta,Headache,10
+2024-04-22,Bannerghatta,Fatigue,8
+2024-04-22,Bannerghatta,Cold or fever,9
+2024-04-22,Bannerghatta,Digestive issues,3
+2024-04-22,Bannerghatta,Sports injury,4
+2024-04-22,Bannerghatta,Sleep-related concern,6
+2024-04-22,Bengaluru Central,Headache,46
+2024-04-22,Bengaluru Central,Fatigue,41
+2024-04-22,Bengaluru Central,Cold or fever,27
+2024-04-22,Bengaluru Central,Digestive issues,24
+2024-04-22,Bengaluru Central,Sports injury,14
+2024-04-22,Bengaluru Central,Sleep-related concern,35
+2024-04-22,Kengeri,Headache,19
+2024-04-22,Kengeri,Fatigue,17
+2024-04-22,Kengeri,Cold or fever,23
+2024-04-22,Kengeri,Digestive issues,11
+2024-04-22,Kengeri,Sports injury,16
+2024-04-22,Kengeri,Sleep-related concern,16
+2024-04-22,Yeshwanthpur,Headache,5
+2024-04-22,Yeshwanthpur,Fatigue,6
+2024-04-22,Yeshwanthpur,Cold or fever,9
+2024-04-22,Yeshwanthpur,Digestive issues,2
+2024-04-22,Yeshwanthpur,Sports injury,1
+2024-04-22,Yeshwanthpur,Sleep-related concern,1
+2024-04-29,Bannerghatta,Headache,8
+2024-04-29,Bannerghatta,Fatigue,6
+2024-04-29,Bannerghatta,Cold or fever,8
+2024-04-29,Bannerghatta,Digestive issues,5
+2024-04-29,Bannerghatta,Sports injury,7
+2024-04-29,Bannerghatta,Sleep-related concern,8
+2024-04-29,Bengaluru Central,Headache,52
+2024-04-29,Bengaluru Central,Fatigue,42
+2024-04-29,Bengaluru Central,Cold or fever,36
+2024-04-29,Bengaluru Central,Digestive issues,15
+2024-04-29,Bengaluru Central,Sports injury,12
+2024-04-29,Bengaluru Central,Sleep-related concern,34
+2024-04-29,Kengeri,Headache,21
+2024-04-29,Kengeri,Fatigue,14
+2024-04-29,Kengeri,Cold or fever,19
+2024-04-29,Kengeri,Digestive issues,14
+2024-04-29,Kengeri,Sports injury,9
+2024-04-29,Kengeri,Sleep-related concern,14
+2024-04-29,Yeshwanthpur,Headache,14
+2024-04-29,Yeshwanthpur,Fatigue,3
+2024-04-29,Yeshwanthpur,Cold or fever,4
+2024-04-29,Yeshwanthpur,Digestive issues,2
+2024-04-29,Yeshwanthpur,Sports injury,1
+2024-04-29,Yeshwanthpur,Sleep-related concern,7
+2024-05-06,Bannerghatta,Headache,9
+2024-05-06,Bannerghatta,Fatigue,13
+2024-05-06,Bannerghatta,Cold or fever,10
+2024-05-06,Bannerghatta,Digestive issues,5
+2024-05-06,Bannerghatta,Sports injury,2
+2024-05-06,Bannerghatta,Sleep-related concern,8
+2024-05-06,Bengaluru Central,Headache,44
+2024-05-06,Bengaluru Central,Fatigue,34
+2024-05-06,Bengaluru Central,Cold or fever,43
+2024-05-06,Bengaluru Central,Digestive issues,18
+2024-05-06,Bengaluru Central,Sports injury,11
+2024-05-06,Bengaluru Central,Sleep-related concern,25
+2024-05-06,Kengeri,Headache,13
+2024-05-06,Kengeri,Fatigue,30
+2024-05-06,Kengeri,Cold or fever,17
+2024-05-06,Kengeri,Digestive issues,12
+2024-05-06,Kengeri,Sports injury,12
+2024-05-06,Kengeri,Sleep-related concern,14
+2024-05-06,Yeshwanthpur,Headache,6
+2024-05-06,Yeshwanthpur,Fatigue,5
+2024-05-06,Yeshwanthpur,Cold or fever,9
+2024-05-06,Yeshwanthpur,Digestive issues,4
+2024-05-06,Yeshwanthpur,Sports injury,2
+2024-05-06,Yeshwanthpur,Sleep-related concern,4
+2024-05-13,Bannerghatta,Headache,9
+2024-05-13,Bannerghatta,Fatigue,8
+2024-05-13,Bannerghatta,Cold or fever,14
+2024-05-13,Bannerghatta,Digestive issues,13
+2024-05-13,Bannerghatta,Sports injury,8
+2024-05-13,Bannerghatta,Sleep-related concern,9
+2024-05-13,Bengaluru Central,Headache,44
+2024-05-13,Bengaluru Central,Fatigue,37
+2024-05-13,Bengaluru Central,Cold or fever,37
+2024-05-13,Bengaluru Central,Digestive issues,21
+2024-05-13,Bengaluru Central,Sports injury,21
+2024-05-13,Bengaluru Central,Sleep-related concern,25
+2024-05-13,Kengeri,Headache,22
+2024-05-13,Kengeri,Fatigue,19
+2024-05-13,Kengeri,Cold or fever,18
+2024-05-13,Kengeri,Digestive issues,14
+2024-05-13,Kengeri,Sports injury,14
+2024-05-13,Kengeri,Sleep-related concern,9
+2024-05-13,Yeshwanthpur,Headache,3
+2024-05-13,Yeshwanthpur,Fatigue,9
+2024-05-13,Yeshwanthpur,Cold or fever,4
+2024-05-13,Yeshwanthpur,Digestive issues,6
+2024-05-13,Yeshwanthpur,Sports injury,4
+2024-05-13,Yeshwanthpur,Sleep-related concern,1
+2024-05-20,Bannerghatta,Headache,11
+2024-05-20,Bannerghatta,Fatigue,7
+2024-05-20,Bannerghatta,Cold or fever,11
+2024-05-20,Bannerghatta,Digestive issues,6
+2024-05-20,Bannerghatta,Sports injury,2
+2024-05-20,Bannerghatta,Sleep-related concern,5
+2024-05-20,Bengaluru Central,Headache,44
+2024-05-20,Bengaluru Central,Fatigue,41
+2024-05-20,Bengaluru Central,Cold or fever,25
+2024-05-20,Bengaluru Central,Digestive issues,18
+2024-05-20,Bengaluru Central,Sports injury,23
+2024-05-20,Bengaluru Central,Sleep-related concern,22
+2024-05-20,Kengeri,Headache,42
+2024-05-20,Kengeri,Fatigue,20
+2024-05-20,Kengeri,Cold or fever,15
+2024-05-20,Kengeri,Digestive issues,13
+2024-05-20,Kengeri,Sports injury,11
+2024-05-20,Kengeri,Sleep-related concern,18
+2024-05-20,Yeshwanthpur,Headache,8
+2024-05-20,Yeshwanthpur,Fatigue,4
+2024-05-20,Yeshwanthpur,Cold or fever,7
+2024-05-20,Yeshwanthpur,Digestive issues,3
+2024-05-20,Yeshwanthpur,Sports injury,2
+2024-05-20,Yeshwanthpur,Sleep-related concern,6
+2024-05-27,Bannerghatta,Headache,15
+2024-05-27,Bannerghatta,Fatigue,7
+2024-05-27,Bannerghatta,Cold or fever,9
+2024-05-27,Bannerghatta,Digestive issues,4
+2024-05-27,Bannerghatta,Sports injury,5
+2024-05-27,Bannerghatta,Sleep-related concern,6
+2024-05-27,Bengaluru Central,Headache,34
+2024-05-27,Bengaluru Central,Fatigue,43
+2024-05-27,Bengaluru Central,Cold or fever,37
+2024-05-27,Bengaluru Central,Digestive issues,18
+2024-05-27,Bengaluru Central,Sports injury,18
+2024-05-27,Bengaluru Central,Sleep-related concern,23
+2024-05-27,Kengeri,Headache,24
+2024-05-27,Kengeri,Fatigue,24
+2024-05-27,Kengeri,Cold or fever,21
+2024-05-27,Kengeri,Digestive issues,6
+2024-05-27,Kengeri,Sports injury,10
+2024-05-27,Kengeri,Sleep-related concern,14
+2024-05-27,Yeshwanthpur,Headache,7
+2024-05-27,Yeshwanthpur,Fatigue,7
+2024-05-27,Yeshwanthpur,Cold or fever,4
+2024-05-27,Yeshwanthpur,Digestive issues,0
+2024-05-27,Yeshwanthpur,Sports injury,1
+2024-05-27,Yeshwanthpur,Sleep-related concern,5
+2024-06-03,Bannerghatta,Headache,7
+2024-06-03,Bannerghatta,Fatigue,8
+2024-06-03,Bannerghatta,Cold or fever,13
+2024-06-03,Bannerghatta,Digestive issues,4
+2024-06-03,Bannerghatta,Sports injury,6
+2024-06-03,Bannerghatta,Sleep-related concern,10
+2024-06-03,Bengaluru Central,Headache,33
+2024-06-03,Bengaluru Central,Fatigue,34
+2024-06-03,Bengaluru Central,Cold or fever,30
+2024-06-03,Bengaluru Central,Digestive issues,23
+2024-06-03,Bengaluru Central,Sports injury,11
+2024-06-03,Bengaluru Central,Sleep-related concern,20
+2024-06-03,Kengeri,Headache,12
+2024-06-03,Kengeri,Fatigue,13
+2024-06-03,Kengeri,Cold or fever,16
+2024-06-03,Kengeri,Digestive issues,14
+2024-06-03,Kengeri,Sports injury,12
+2024-06-03,Kengeri,Sleep-related concern,13
+2024-06-03,Yeshwanthpur,Headache,4
+2024-06-03,Yeshwanthpur,Fatigue,9
+2024-06-03,Yeshwanthpur,Cold or fever,2
+2024-06-03,Yeshwanthpur,Digestive issues,2
+2024-06-03,Yeshwanthpur,Sports injury,2
+2024-06-03,Yeshwanthpur,Sleep-related concern,7
+2024-06-10,Bannerghatta,Headache,10
+2024-06-10,Bannerghatta,Fatigue,9
+2024-06-10,Bannerghatta,Cold or fever,10
+2024-06-10,Bannerghatta,Digestive issues,5
+2024-06-10,Bannerghatta,Sports injury,9
+2024-06-10,Bannerghatta,Sleep-related concern,6
+2024-06-10,Bengaluru Central,Headache,41
+2024-06-10,Bengaluru Central,Fatigue,29
+2024-06-10,Bengaluru Central,Cold or fever,40
+2024-06-10,Bengaluru Central,Digestive issues,23
+2024-06-10,Bengaluru Central,Sports injury,19
+2024-06-10,Bengaluru Central,Sleep-related concern,28
+2024-06-10,Kengeri,Headache,25
+2024-06-10,Kengeri,Fatigue,22
+2024-06-10,Kengeri,Cold or fever,21
+2024-06-10,Kengeri,Digestive issues,6
+2024-06-10,Kengeri,Sports injury,8
+2024-06-10,Kengeri,Sleep-related concern,16
+2024-06-10,Yeshwanthpur,Headache,7
+2024-06-10,Yeshwanthpur,Fatigue,3
+2024-06-10,Yeshwanthpur,Cold or fever,5
+2024-06-10,Yeshwanthpur,Digestive issues,3
+2024-06-10,Yeshwanthpur,Sports injury,3
+2024-06-10,Yeshwanthpur,Sleep-related concern,5
+2024-06-17,Bannerghatta,Headache,4
+2024-06-17,Bannerghatta,Fatigue,6
+2024-06-17,Bannerghatta,Cold or fever,5
+2024-06-17,Bannerghatta,Digestive issues,5
+2024-06-17,Bannerghatta,Sports injury,6
+2024-06-17,Bannerghatta,Sleep-related concern,10
+2024-06-17,Bengaluru Central,Headache,47
+2024-06-17,Bengaluru Central,Fatigue,34
+2024-06-17,Bengaluru Central,Cold or fever,41
+2024-06-17,Bengaluru Central,Digestive issues,25
+2024-06-17,Bengaluru Central,Sports injury,20
+2024-06-17,Bengaluru Central,Sleep-related concern,33
+2024-06-17,Kengeri,Headache,12
+2024-06-17,Kengeri,Fatigue,15
+2024-06-17,Kengeri,Cold or fever,16
+2024-06-17,Kengeri,Digestive issues,11
+2024-06-17,Kengeri,Sports injury,6
+2024-06-17,Kengeri,Sleep-related concern,10
+2024-06-17,Yeshwanthpur,Headache,5
+2024-06-17,Yeshwanthpur,Fatigue,3
+2024-06-17,Yeshwanthpur,Cold or fever,3
+2024-06-17,Yeshwanthpur,Digestive issues,1
+2024-06-17,Yeshwanthpur,Sports injury,3
+2024-06-17,Yeshwanthpur,Sleep-related concern,4
+2024-06-24,Bannerghatta,Headache,8
+2024-06-24,Bannerghatta,Fatigue,7
+2024-06-24,Bannerghatta,Cold or fever,11
+2024-06-24,Bannerghatta,Digestive issues,7
+2024-06-24,Bannerghatta,Sports injury,4
+2024-06-24,Bannerghatta,Sleep-related concern,8
+2024-06-24,Bengaluru Central,Headache,40
+2024-06-24,Bengaluru Central,Fatigue,30
+2024-06-24,Bengaluru Central,Cold or fever,34
+2024-06-24,Bengaluru Central,Digestive issues,23
+2024-06-24,Bengaluru Central,Sports injury,14
+2024-06-24,Bengaluru Central,Sleep-related concern,22
+2024-06-24,Kengeri,Headache,21
+2024-06-24,Kengeri,Fatigue,15
+2024-06-24,Kengeri,Cold or fever,16
+2024-06-24,Kengeri,Digestive issues,14
+2024-06-24,Kengeri,Sports injury,8
+2024-06-24,Kengeri,Sleep-related concern,16
+2024-06-24,Yeshwanthpur,Headache,9
+2024-06-24,Yeshwanthpur,Fatigue,7
+2024-06-24,Yeshwanthpur,Cold or fever,7
+2024-06-24,Yeshwanthpur,Digestive issues,3
+2024-06-24,Yeshwanthpur,Sports injury,3
+2024-06-24,Yeshwanthpur,Sleep-related concern,4
+2024-07-01,Bannerghatta,Headache,7
+2024-07-01,Bannerghatta,Fatigue,10
+2024-07-01,Bannerghatta,Cold or fever,4
+2024-07-01,Bannerghatta,Digestive issues,1
+2024-07-01,Bannerghatta,Sports injury,4
+2024-07-01,Bannerghatta,Sleep-related concern,9
+2024-07-01,Bengaluru Central,Headache,35
+2024-07-01,Bengaluru Central,Fatigue,43
+2024-07-01,Bengaluru Central,Cold or fever,43
+2024-07-01,Bengaluru Central,Digestive issues,17
+2024-07-01,Bengaluru Central,Sports injury,21
+2024-07-01,Bengaluru Central,Sleep-related concern,23
+2024-07-01,Kengeri,Headache,15
+2024-07-01,Kengeri,Fatigue,20
+2024-07-01,Kengeri,Cold or fever,15
+2024-07-01,Kengeri,Digestive issues,12
+2024-07-01,Kengeri,Sports injury,7
+2024-07-01,Kengeri,Sleep-related concern,19
+2024-07-01,Yeshwanthpur,Headache,7
+2024-07-01,Yeshwanthpur,Fatigue,8
+2024-07-01,Yeshwanthpur,Cold or fever,4
+2024-07-01,Yeshwanthpur,Digestive issues,3
+2024-07-01,Yeshwanthpur,Sports injury,2
+2024-07-01,Yeshwanthpur,Sleep-related concern,4
+2024-07-08,Bannerghatta,Headache,4
+2024-07-08,Bannerghatta,Fatigue,11
+2024-07-08,Bannerghatta,Cold or fever,9
+2024-07-08,Bannerghatta,Digestive issues,6
+2024-07-08,Bannerghatta,Sports injury,4
+2024-07-08,Bannerghatta,Sleep-related concern,10
+2024-07-08,Bengaluru Central,Headache,37
+2024-07-08,Bengaluru Central,Fatigue,37
+2024-07-08,Bengaluru Central,Cold or fever,34
+2024-07-08,Bengaluru Central,Digestive issues,14
+2024-07-08,Bengaluru Central,Sports injury,17
+2024-07-08,Bengaluru Central,Sleep-related concern,21
+2024-07-08,Kengeri,Headache,25
+2024-07-08,Kengeri,Fatigue,19
+2024-07-08,Kengeri,Cold or fever,21
+2024-07-08,Kengeri,Digestive issues,10
+2024-07-08,Kengeri,Sports injury,7
+2024-07-08,Kengeri,Sleep-related concern,13
+2024-07-08,Yeshwanthpur,Headache,6
+2024-07-08,Yeshwanthpur,Fatigue,7
+2024-07-08,Yeshwanthpur,Cold or fever,8
+2024-07-08,Yeshwanthpur,Digestive issues,4
+2024-07-08,Yeshwanthpur,Sports injury,5
+2024-07-08,Yeshwanthpur,Sleep-related concern,8
+2024-07-15,Bannerghatta,Headache,11
+2024-07-15,Bannerghatta,Fatigue,12
+2024-07-15,Bannerghatta,Cold or fever,14
+2024-07-15,Bannerghatta,Digestive issues,5
+2024-07-15,Bannerghatta,Sports injury,3
+2024-07-15,Bannerghatta,Sleep-related concern,6
+2024-07-15,Bengaluru Central,Headache,35
+2024-07-15,Bengaluru Central,Fatigue,36
+2024-07-15,Bengaluru Central,Cold or fever,28
+2024-07-15,Bengaluru Central,Digestive issues,27
+2024-07-15,Bengaluru Central,Sports injury,23
+2024-07-15,Bengaluru Central,Sleep-related concern,30
+2024-07-15,Kengeri,Headache,22
+2024-07-15,Kengeri,Fatigue,17
+2024-07-15,Kengeri,Cold or fever,23
+2024-07-15,Kengeri,Digestive issues,15
+2024-07-15,Kengeri,Sports injury,7
+2024-07-15,Kengeri,Sleep-related concern,15
+2024-07-15,Yeshwanthpur,Headache,1
+2024-07-15,Yeshwanthpur,Fatigue,7
+2024-07-15,Yeshwanthpur,Cold or fever,3
+2024-07-15,Yeshwanthpur,Digestive issues,4
+2024-07-15,Yeshwanthpur,Sports injury,5
+2024-07-15,Yeshwanthpur,Sleep-related concern,4
+2024-07-22,Bannerghatta,Headache,16
+2024-07-22,Bannerghatta,Fatigue,5
+2024-07-22,Bannerghatta,Cold or fever,11
+2024-07-22,Bannerghatta,Digestive issues,8
+2024-07-22,Bannerghatta,Sports injury,3
+2024-07-22,Bannerghatta,Sleep-related concern,8
+2024-07-22,Bengaluru Central,Headache,33
+2024-07-22,Bengaluru Central,Fatigue,35
+2024-07-22,Bengaluru Central,Cold or fever,37
+2024-07-22,Bengaluru Central,Digestive issues,25
+2024-07-22,Bengaluru Central,Sports injury,19
+2024-07-22,Bengaluru Central,Sleep-related concern,24
+2024-07-22,Kengeri,Headache,11
+2024-07-22,Kengeri,Fatigue,19
+2024-07-22,Kengeri,Cold or fever,18
+2024-07-22,Kengeri,Digestive issues,10
+2024-07-22,Kengeri,Sports injury,16
+2024-07-22,Kengeri,Sleep-related concern,12
+2024-07-22,Yeshwanthpur,Headache,7
+2024-07-22,Yeshwanthpur,Fatigue,12
+2024-07-22,Yeshwanthpur,Cold or fever,8
+2024-07-22,Yeshwanthpur,Digestive issues,5
+2024-07-22,Yeshwanthpur,Sports injury,2
+2024-07-22,Yeshwanthpur,Sleep-related concern,5
+2024-07-29,Bannerghatta,Headache,14
+2024-07-29,Bannerghatta,Fatigue,14
+2024-07-29,Bannerghatta,Cold or fever,10
+2024-07-29,Bannerghatta,Digestive issues,4
+2024-07-29,Bannerghatta,Sports injury,4
+2024-07-29,Bannerghatta,Sleep-related concern,11
+2024-07-29,Bengaluru Central,Headache,44
+2024-07-29,Bengaluru Central,Fatigue,35
+2024-07-29,Bengaluru Central,Cold or fever,28
+2024-07-29,Bengaluru Central,Digestive issues,19
+2024-07-29,Bengaluru Central,Sports injury,24
+2024-07-29,Bengaluru Central,Sleep-related concern,24
+2024-07-29,Kengeri,Headache,28
+2024-07-29,Kengeri,Fatigue,22
+2024-07-29,Kengeri,Cold or fever,19
+2024-07-29,Kengeri,Digestive issues,14
+2024-07-29,Kengeri,Sports injury,12
+2024-07-29,Kengeri,Sleep-related concern,13
+2024-07-29,Yeshwanthpur,Headache,7
+2024-07-29,Yeshwanthpur,Fatigue,3
+2024-07-29,Yeshwanthpur,Cold or fever,4
+2024-07-29,Yeshwanthpur,Digestive issues,3
+2024-07-29,Yeshwanthpur,Sports injury,0
+2024-07-29,Yeshwanthpur,Sleep-related concern,4
+2024-08-05,Bannerghatta,Headache,13
+2024-08-05,Bannerghatta,Fatigue,8
+2024-08-05,Bannerghatta,Cold or fever,11
+2024-08-05,Bannerghatta,Digestive issues,5
+2024-08-05,Bannerghatta,Sports injury,3
+2024-08-05,Bannerghatta,Sleep-related concern,8
+2024-08-05,Bengaluru Central,Headache,35
+2024-08-05,Bengaluru Central,Fatigue,34
+2024-08-05,Bengaluru Central,Cold or fever,41
+2024-08-05,Bengaluru Central,Digestive issues,29
+2024-08-05,Bengaluru Central,Sports injury,12
+2024-08-05,Bengaluru Central,Sleep-related concern,26
+2024-08-05,Kengeri,Headache,19
+2024-08-05,Kengeri,Fatigue,20
+2024-08-05,Kengeri,Cold or fever,18
+2024-08-05,Kengeri,Digestive issues,11
+2024-08-05,Kengeri,Sports injury,7
+2024-08-05,Kengeri,Sleep-related concern,16
+2024-08-05,Yeshwanthpur,Headache,5
+2024-08-05,Yeshwanthpur,Fatigue,2
+2024-08-05,Yeshwanthpur,Cold or fever,4
+2024-08-05,Yeshwanthpur,Digestive issues,2
+2024-08-05,Yeshwanthpur,Sports injury,4
+2024-08-05,Yeshwanthpur,Sleep-related concern,3
+2024-08-12,Bannerghatta,Headache,13
+2024-08-12,Bannerghatta,Fatigue,9
+2024-08-12,Bannerghatta,Cold or fever,12
+2024-08-12,Bannerghatta,Digestive issues,5
+2024-08-12,Bannerghatta,Sports injury,1
+2024-08-12,Bannerghatta,Sleep-related concern,3
+2024-08-12,Bengaluru Central,Headache,38
+2024-08-12,Bengaluru Central,Fatigue,36
+2024-08-12,Bengaluru Central,Cold or fever,42
+2024-08-12,Bengaluru Central,Digestive issues,26
+2024-08-12,Bengaluru Central,Sports injury,21
+2024-08-12,Bengaluru Central,Sleep-related concern,28
+2024-08-12,Kengeri,Headache,25
+2024-08-12,Kengeri,Fatigue,28
+2024-08-12,Kengeri,Cold or fever,24
+2024-08-12,Kengeri,Digestive issues,10
+2024-08-12,Kengeri,Sports injury,12
+2024-08-12,Kengeri,Sleep-related concern,9
+2024-08-12,Yeshwanthpur,Headache,9
+2024-08-12,Yeshwanthpur,Fatigue,4
+2024-08-12,Yeshwanthpur,Cold or fever,2
+2024-08-12,Yeshwanthpur,Digestive issues,5
+2024-08-12,Yeshwanthpur,Sports injury,3
+2024-08-12,Yeshwanthpur,Sleep-related concern,1
+2024-08-19,Bannerghatta,Headache,12
+2024-08-19,Bannerghatta,Fatigue,17
+2024-08-19,Bannerghatta,Cold or fever,6
+2024-08-19,Bannerghatta,Digestive issues,3
+2024-08-19,Bannerghatta,Sports injury,7
+2024-08-19,Bannerghatta,Sleep-related concern,11
+2024-08-19,Bengaluru Central,Headache,35
+2024-08-19,Bengaluru Central,Fatigue,27
+2024-08-19,Bengaluru Central,Cold or fever,40
+2024-08-19,Bengaluru Central,Digestive issues,23
+2024-08-19,Bengaluru Central,Sports injury,12
+2024-08-19,Bengaluru Central,Sleep-related concern,24
+2024-08-19,Kengeri,Headache,16
+2024-08-19,Kengeri,Fatigue,17
+2024-08-19,Kengeri,Cold or fever,13
+2024-08-19,Kengeri,Digestive issues,12
+2024-08-19,Kengeri,Sports injury,9
+2024-08-19,Kengeri,Sleep-related concern,20
+2024-08-19,Yeshwanthpur,Headache,4
+2024-08-19,Yeshwanthpur,Fatigue,6
+2024-08-19,Yeshwanthpur,Cold or fever,3
+2024-08-19,Yeshwanthpur,Digestive issues,2
+2024-08-19,Yeshwanthpur,Sports injury,3
+2024-08-19,Yeshwanthpur,Sleep-related concern,4
+2024-08-26,Bannerghatta,Headache,13
+2024-08-26,Bannerghatta,Fatigue,8
+2024-08-26,Bannerghatta,Cold or fever,10
+2024-08-26,Bannerghatta,Digestive issues,5
+2024-08-26,Bannerghatta,Sports injury,4
+2024-08-26,Bannerghatta,Sleep-related concern,1
+2024-08-26,Bengaluru Central,Headache,41
+2024-08-26,Bengaluru Central,Fatigue,36
+2024-08-26,Bengaluru Central,Cold or fever,37
+2024-08-26,Bengaluru Central,Digestive issues,13
+2024-08-26,Bengaluru Central,Sports injury,15
+2024-08-26,Bengaluru Central,Sleep-related concern,24
+2024-08-26,Kengeri,Headache,20
+2024-08-26,Kengeri,Fatigue,23
+2024-08-26,Kengeri,Cold or fever,20
+2024-08-26,Kengeri,Digestive issues,13
+2024-08-26,Kengeri,Sports injury,6
+2024-08-26,Kengeri,Sleep-related concern,16
+2024-08-26,Yeshwanthpur,Headache,4
+2024-08-26,Yeshwanthpur,Fatigue,5
+2024-08-26,Yeshwanthpur,Cold or fever,6
+2024-08-26,Yeshwanthpur,Digestive issues,3
+2024-08-26,Yeshwanthpur,Sports injury,1
+2024-08-26,Yeshwanthpur,Sleep-related concern,6
+2024-09-02,Bannerghatta,Headache,10
+2024-09-02,Bannerghatta,Fatigue,12
+2024-09-02,Bannerghatta,Cold or fever,6
+2024-09-02,Bannerghatta,Digestive issues,7
+2024-09-02,Bannerghatta,Sports injury,4
+2024-09-02,Bannerghatta,Sleep-related concern,8
+2024-09-02,Bengaluru Central,Headache,34
+2024-09-02,Bengaluru Central,Fatigue,32
+2024-09-02,Bengaluru Central,Cold or fever,33
+2024-09-02,Bengaluru Central,Digestive issues,18
+2024-09-02,Bengaluru Central,Sports injury,14
+2024-09-02,Bengaluru Central,Sleep-related concern,24
+2024-09-02,Kengeri,Headache,29
+2024-09-02,Kengeri,Fatigue,19
+2024-09-02,Kengeri,Cold or fever,16
+2024-09-02,Kengeri,Digestive issues,14
+2024-09-02,Kengeri,Sports injury,18
+2024-09-02,Kengeri,Sleep-related concern,10
+2024-09-02,Yeshwanthpur,Headache,8
+2024-09-02,Yeshwanthpur,Fatigue,5
+2024-09-02,Yeshwanthpur,Cold or fever,8
+2024-09-02,Yeshwanthpur,Digestive issues,2
+2024-09-02,Yeshwanthpur,Sports injury,1
+2024-09-02,Yeshwanthpur,Sleep-related concern,9
+2024-09-09,Bannerghatta,Headache,13
+2024-09-09,Bannerghatta,Fatigue,13
+2024-09-09,Bannerghatta,Cold or fever,7
+2024-09-09,Bannerghatta,Digestive issues,9
+2024-09-09,Bannerghatta,Sports injury,4
+2024-09-09,Bannerghatta,Sleep-related concern,8
+2024-09-09,Bengaluru Central,Headache,30
+2024-09-09,Bengaluru Central,Fatigue,30
+2024-09-09,Bengaluru Central,Cold or fever,29
+2024-09-09,Bengaluru Central,Digestive issues,26
+2024-09-09,Bengaluru Central,Sports injury,18
+2024-09-09,Bengaluru Central,Sleep-related concern,20
+2024-09-09,Kengeri,Headache,26
+2024-09-09,Kengeri,Fatigue,12
+2024-09-09,Kengeri,Cold or fever,18
+2024-09-09,Kengeri,Digestive issues,16
+2024-09-09,Kengeri,Sports injury,9
+2024-09-09,Kengeri,Sleep-related concern,15
+2024-09-09,Yeshwanthpur,Headache,8
+2024-09-09,Yeshwanthpur,Fatigue,6
+2024-09-09,Yeshwanthpur,Cold or fever,2
+2024-09-09,Yeshwanthpur,Digestive issues,2
+2024-09-09,Yeshwanthpur,Sports injury,3
+2024-09-09,Yeshwanthpur,Sleep-related concern,3
+2024-09-16,Bannerghatta,Headache,13
+2024-09-16,Bannerghatta,Fatigue,5
+2024-09-16,Bannerghatta,Cold or fever,10
+2024-09-16,Bannerghatta,Digestive issues,5
+2024-09-16,Bannerghatta,Sports injury,4
+2024-09-16,Bannerghatta,Sleep-related concern,13
+2024-09-16,Bengaluru Central,Headache,37
+2024-09-16,Bengaluru Central,Fatigue,44
+2024-09-16,Bengaluru Central,Cold or fever,38
+2024-09-16,Bengaluru Central,Digestive issues,26
+2024-09-16,Bengaluru Central,Sports injury,15
+2024-09-16,Bengaluru Central,Sleep-related concern,19
+2024-09-16,Kengeri,Headache,27
+2024-09-16,Kengeri,Fatigue,20
+2024-09-16,Kengeri,Cold or fever,28
+2024-09-16,Kengeri,Digestive issues,11
+2024-09-16,Kengeri,Sports injury,5
+2024-09-16,Kengeri,Sleep-related concern,13
+2024-09-16,Yeshwanthpur,Headache,8
+2024-09-16,Yeshwanthpur,Fatigue,7
+2024-09-16,Yeshwanthpur,Cold or fever,6
+2024-09-16,Yeshwanthpur,Digestive issues,1
+2024-09-16,Yeshwanthpur,Sports injury,3
+2024-09-16,Yeshwanthpur,Sleep-related concern,4
+2024-09-23,Bannerghatta,Headache,7
+2024-09-23,Bannerghatta,Fatigue,6
+2024-09-23,Bannerghatta,Cold or fever,12
+2024-09-23,Bannerghatta,Digestive issues,6
+2024-09-23,Bannerghatta,Sports injury,1
+2024-09-23,Bannerghatta,Sleep-related concern,9
+2024-09-23,Bengaluru Central,Headache,35
+2024-09-23,Bengaluru Central,Fatigue,32
+2024-09-23,Bengaluru Central,Cold or fever,41
+2024-09-23,Bengaluru Central,Digestive issues,21
+2024-09-23,Bengaluru Central,Sports injury,20
+2024-09-23,Bengaluru Central,Sleep-related concern,28
+2024-09-23,Kengeri,Headache,23
+2024-09-23,Kengeri,Fatigue,10
+2024-09-23,Kengeri,Cold or fever,17
+2024-09-23,Kengeri,Digestive issues,13
+2024-09-23,Kengeri,Sports injury,9
+2024-09-23,Kengeri,Sleep-related concern,25
+2024-09-23,Yeshwanthpur,Headache,5
+2024-09-23,Yeshwanthpur,Fatigue,7
+2024-09-23,Yeshwanthpur,Cold or fever,7
+2024-09-23,Yeshwanthpur,Digestive issues,2
+2024-09-23,Yeshwanthpur,Sports injury,6
+2024-09-23,Yeshwanthpur,Sleep-related concern,2
+2024-09-30,Bannerghatta,Headache,8
+2024-09-30,Bannerghatta,Fatigue,8
+2024-09-30,Bannerghatta,Cold or fever,6
+2024-09-30,Bannerghatta,Digestive issues,4
+2024-09-30,Bannerghatta,Sports injury,7
+2024-09-30,Bannerghatta,Sleep-related concern,5
+2024-09-30,Bengaluru Central,Headache,32
+2024-09-30,Bengaluru Central,Fatigue,26
+2024-09-30,Bengaluru Central,Cold or fever,29
+2024-09-30,Bengaluru Central,Digestive issues,30
+2024-09-30,Bengaluru Central,Sports injury,19
+2024-09-30,Bengaluru Central,Sleep-related concern,34
+2024-09-30,Kengeri,Headache,24
+2024-09-30,Kengeri,Fatigue,17
+2024-09-30,Kengeri,Cold or fever,15
+2024-09-30,Kengeri,Digestive issues,12
+2024-09-30,Kengeri,Sports injury,11
+2024-09-30,Kengeri,Sleep-related concern,15
+2024-09-30,Yeshwanthpur,Headache,2
+2024-09-30,Yeshwanthpur,Fatigue,1
+2024-09-30,Yeshwanthpur,Cold or fever,7
+2024-09-30,Yeshwanthpur,Digestive issues,3
+2024-09-30,Yeshwanthpur,Sports injury,0
+2024-09-30,Yeshwanthpur,Sleep-related concern,7
+2024-10-07,Bannerghatta,Headache,7
+2024-10-07,Bannerghatta,Fatigue,12
+2024-10-07,Bannerghatta,Cold or fever,10
+2024-10-07,Bannerghatta,Digestive issues,5
+2024-10-07,Bannerghatta,Sports injury,3
+2024-10-07,Bannerghatta,Sleep-related concern,9
+2024-10-07,Bengaluru Central,Headache,38
+2024-10-07,Bengaluru Central,Fatigue,38
+2024-10-07,Bengaluru Central,Cold or fever,23
+2024-10-07,Bengaluru Central,Digestive issues,18
+2024-10-07,Bengaluru Central,Sports injury,15
+2024-10-07,Bengaluru Central,Sleep-related concern,33
+2024-10-07,Kengeri,Headache,20
+2024-10-07,Kengeri,Fatigue,28
+2024-10-07,Kengeri,Cold or fever,25
+2024-10-07,Kengeri,Digestive issues,15
+2024-10-07,Kengeri,Sports injury,8
+2024-10-07,Kengeri,Sleep-related concern,13
+2024-10-07,Yeshwanthpur,Headache,15
+2024-10-07,Yeshwanthpur,Fatigue,6
+2024-10-07,Yeshwanthpur,Cold or fever,5
+2024-10-07,Yeshwanthpur,Digestive issues,2
+2024-10-07,Yeshwanthpur,Sports injury,2
+2024-10-07,Yeshwanthpur,Sleep-related concern,9
+2024-10-14,Bannerghatta,Headache,16
+2024-10-14,Bannerghatta,Fatigue,11
+2024-10-14,Bannerghatta,Cold or fever,10
+2024-10-14,Bannerghatta,Digestive issues,10
+2024-10-14,Bannerghatta,Sports injury,4
+2024-10-14,Bannerghatta,Sleep-related concern,6
+2024-10-14,Bengaluru Central,Headache,51
+2024-10-14,Bengaluru Central,Fatigue,45
+2024-10-14,Bengaluru Central,Cold or fever,36
+2024-10-14,Bengaluru Central,Digestive issues,31
+2024-10-14,Bengaluru Central,Sports injury,21
+2024-10-14,Bengaluru Central,Sleep-related concern,40
+2024-10-14,Kengeri,Headache,21
+2024-10-14,Kengeri,Fatigue,21
+2024-10-14,Kengeri,Cold or fever,27
+2024-10-14,Kengeri,Digestive issues,19
+2024-10-14,Kengeri,Sports injury,16
+2024-10-14,Kengeri,Sleep-related concern,13
+2024-10-14,Yeshwanthpur,Headache,4
+2024-10-14,Yeshwanthpur,Fatigue,7
+2024-10-14,Yeshwanthpur,Cold or fever,10
+2024-10-14,Yeshwanthpur,Digestive issues,4
+2024-10-14,Yeshwanthpur,Sports injury,3
+2024-10-14,Yeshwanthpur,Sleep-related concern,5
+2024-10-21,Bannerghatta,Headache,10
+2024-10-21,Bannerghatta,Fatigue,9
+2024-10-21,Bannerghatta,Cold or fever,14
+2024-10-21,Bannerghatta,Digestive issues,6
+2024-10-21,Bannerghatta,Sports injury,10
+2024-10-21,Bannerghatta,Sleep-related concern,15
+2024-10-21,Bengaluru Central,Headache,52
+2024-10-21,Bengaluru Central,Fatigue,47
+2024-10-21,Bengaluru Central,Cold or fever,35
+2024-10-21,Bengaluru Central,Digestive issues,34
+2024-10-21,Bengaluru Central,Sports injury,20
+2024-10-21,Bengaluru Central,Sleep-related concern,48
+2024-10-21,Kengeri,Headache,31
+2024-10-21,Kengeri,Fatigue,31
+2024-10-21,Kengeri,Cold or fever,29
+2024-10-21,Kengeri,Digestive issues,19
+2024-10-21,Kengeri,Sports injury,11
+2024-10-21,Kengeri,Sleep-related concern,25
+2024-10-21,Yeshwanthpur,Headache,8
+2024-10-21,Yeshwanthpur,Fatigue,8
+2024-10-21,Yeshwanthpur,Cold or fever,6
+2024-10-21,Yeshwanthpur,Digestive issues,5
+2024-10-21,Yeshwanthpur,Sports injury,3
+2024-10-21,Yeshwanthpur,Sleep-related concern,6
+2024-10-28,Bannerghatta,Headache,11
+2024-10-28,Bannerghatta,Fatigue,14
+2024-10-28,Bannerghatta,Cold or fever,9
+2024-10-28,Bannerghatta,Digestive issues,18
+2024-10-28,Bannerghatta,Sports injury,3
+2024-10-28,Bannerghatta,Sleep-related concern,10
+2024-10-28,Bengaluru Central,Headache,56
+2024-10-28,Bengaluru Central,Fatigue,54
+2024-10-28,Bengaluru Central,Cold or fever,48
+2024-10-28,Bengaluru Central,Digestive issues,21
+2024-10-28,Bengaluru Central,Sports injury,22
+2024-10-28,Bengaluru Central,Sleep-related concern,42
+2024-10-28,Kengeri,Headache,16
+2024-10-28,Kengeri,Fatigue,29
+2024-10-28,Kengeri,Cold or fever,17
+2024-10-28,Kengeri,Digestive issues,16
+2024-10-28,Kengeri,Sports injury,8
+2024-10-28,Kengeri,Sleep-related concern,29
+2024-10-28,Yeshwanthpur,Headache,7
+2024-10-28,Yeshwanthpur,Fatigue,8
+2024-10-28,Yeshwanthpur,Cold or fever,7
+2024-10-28,Yeshwanthpur,Digestive issues,5
+2024-10-28,Yeshwanthpur,Sports injury,3
+2024-10-28,Yeshwanthpur,Sleep-related concern,5
+2024-11-04,Bannerghatta,Headache,10
+2024-11-04,Bannerghatta,Fatigue,14
+2024-11-04,Bannerghatta,Cold or fever,9
+2024-11-04,Bannerghatta,Digestive issues,7
+2024-11-04,Bannerghatta,Sports injury,7
+2024-11-04,Bannerghatta,Sleep-related concern,12
+2024-11-04,Bengaluru Central,Headache,45
+2024-11-04,Bengaluru Central,Fatigue,53
+2024-11-04,Bengaluru Central,Cold or fever,42
+2024-11-04,Bengaluru Central,Digestive issues,25
+2024-11-04,Bengaluru Central,Sports injury,24
+2024-11-04,Bengaluru Central,Sleep-related concern,34
+2024-11-04,Kengeri,Headache,24
+2024-11-04,Kengeri,Fatigue,37
+2024-11-04,Kengeri,Cold or fever,22
+2024-11-04,Kengeri,Digestive issues,18
+2024-11-04,Kengeri,Sports injury,15
+2024-11-04,Kengeri,Sleep-related concern,25
+2024-11-04,Yeshwanthpur,Headache,9
+2024-11-04,Yeshwanthpur,Fatigue,3
+2024-11-04,Yeshwanthpur,Cold or fever,10
+2024-11-04,Yeshwanthpur,Digestive issues,4
+2024-11-04,Yeshwanthpur,Sports injury,5
+2024-11-04,Yeshwanthpur,Sleep-related concern,7
+2024-11-11,Bannerghatta,Headache,12
+2024-11-11,Bannerghatta,Fatigue,19
+2024-11-11,Bannerghatta,Cold or fever,13
+2024-11-11,Bannerghatta,Digestive issues,6
+2024-11-11,Bannerghatta,Sports injury,4
+2024-11-11,Bannerghatta,Sleep-related concern,18
+2024-11-11,Bengaluru Central,Headache,58
+2024-11-11,Bengaluru Central,Fatigue,43
+2024-11-11,Bengaluru Central,Cold or fever,45
+2024-11-11,Bengaluru Central,Digestive issues,28
+2024-11-11,Bengaluru Central,Sports injury,30
+2024-11-11,Bengaluru Central,Sleep-related concern,49
+2024-11-11,Kengeri,Headache,29
+2024-11-11,Kengeri,Fatigue,29
+2024-11-11,Kengeri,Cold or fever,26
+2024-11-11,Kengeri,Digestive issues,10
+2024-11-11,Kengeri,Sports injury,10
+2024-11-11,Kengeri,Sleep-related concern,23
+2024-11-11,Yeshwanthpur,Headache,9
+2024-11-11,Yeshwanthpur,Fatigue,12
+2024-11-11,Yeshwanthpur,Cold or fever,12
+2024-11-11,Yeshwanthpur,Digestive issues,7
+2024-11-11,Yeshwanthpur,Sports injury,3
+2024-11-11,Yeshwanthpur,Sleep-related concern,6
+2024-11-18,Bannerghatta,Headache,10
+2024-11-18,Bannerghatta,Fatigue,19
+2024-11-18,Bannerghatta,Cold or fever,13
+2024-11-18,Bannerghatta,Digestive issues,6
+2024-11-18,Bannerghatta,Sports injury,3
+2024-11-18,Bannerghatta,Sleep-related concern,13
+2024-11-18,Bengaluru Central,Headache,69
+2024-11-18,Bengaluru Central,Fatigue,52
+2024-11-18,Bengaluru Central,Cold or fever,36
+2024-11-18,Bengaluru Central,Digestive issues,25
+2024-11-18,Bengaluru Central,Sports injury,21
+2024-11-18,Bengaluru Central,Sleep-related concern,48
+2024-11-18,Kengeri,Headache,24
+2024-11-18,Kengeri,Fatigue,25
+2024-11-18,Kengeri,Cold or fever,33
+2024-11-18,Kengeri,Digestive issues,17
+2024-11-18,Kengeri,Sports injury,9
+2024-11-18,Kengeri,Sleep-related concern,21
+2024-11-18,Yeshwanthpur,Headache,9
+2024-11-18,Yeshwanthpur,Fatigue,5
+2024-11-18,Yeshwanthpur,Cold or fever,7
+2024-11-18,Yeshwanthpur,Digestive issues,10
+2024-11-18,Yeshwanthpur,Sports injury,2
+2024-11-18,Yeshwanthpur,Sleep-related concern,5
+2024-11-25,Bannerghatta,Headache,9
+2024-11-25,Bannerghatta,Fatigue,15
+2024-11-25,Bannerghatta,Cold or fever,4
+2024-11-25,Bannerghatta,Digestive issues,6
+2024-11-25,Bannerghatta,Sports injury,4
+2024-11-25,Bannerghatta,Sleep-related concern,7
+2024-11-25,Bengaluru Central,Headache,50
+2024-11-25,Bengaluru Central,Fatigue,52
+2024-11-25,Bengaluru Central,Cold or fever,50
+2024-11-25,Bengaluru Central,Digestive issues,23
+2024-11-25,Bengaluru Central,Sports injury,26
+2024-11-25,Bengaluru Central,Sleep-related concern,40
+2024-11-25,Kengeri,Headache,29
+2024-11-25,Kengeri,Fatigue,31
+2024-11-25,Kengeri,Cold or fever,25
+2024-11-25,Kengeri,Digestive issues,10
+2024-11-25,Kengeri,Sports injury,5
+2024-11-25,Kengeri,Sleep-related concern,21
+2024-11-25,Yeshwanthpur,Headache,8
+2024-11-25,Yeshwanthpur,Fatigue,11
+2024-11-25,Yeshwanthpur,Cold or fever,8
+2024-11-25,Yeshwanthpur,Digestive issues,6
+2024-11-25,Yeshwanthpur,Sports injury,4
+2024-11-25,Yeshwanthpur,Sleep-related concern,8
+2024-12-02,Bannerghatta,Headache,16
+2024-12-02,Bannerghatta,Fatigue,5
+2024-12-02,Bannerghatta,Cold or fever,8
+2024-12-02,Bannerghatta,Digestive issues,6
+2024-12-02,Bannerghatta,Sports injury,4
+2024-12-02,Bannerghatta,Sleep-related concern,4
+2024-12-02,Bengaluru Central,Headache,43
+2024-12-02,Bengaluru Central,Fatigue,35
+2024-12-02,Bengaluru Central,Cold or fever,33
+2024-12-02,Bengaluru Central,Digestive issues,27
+2024-12-02,Bengaluru Central,Sports injury,12
+2024-12-02,Bengaluru Central,Sleep-related concern,25
+2024-12-02,Kengeri,Headache,31
+2024-12-02,Kengeri,Fatigue,14
+2024-12-02,Kengeri,Cold or fever,12
+2024-12-02,Kengeri,Digestive issues,8
+2024-12-02,Kengeri,Sports injury,9
+2024-12-02,Kengeri,Sleep-related concern,12
+2024-12-02,Yeshwanthpur,Headache,8
+2024-12-02,Yeshwanthpur,Fatigue,7
+2024-12-02,Yeshwanthpur,Cold or fever,8
+2024-12-02,Yeshwanthpur,Digestive issues,2
+2024-12-02,Yeshwanthpur,Sports injury,1
+2024-12-02,Yeshwanthpur,Sleep-related concern,5
+2024-12-09,Bannerghatta,Headache,7
+2024-12-09,Bannerghatta,Fatigue,6
+2024-12-09,Bannerghatta,Cold or fever,4
+2024-12-09,Bannerghatta,Digestive issues,7
+2024-12-09,Bannerghatta,Sports injury,5
+2024-12-09,Bannerghatta,Sleep-related concern,7
+2024-12-09,Bengaluru Central,Headache,38
+2024-12-09,Bengaluru Central,Fatigue,24
+2024-12-09,Bengaluru Central,Cold or fever,39
+2024-12-09,Bengaluru Central,Digestive issues,23
+2024-12-09,Bengaluru Central,Sports injury,23
+2024-12-09,Bengaluru Central,Sleep-related concern,30
+2024-12-09,Kengeri,Headache,15
+2024-12-09,Kengeri,Fatigue,13
+2024-12-09,Kengeri,Cold or fever,19
+2024-12-09,Kengeri,Digestive issues,10
+2024-12-09,Kengeri,Sports injury,12
+2024-12-09,Kengeri,Sleep-related concern,10
+2024-12-09,Yeshwanthpur,Headache,4
+2024-12-09,Yeshwanthpur,Fatigue,4
+2024-12-09,Yeshwanthpur,Cold or fever,8
+2024-12-09,Yeshwanthpur,Digestive issues,4
+2024-12-09,Yeshwanthpur,Sports injury,4
+2024-12-09,Yeshwanthpur,Sleep-related concern,3
+2024-12-16,Bannerghatta,Headache,16
+2024-12-16,Bannerghatta,Fatigue,10
+2024-12-16,Bannerghatta,Cold or fever,10
+2024-12-16,Bannerghatta,Digestive issues,8
+2024-12-16,Bannerghatta,Sports injury,3
+2024-12-16,Bannerghatta,Sleep-related concern,10
+2024-12-16,Bengaluru Central,Headache,41
+2024-12-16,Bengaluru Central,Fatigue,44
+2024-12-16,Bengaluru Central,Cold or fever,28
+2024-12-16,Bengaluru Central,Digestive issues,23
+2024-12-16,Bengaluru Central,Sports injury,19
+2024-12-16,Bengaluru Central,Sleep-related concern,30
+2024-12-16,Kengeri,Headache,25
+2024-12-16,Kengeri,Fatigue,15
+2024-12-16,Kengeri,Cold or fever,23
+2024-12-16,Kengeri,Digestive issues,14
+2024-12-16,Kengeri,Sports injury,9
+2024-12-16,Kengeri,Sleep-related concern,16
+2024-12-16,Yeshwanthpur,Headache,8
+2024-12-16,Yeshwanthpur,Fatigue,5
+2024-12-16,Yeshwanthpur,Cold or fever,4
+2024-12-16,Yeshwanthpur,Digestive issues,9
+2024-12-16,Yeshwanthpur,Sports injury,3
+2024-12-16,Yeshwanthpur,Sleep-related concern,4
+2024-12-23,Bannerghatta,Headache,12
+2024-12-23,Bannerghatta,Fatigue,6
+2024-12-23,Bannerghatta,Cold or fever,9
+2024-12-23,Bannerghatta,Digestive issues,8
+2024-12-23,Bannerghatta,Sports injury,6
+2024-12-23,Bannerghatta,Sleep-related concern,8
+2024-12-23,Bengaluru Central,Headache,33
+2024-12-23,Bengaluru Central,Fatigue,33
+2024-12-23,Bengaluru Central,Cold or fever,41
+2024-12-23,Bengaluru Central,Digestive issues,23
+2024-12-23,Bengaluru Central,Sports injury,15
+2024-12-23,Bengaluru Central,Sleep-related concern,31
+2024-12-23,Kengeri,Headache,21
+2024-12-23,Kengeri,Fatigue,12
+2024-12-23,Kengeri,Cold or fever,21
+2024-12-23,Kengeri,Digestive issues,8
+2024-12-23,Kengeri,Sports injury,7
+2024-12-23,Kengeri,Sleep-related concern,10
+2024-12-23,Yeshwanthpur,Headache,6
+2024-12-23,Yeshwanthpur,Fatigue,3
+2024-12-23,Yeshwanthpur,Cold or fever,8
+2024-12-23,Yeshwanthpur,Digestive issues,3
+2024-12-23,Yeshwanthpur,Sports injury,2
+2024-12-23,Yeshwanthpur,Sleep-related concern,2
+2024-12-30,Bannerghatta,Headache,12
+2024-12-30,Bannerghatta,Fatigue,8
+2024-12-30,Bannerghatta,Cold or fever,8
+2024-12-30,Bannerghatta,Digestive issues,7
+2024-12-30,Bannerghatta,Sports injury,3
+2024-12-30,Bannerghatta,Sleep-related concern,8
+2024-12-30,Bengaluru Central,Headache,44
+2024-12-30,Bengaluru Central,Fatigue,31
+2024-12-30,Bengaluru Central,Cold or fever,26
+2024-12-30,Bengaluru Central,Digestive issues,35
+2024-12-30,Bengaluru Central,Sports injury,11
+2024-12-30,Bengaluru Central,Sleep-related concern,33
+2024-12-30,Kengeri,Headache,23
+2024-12-30,Kengeri,Fatigue,22
+2024-12-30,Kengeri,Cold or fever,25
+2024-12-30,Kengeri,Digestive issues,7
+2024-12-30,Kengeri,Sports injury,4
+2024-12-30,Kengeri,Sleep-related concern,17
+2024-12-30,Yeshwanthpur,Headache,7
+2024-12-30,Yeshwanthpur,Fatigue,4
+2024-12-30,Yeshwanthpur,Cold or fever,2
+2024-12-30,Yeshwanthpur,Digestive issues,3
+2024-12-30,Yeshwanthpur,Sports injury,4
+2024-12-30,Yeshwanthpur,Sleep-related concern,3
+2025-01-06,Bannerghatta,Headache,16
+2025-01-06,Bannerghatta,Fatigue,10
+2025-01-06,Bannerghatta,Cold or fever,13
+2025-01-06,Bannerghatta,Digestive issues,7
+2025-01-06,Bannerghatta,Sports injury,5
+2025-01-06,Bannerghatta,Sleep-related concern,10
+2025-01-06,Bengaluru Central,Headache,34
+2025-01-06,Bengaluru Central,Fatigue,38
+2025-01-06,Bengaluru Central,Cold or fever,23
+2025-01-06,Bengaluru Central,Digestive issues,28
+2025-01-06,Bengaluru Central,Sports injury,17
+2025-01-06,Bengaluru Central,Sleep-related concern,24
+2025-01-06,Kengeri,Headache,14
+2025-01-06,Kengeri,Fatigue,16
+2025-01-06,Kengeri,Cold or fever,11
+2025-01-06,Kengeri,Digestive issues,13
+2025-01-06,Kengeri,Sports injury,9
+2025-01-06,Kengeri,Sleep-related concern,11
+2025-01-06,Yeshwanthpur,Headache,6
+2025-01-06,Yeshwanthpur,Fatigue,4
+2025-01-06,Yeshwanthpur,Cold or fever,6
+2025-01-06,Yeshwanthpur,Digestive issues,1
+2025-01-06,Yeshwanthpur,Sports injury,2
+2025-01-06,Yeshwanthpur,Sleep-related concern,4
+2025-01-13,Bannerghatta,Headache,15
+2025-01-13,Bannerghatta,Fatigue,8
+2025-01-13,Bannerghatta,Cold or fever,17
+2025-01-13,Bannerghatta,Digestive issues,7
+2025-01-13,Bannerghatta,Sports injury,5
+2025-01-13,Bannerghatta,Sleep-related concern,11
+2025-01-13,Bengaluru Central,Headache,27
+2025-01-13,Bengaluru Central,Fatigue,33
+2025-01-13,Bengaluru Central,Cold or fever,38
+2025-01-13,Bengaluru Central,Digestive issues,24
+2025-01-13,Bengaluru Central,Sports injury,17
+2025-01-13,Bengaluru Central,Sleep-related concern,26
+2025-01-13,Kengeri,Headache,22
+2025-01-13,Kengeri,Fatigue,27
+2025-01-13,Kengeri,Cold or fever,19
+2025-01-13,Kengeri,Digestive issues,10
+2025-01-13,Kengeri,Sports injury,8
+2025-01-13,Kengeri,Sleep-related concern,21
+2025-01-13,Yeshwanthpur,Headache,2
+2025-01-13,Yeshwanthpur,Fatigue,6
+2025-01-13,Yeshwanthpur,Cold or fever,6
+2025-01-13,Yeshwanthpur,Digestive issues,4
+2025-01-13,Yeshwanthpur,Sports injury,2
+2025-01-13,Yeshwanthpur,Sleep-related concern,6
+2025-01-20,Bannerghatta,Headache,11
+2025-01-20,Bannerghatta,Fatigue,6
+2025-01-20,Bannerghatta,Cold or fever,7
+2025-01-20,Bannerghatta,Digestive issues,7
+2025-01-20,Bannerghatta,Sports injury,4
+2025-01-20,Bannerghatta,Sleep-related concern,10
+2025-01-20,Bengaluru Central,Headache,35
+2025-01-20,Bengaluru Central,Fatigue,31
+2025-01-20,Bengaluru Central,Cold or fever,43
+2025-01-20,Bengaluru Central,Digestive issues,21
+2025-01-20,Bengaluru Central,Sports injury,17
+2025-01-20,Bengaluru Central,Sleep-related concern,30
+2025-01-20,Kengeri,Headache,18
+2025-01-20,Kengeri,Fatigue,21
+2025-01-20,Kengeri,Cold or fever,16
+2025-01-20,Kengeri,Digestive issues,11
+2025-01-20,Kengeri,Sports injury,15
+2025-01-20,Kengeri,Sleep-related concern,9
+2025-01-20,Yeshwanthpur,Headache,3
+2025-01-20,Yeshwanthpur,Fatigue,7
+2025-01-20,Yeshwanthpur,Cold or fever,4
+2025-01-20,Yeshwanthpur,Digestive issues,0
+2025-01-20,Yeshwanthpur,Sports injury,0
+2025-01-20,Yeshwanthpur,Sleep-related concern,4
+2025-01-27,Bannerghatta,Headache,6
+2025-01-27,Bannerghatta,Fatigue,6
+2025-01-27,Bannerghatta,Cold or fever,13
+2025-01-27,Bannerghatta,Digestive issues,5
+2025-01-27,Bannerghatta,Sports injury,1
+2025-01-27,Bannerghatta,Sleep-related concern,9
+2025-01-27,Bengaluru Central,Headache,45
+2025-01-27,Bengaluru Central,Fatigue,33
+2025-01-27,Bengaluru Central,Cold or fever,30
+2025-01-27,Bengaluru Central,Digestive issues,30
+2025-01-27,Bengaluru Central,Sports injury,17
+2025-01-27,Bengaluru Central,Sleep-related concern,25
+2025-01-27,Kengeri,Headache,16
+2025-01-27,Kengeri,Fatigue,15
+2025-01-27,Kengeri,Cold or fever,18
+2025-01-27,Kengeri,Digestive issues,6
+2025-01-27,Kengeri,Sports injury,10
+2025-01-27,Kengeri,Sleep-related concern,16
+2025-01-27,Yeshwanthpur,Headache,5
+2025-01-27,Yeshwanthpur,Fatigue,5
+2025-01-27,Yeshwanthpur,Cold or fever,4
+2025-01-27,Yeshwanthpur,Digestive issues,4
+2025-01-27,Yeshwanthpur,Sports injury,0
+2025-01-27,Yeshwanthpur,Sleep-related concern,3
+2025-02-03,Bannerghatta,Headache,12
+2025-02-03,Bannerghatta,Fatigue,13
+2025-02-03,Bannerghatta,Cold or fever,11
+2025-02-03,Bannerghatta,Digestive issues,2
+2025-02-03,Bannerghatta,Sports injury,4
+2025-02-03,Bannerghatta,Sleep-related concern,6
+2025-02-03,Bengaluru Central,Headache,39
+2025-02-03,Bengaluru Central,Fatigue,37
+2025-02-03,Bengaluru Central,Cold or fever,35
+2025-02-03,Bengaluru Central,Digestive issues,21
+2025-02-03,Bengaluru Central,Sports injury,19
+2025-02-03,Bengaluru Central,Sleep-related concern,22
+2025-02-03,Kengeri,Headache,27
+2025-02-03,Kengeri,Fatigue,18
+2025-02-03,Kengeri,Cold or fever,19
+2025-02-03,Kengeri,Digestive issues,10
+2025-02-03,Kengeri,Sports injury,7
+2025-02-03,Kengeri,Sleep-related concern,8
+2025-02-03,Yeshwanthpur,Headache,5
+2025-02-03,Yeshwanthpur,Fatigue,7
+2025-02-03,Yeshwanthpur,Cold or fever,5
+2025-02-03,Yeshwanthpur,Digestive issues,2
+2025-02-03,Yeshwanthpur,Sports injury,2
+2025-02-03,Yeshwanthpur,Sleep-related concern,2
+2025-02-10,Bannerghatta,Headache,11
+2025-02-10,Bannerghatta,Fatigue,7
+2025-02-10,Bannerghatta,Cold or fever,8
+2025-02-10,Bannerghatta,Digestive issues,3
+2025-02-10,Bannerghatta,Sports injury,4
+2025-02-10,Bannerghatta,Sleep-related concern,7
+2025-02-10,Bengaluru Central,Headache,34
+2025-02-10,Bengaluru Central,Fatigue,31
+2025-02-10,Bengaluru Central,Cold or fever,38
+2025-02-10,Bengaluru Central,Digestive issues,23
+2025-02-10,Bengaluru Central,Sports injury,12
+2025-02-10,Bengaluru Central,Sleep-related concern,24
+2025-02-10,Kengeri,Headache,16
+2025-02-10,Kengeri,Fatigue,19
+2025-02-10,Kengeri,Cold or fever,21
+2025-02-10,Kengeri,Digestive issues,14
+2025-02-10,Kengeri,Sports injury,11
+2025-02-10,Kengeri,Sleep-related concern,20
+2025-02-10,Yeshwanthpur,Headache,8
+2025-02-10,Yeshwanthpur,Fatigue,4
+2025-02-10,Yeshwanthpur,Cold or fever,6
+2025-02-10,Yeshwanthpur,Digestive issues,5
+2025-02-10,Yeshwanthpur,Sports injury,6
+2025-02-10,Yeshwanthpur,Sleep-related concern,5
+2025-02-17,Bannerghatta,Headache,11
+2025-02-17,Bannerghatta,Fatigue,7
+2025-02-17,Bannerghatta,Cold or fever,8
+2025-02-17,Bannerghatta,Digestive issues,6
+2025-02-17,Bannerghatta,Sports injury,4
+2025-02-17,Bannerghatta,Sleep-related concern,4
+2025-02-17,Bengaluru Central,Headache,38
+2025-02-17,Bengaluru Central,Fatigue,20
+2025-02-17,Bengaluru Central,Cold or fever,34
+2025-02-17,Bengaluru Central,Digestive issues,20
+2025-02-17,Bengaluru Central,Sports injury,12
+2025-02-17,Bengaluru Central,Sleep-related concern,26
+2025-02-17,Kengeri,Headache,15
+2025-02-17,Kengeri,Fatigue,20
+2025-02-17,Kengeri,Cold or fever,19
+2025-02-17,Kengeri,Digestive issues,15
+2025-02-17,Kengeri,Sports injury,7
+2025-02-17,Kengeri,Sleep-related concern,16
+2025-02-17,Yeshwanthpur,Headache,6
+2025-02-17,Yeshwanthpur,Fatigue,5
+2025-02-17,Yeshwanthpur,Cold or fever,9
+2025-02-17,Yeshwanthpur,Digestive issues,3
+2025-02-17,Yeshwanthpur,Sports injury,1
+2025-02-17,Yeshwanthpur,Sleep-related concern,4
+2025-02-24,Bannerghatta,Headache,10
+2025-02-24,Bannerghatta,Fatigue,8
+2025-02-24,Bannerghatta,Cold or fever,8
+2025-02-24,Bannerghatta,Digestive issues,6
+2025-02-24,Bannerghatta,Sports injury,7
+2025-02-24,Bannerghatta,Sleep-related concern,7
+2025-02-24,Bengaluru Central,Headache,34
+2025-02-24,Bengaluru Central,Fatigue,38
+2025-02-24,Bengaluru Central,Cold or fever,42
+2025-02-24,Bengaluru Central,Digestive issues,12
+2025-02-24,Bengaluru Central,Sports injury,19
+2025-02-24,Bengaluru Central,Sleep-related concern,35
+2025-02-24,Kengeri,Headache,26
+2025-02-24,Kengeri,Fatigue,18
+2025-02-24,Kengeri,Cold or fever,19
+2025-02-24,Kengeri,Digestive issues,11
+2025-02-24,Kengeri,Sports injury,9
+2025-02-24,Kengeri,Sleep-related concern,11
+2025-02-24,Yeshwanthpur,Headache,8
+2025-02-24,Yeshwanthpur,Fatigue,3
+2025-02-24,Yeshwanthpur,Cold or fever,3
+2025-02-24,Yeshwanthpur,Digestive issues,4
+2025-02-24,Yeshwanthpur,Sports injury,5
+2025-02-24,Yeshwanthpur,Sleep-related concern,7
+2025-03-03,Bannerghatta,Headache,4
+2025-03-03,Bannerghatta,Fatigue,7
+2025-03-03,Bannerghatta,Cold or fever,13
+2025-03-03,Bannerghatta,Digestive issues,7
+2025-03-03,Bannerghatta,Sports injury,2
+2025-03-03,Bannerghatta,Sleep-related concern,5
+2025-03-03,Bengaluru Central,Headache,32
+2025-03-03,Bengaluru Central,Fatigue,34
+2025-03-03,Bengaluru Central,Cold or fever,40
+2025-03-03,Bengaluru Central,Digestive issues,22
+2025-03-03,Bengaluru Central,Sports injury,26
+2025-03-03,Bengaluru Central,Sleep-related concern,29
+2025-03-03,Kengeri,Headache,27
+2025-03-03,Kengeri,Fatigue,22
+2025-03-03,Kengeri,Cold or fever,17
+2025-03-03,Kengeri,Digestive issues,11
+2025-03-03,Kengeri,Sports injury,5
+2025-03-03,Kengeri,Sleep-related concern,11
+2025-03-03,Yeshwanthpur,Headache,3
+2025-03-03,Yeshwanthpur,Fatigue,4
+2025-03-03,Yeshwanthpur,Cold or fever,1
+2025-03-03,Yeshwanthpur,Digestive issues,4
+2025-03-03,Yeshwanthpur,Sports injury,3
+2025-03-03,Yeshwanthpur,Sleep-related concern,2
+2025-03-10,Bannerghatta,Headache,5
+2025-03-10,Bannerghatta,Fatigue,7
+2025-03-10,Bannerghatta,Cold or fever,9
+2025-03-10,Bannerghatta,Digestive issues,5
+2025-03-10,Bannerghatta,Sports injury,1
+2025-03-10,Bannerghatta,Sleep-related concern,6
+2025-03-10,Bengaluru Central,Headache,26
+2025-03-10,Bengaluru Central,Fatigue,44
+2025-03-10,Bengaluru Central,Cold or fever,34
+2025-03-10,Bengaluru Central,Digestive issues,19
+2025-03-10,Bengaluru Central,Sports injury,12
+2025-03-10,Bengaluru Central,Sleep-related concern,27
+2025-03-10,Kengeri,Headache,25
+2025-03-10,Kengeri,Fatigue,21
+2025-03-10,Kengeri,Cold or fever,17
+2025-03-10,Kengeri,Digestive issues,11
+2025-03-10,Kengeri,Sports injury,5
+2025-03-10,Kengeri,Sleep-related concern,20
+2025-03-10,Yeshwanthpur,Headache,3
+2025-03-10,Yeshwanthpur,Fatigue,6
+2025-03-10,Yeshwanthpur,Cold or fever,12
+2025-03-10,Yeshwanthpur,Digestive issues,3
+2025-03-10,Yeshwanthpur,Sports injury,4
+2025-03-10,Yeshwanthpur,Sleep-related concern,4
+2025-03-17,Bannerghatta,Headache,9
+2025-03-17,Bannerghatta,Fatigue,12
+2025-03-17,Bannerghatta,Cold or fever,6
+2025-03-17,Bannerghatta,Digestive issues,7
+2025-03-17,Bannerghatta,Sports injury,2
+2025-03-17,Bannerghatta,Sleep-related concern,4
+2025-03-17,Bengaluru Central,Headache,47
+2025-03-17,Bengaluru Central,Fatigue,44
+2025-03-17,Bengaluru Central,Cold or fever,41
+2025-03-17,Bengaluru Central,Digestive issues,29
+2025-03-17,Bengaluru Central,Sports injury,22
+2025-03-17,Bengaluru Central,Sleep-related concern,33
+2025-03-17,Kengeri,Headache,26
+2025-03-17,Kengeri,Fatigue,26
+2025-03-17,Kengeri,Cold or fever,17
+2025-03-17,Kengeri,Digestive issues,17
+2025-03-17,Kengeri,Sports injury,12
+2025-03-17,Kengeri,Sleep-related concern,19
+2025-03-17,Yeshwanthpur,Headache,9
+2025-03-17,Yeshwanthpur,Fatigue,11
+2025-03-17,Yeshwanthpur,Cold or fever,7
+2025-03-17,Yeshwanthpur,Digestive issues,2
+2025-03-17,Yeshwanthpur,Sports injury,3
+2025-03-17,Yeshwanthpur,Sleep-related concern,5
+2025-03-24,Bannerghatta,Headache,4
+2025-03-24,Bannerghatta,Fatigue,15
+2025-03-24,Bannerghatta,Cold or fever,12
+2025-03-24,Bannerghatta,Digestive issues,13
+2025-03-24,Bannerghatta,Sports injury,4
+2025-03-24,Bannerghatta,Sleep-related concern,13
+2025-03-24,Bengaluru Central,Headache,62
+2025-03-24,Bengaluru Central,Fatigue,52
+2025-03-24,Bengaluru Central,Cold or fever,50
+2025-03-24,Bengaluru Central,Digestive issues,18
+2025-03-24,Bengaluru Central,Sports injury,27
+2025-03-24,Bengaluru Central,Sleep-related concern,32
+2025-03-24,Kengeri,Headache,30
+2025-03-24,Kengeri,Fatigue,19
+2025-03-24,Kengeri,Cold or fever,21
+2025-03-24,Kengeri,Digestive issues,13
+2025-03-24,Kengeri,Sports injury,12
+2025-03-24,Kengeri,Sleep-related concern,33
+2025-03-24,Yeshwanthpur,Headache,12
+2025-03-24,Yeshwanthpur,Fatigue,11
+2025-03-24,Yeshwanthpur,Cold or fever,9
+2025-03-24,Yeshwanthpur,Digestive issues,6
+2025-03-24,Yeshwanthpur,Sports injury,2
+2025-03-24,Yeshwanthpur,Sleep-related concern,7
+2025-03-31,Bannerghatta,Headache,9
+2025-03-31,Bannerghatta,Fatigue,21
+2025-03-31,Bannerghatta,Cold or fever,18
+2025-03-31,Bannerghatta,Digestive issues,10
+2025-03-31,Bannerghatta,Sports injury,8
+2025-03-31,Bannerghatta,Sleep-related concern,7
+2025-03-31,Bengaluru Central,Headache,46
+2025-03-31,Bengaluru Central,Fatigue,46
+2025-03-31,Bengaluru Central,Cold or fever,59
+2025-03-31,Bengaluru Central,Digestive issues,23
+2025-03-31,Bengaluru Central,Sports injury,20
+2025-03-31,Bengaluru Central,Sleep-related concern,31
+2025-03-31,Kengeri,Headache,42
+2025-03-31,Kengeri,Fatigue,22
+2025-03-31,Kengeri,Cold or fever,18
+2025-03-31,Kengeri,Digestive issues,21
+2025-03-31,Kengeri,Sports injury,6
+2025-03-31,Kengeri,Sleep-related concern,14
+2025-03-31,Yeshwanthpur,Headache,5
+2025-03-31,Yeshwanthpur,Fatigue,6
+2025-03-31,Yeshwanthpur,Cold or fever,5
+2025-03-31,Yeshwanthpur,Digestive issues,4
+2025-03-31,Yeshwanthpur,Sports injury,2
+2025-03-31,Yeshwanthpur,Sleep-related concern,7
+2025-04-07,Bannerghatta,Headache,9
+2025-04-07,Bannerghatta,Fatigue,15
+2025-04-07,Bannerghatta,Cold or fever,11
+2025-04-07,Bannerghatta,Digestive issues,6
+2025-04-07,Bannerghatta,Sports injury,4
+2025-04-07,Bannerghatta,Sleep-related concern,9
+2025-04-07,Bengaluru Central,Headache,47
+2025-04-07,Bengaluru Central,Fatigue,39
+2025-04-07,Bengaluru Central,Cold or fever,34
+2025-04-07,Bengaluru Central,Digestive issues,34
+2025-04-07,Bengaluru Central,Sports injury,20
+2025-04-07,Bengaluru Central,Sleep-related concern,35
+2025-04-07,Kengeri,Headache,25
+2025-04-07,Kengeri,Fatigue,22
+2025-04-07,Kengeri,Cold or fever,23
+2025-04-07,Kengeri,Digestive issues,15
+2025-04-07,Kengeri,Sports injury,12
+2025-04-07,Kengeri,Sleep-related concern,27
+2025-04-07,Yeshwanthpur,Headache,6
+2025-04-07,Yeshwanthpur,Fatigue,13
+2025-04-07,Yeshwanthpur,Cold or fever,6
+2025-04-07,Yeshwanthpur,Digestive issues,3
+2025-04-07,Yeshwanthpur,Sports injury,3
+2025-04-07,Yeshwanthpur,Sleep-related concern,9
+2025-04-14,Bannerghatta,Headache,12
+2025-04-14,Bannerghatta,Fatigue,16
+2025-04-14,Bannerghatta,Cold or fever,8
+2025-04-14,Bannerghatta,Digestive issues,5
+2025-04-14,Bannerghatta,Sports injury,5
+2025-04-14,Bannerghatta,Sleep-related concern,11
+2025-04-14,Bengaluru Central,Headache,53
+2025-04-14,Bengaluru Central,Fatigue,48
+2025-04-14,Bengaluru Central,Cold or fever,44
+2025-04-14,Bengaluru Central,Digestive issues,24
+2025-04-14,Bengaluru Central,Sports injury,20
+2025-04-14,Bengaluru Central,Sleep-related concern,41
+2025-04-14,Kengeri,Headache,30
+2025-04-14,Kengeri,Fatigue,31
+2025-04-14,Kengeri,Cold or fever,17
+2025-04-14,Kengeri,Digestive issues,18
+2025-04-14,Kengeri,Sports injury,10
+2025-04-14,Kengeri,Sleep-related concern,15
+2025-04-14,Yeshwanthpur,Headache,11
+2025-04-14,Yeshwanthpur,Fatigue,6
+2025-04-14,Yeshwanthpur,Cold or fever,8
+2025-04-14,Yeshwanthpur,Digestive issues,1
+2025-04-14,Yeshwanthpur,Sports injury,8
+2025-04-14,Yeshwanthpur,Sleep-related concern,9
+2025-04-21,Bannerghatta,Headache,15
+2025-04-21,Bannerghatta,Fatigue,5
+2025-04-21,Bannerghatta,Cold or fever,11
+2025-04-21,Bannerghatta,Digestive issues,3
+2025-04-21,Bannerghatta,Sports injury,4
+2025-04-21,Bannerghatta,Sleep-related concern,7
+2025-04-21,Bengaluru Central,Headache,32
+2025-04-21,Bengaluru Central,Fatigue,36
+2025-04-21,Bengaluru Central,Cold or fever,35
+2025-04-21,Bengaluru Central,Digestive issues,25
+2025-04-21,Bengaluru Central,Sports injury,17
+2025-04-21,Bengaluru Central,Sleep-related concern,21
+2025-04-21,Kengeri,Headache,16
+2025-04-21,Kengeri,Fatigue,21
+2025-04-21,Kengeri,Cold or fever,17
+2025-04-21,Kengeri,Digestive issues,17
+2025-04-21,Kengeri,Sports injury,6
+2025-04-21,Kengeri,Sleep-related concern,16
+2025-04-21,Yeshwanthpur,Headache,5
+2025-04-21,Yeshwanthpur,Fatigue,7
+2025-04-21,Yeshwanthpur,Cold or fever,5
+2025-04-21,Yeshwanthpur,Digestive issues,5
+2025-04-21,Yeshwanthpur,Sports injury,4
+2025-04-21,Yeshwanthpur,Sleep-related concern,4
+2025-04-28,Bannerghatta,Headache,6
+2025-04-28,Bannerghatta,Fatigue,10
+2025-04-28,Bannerghatta,Cold or fever,7
+2025-04-28,Bannerghatta,Digestive issues,5
+2025-04-28,Bannerghatta,Sports injury,5
+2025-04-28,Bannerghatta,Sleep-related concern,2
+2025-04-28,Bengaluru Central,Headache,37
+2025-04-28,Bengaluru Central,Fatigue,53
+2025-04-28,Bengaluru Central,Cold or fever,38
+2025-04-28,Bengaluru Central,Digestive issues,19
+2025-04-28,Bengaluru Central,Sports injury,21
+2025-04-28,Bengaluru Central,Sleep-related concern,22
+2025-04-28,Kengeri,Headache,28
+2025-04-28,Kengeri,Fatigue,16
+2025-04-28,Kengeri,Cold or fever,11
+2025-04-28,Kengeri,Digestive issues,11
+2025-04-28,Kengeri,Sports injury,17
+2025-04-28,Kengeri,Sleep-related concern,10
+2025-04-28,Yeshwanthpur,Headache,6
+2025-04-28,Yeshwanthpur,Fatigue,2
+2025-04-28,Yeshwanthpur,Cold or fever,5
+2025-04-28,Yeshwanthpur,Digestive issues,8
+2025-04-28,Yeshwanthpur,Sports injury,1
+2025-04-28,Yeshwanthpur,Sleep-related concern,4
+2025-05-05,Bannerghatta,Headache,11
+2025-05-05,Bannerghatta,Fatigue,14
+2025-05-05,Bannerghatta,Cold or fever,12
+2025-05-05,Bannerghatta,Digestive issues,4
+2025-05-05,Bannerghatta,Sports injury,1
+2025-05-05,Bannerghatta,Sleep-related concern,12
+2025-05-05,Bengaluru Central,Headache,40
+2025-05-05,Bengaluru Central,Fatigue,33
+2025-05-05,Bengaluru Central,Cold or fever,38
+2025-05-05,Bengaluru Central,Digestive issues,22
+2025-05-05,Bengaluru Central,Sports injury,17
+2025-05-05,Bengaluru Central,Sleep-related concern,33
+2025-05-05,Kengeri,Headache,17
+2025-05-05,Kengeri,Fatigue,15
+2025-05-05,Kengeri,Cold or fever,11
+2025-05-05,Kengeri,Digestive issues,9
+2025-05-05,Kengeri,Sports injury,11
+2025-05-05,Kengeri,Sleep-related concern,14
+2025-05-05,Yeshwanthpur,Headache,1
+2025-05-05,Yeshwanthpur,Fatigue,6
+2025-05-05,Yeshwanthpur,Cold or fever,5
+2025-05-05,Yeshwanthpur,Digestive issues,2
+2025-05-05,Yeshwanthpur,Sports injury,1
+2025-05-05,Yeshwanthpur,Sleep-related concern,7
+2025-05-12,Bannerghatta,Headache,11
+2025-05-12,Bannerghatta,Fatigue,9
+2025-05-12,Bannerghatta,Cold or fever,6
+2025-05-12,Bannerghatta,Digestive issues,1
+2025-05-12,Bannerghatta,Sports injury,4
+2025-05-12,Bannerghatta,Sleep-related concern,7
+2025-05-12,Bengaluru Central,Headache,32
+2025-05-12,Bengaluru Central,Fatigue,29
+2025-05-12,Bengaluru Central,Cold or fever,29
+2025-05-12,Bengaluru Central,Digestive issues,20
+2025-05-12,Bengaluru Central,Sports injury,15
+2025-05-12,Bengaluru Central,Sleep-related concern,25
+2025-05-12,Kengeri,Headache,23
+2025-05-12,Kengeri,Fatigue,19
+2025-05-12,Kengeri,Cold or fever,15
+2025-05-12,Kengeri,Digestive issues,15
+2025-05-12,Kengeri,Sports injury,14
+2025-05-12,Kengeri,Sleep-related concern,16
+2025-05-12,Yeshwanthpur,Headache,7
+2025-05-12,Yeshwanthpur,Fatigue,4
+2025-05-12,Yeshwanthpur,Cold or fever,4
+2025-05-12,Yeshwanthpur,Digestive issues,2
+2025-05-12,Yeshwanthpur,Sports injury,2
+2025-05-12,Yeshwanthpur,Sleep-related concern,3
+2025-05-19,Bannerghatta,Headache,8
+2025-05-19,Bannerghatta,Fatigue,7
+2025-05-19,Bannerghatta,Cold or fever,15
+2025-05-19,Bannerghatta,Digestive issues,6
+2025-05-19,Bannerghatta,Sports injury,4
+2025-05-19,Bannerghatta,Sleep-related concern,5
+2025-05-19,Bengaluru Central,Headache,31
+2025-05-19,Bengaluru Central,Fatigue,36
+2025-05-19,Bengaluru Central,Cold or fever,27
+2025-05-19,Bengaluru Central,Digestive issues,20
+2025-05-19,Bengaluru Central,Sports injury,17
+2025-05-19,Bengaluru Central,Sleep-related concern,18
+2025-05-19,Kengeri,Headache,21
+2025-05-19,Kengeri,Fatigue,26
+2025-05-19,Kengeri,Cold or fever,19
+2025-05-19,Kengeri,Digestive issues,14
+2025-05-19,Kengeri,Sports injury,4
+2025-05-19,Kengeri,Sleep-related concern,16
+2025-05-19,Yeshwanthpur,Headache,8
+2025-05-19,Yeshwanthpur,Fatigue,6
+2025-05-19,Yeshwanthpur,Cold or fever,11
+2025-05-19,Yeshwanthpur,Digestive issues,4
+2025-05-19,Yeshwanthpur,Sports injury,1
+2025-05-19,Yeshwanthpur,Sleep-related concern,4
+2025-05-26,Bannerghatta,Headache,15
+2025-05-26,Bannerghatta,Fatigue,5
+2025-05-26,Bannerghatta,Cold or fever,14
+2025-05-26,Bannerghatta,Digestive issues,7
+2025-05-26,Bannerghatta,Sports injury,5
+2025-05-26,Bannerghatta,Sleep-related concern,7
+2025-05-26,Bengaluru Central,Headache,46
+2025-05-26,Bengaluru Central,Fatigue,28
+2025-05-26,Bengaluru Central,Cold or fever,33
+2025-05-26,Bengaluru Central,Digestive issues,14
+2025-05-26,Bengaluru Central,Sports injury,14
+2025-05-26,Bengaluru Central,Sleep-related concern,24
+2025-05-26,Kengeri,Headache,19
+2025-05-26,Kengeri,Fatigue,22
+2025-05-26,Kengeri,Cold or fever,18
+2025-05-26,Kengeri,Digestive issues,9
+2025-05-26,Kengeri,Sports injury,6
+2025-05-26,Kengeri,Sleep-related concern,18
+2025-05-26,Yeshwanthpur,Headache,8
+2025-05-26,Yeshwanthpur,Fatigue,3
+2025-05-26,Yeshwanthpur,Cold or fever,9
+2025-05-26,Yeshwanthpur,Digestive issues,4
+2025-05-26,Yeshwanthpur,Sports injury,6
+2025-05-26,Yeshwanthpur,Sleep-related concern,4
+2025-06-02,Bannerghatta,Headache,8
+2025-06-02,Bannerghatta,Fatigue,14
+2025-06-02,Bannerghatta,Cold or fever,4
+2025-06-02,Bannerghatta,Digestive issues,8
+2025-06-02,Bannerghatta,Sports injury,3
+2025-06-02,Bannerghatta,Sleep-related concern,6
+2025-06-02,Bengaluru Central,Headache,32
+2025-06-02,Bengaluru Central,Fatigue,42
+2025-06-02,Bengaluru Central,Cold or fever,32
+2025-06-02,Bengaluru Central,Digestive issues,19
+2025-06-02,Bengaluru Central,Sports injury,19
+2025-06-02,Bengaluru Central,Sleep-related concern,30
+2025-06-02,Kengeri,Headache,25
+2025-06-02,Kengeri,Fatigue,20
+2025-06-02,Kengeri,Cold or fever,16
+2025-06-02,Kengeri,Digestive issues,11
+2025-06-02,Kengeri,Sports injury,14
+2025-06-02,Kengeri,Sleep-related concern,7
+2025-06-02,Yeshwanthpur,Headache,5
+2025-06-02,Yeshwanthpur,Fatigue,7
+2025-06-02,Yeshwanthpur,Cold or fever,9
+2025-06-02,Yeshwanthpur,Digestive issues,2
+2025-06-02,Yeshwanthpur,Sports injury,5
+2025-06-02,Yeshwanthpur,Sleep-related concern,5
+2025-06-09,Bannerghatta,Headache,7
+2025-06-09,Bannerghatta,Fatigue,8
+2025-06-09,Bannerghatta,Cold or fever,8
+2025-06-09,Bannerghatta,Digestive issues,1
+2025-06-09,Bannerghatta,Sports injury,4
+2025-06-09,Bannerghatta,Sleep-related concern,8
+2025-06-09,Bengaluru Central,Headache,34
+2025-06-09,Bengaluru Central,Fatigue,31
+2025-06-09,Bengaluru Central,Cold or fever,36
+2025-06-09,Bengaluru Central,Digestive issues,21
+2025-06-09,Bengaluru Central,Sports injury,14
+2025-06-09,Bengaluru Central,Sleep-related concern,21
+2025-06-09,Kengeri,Headache,20
+2025-06-09,Kengeri,Fatigue,12
+2025-06-09,Kengeri,Cold or fever,12
+2025-06-09,Kengeri,Digestive issues,10
+2025-06-09,Kengeri,Sports injury,8
+2025-06-09,Kengeri,Sleep-related concern,18
+2025-06-09,Yeshwanthpur,Headache,8
+2025-06-09,Yeshwanthpur,Fatigue,9
+2025-06-09,Yeshwanthpur,Cold or fever,2
+2025-06-09,Yeshwanthpur,Digestive issues,2
+2025-06-09,Yeshwanthpur,Sports injury,2
+2025-06-09,Yeshwanthpur,Sleep-related concern,7
+2025-06-16,Bannerghatta,Headache,8
+2025-06-16,Bannerghatta,Fatigue,9
+2025-06-16,Bannerghatta,Cold or fever,9
+2025-06-16,Bannerghatta,Digestive issues,10
+2025-06-16,Bannerghatta,Sports injury,1
+2025-06-16,Bannerghatta,Sleep-related concern,5
+2025-06-16,Bengaluru Central,Headache,37
+2025-06-16,Bengaluru Central,Fatigue,27
+2025-06-16,Bengaluru Central,Cold or fever,25
+2025-06-16,Bengaluru Central,Digestive issues,19
+2025-06-16,Bengaluru Central,Sports injury,18
+2025-06-16,Bengaluru Central,Sleep-related concern,27
+2025-06-16,Kengeri,Headache,25
+2025-06-16,Kengeri,Fatigue,17
+2025-06-16,Kengeri,Cold or fever,26
+2025-06-16,Kengeri,Digestive issues,8
+2025-06-16,Kengeri,Sports injury,4
+2025-06-16,Kengeri,Sleep-related concern,20
+2025-06-16,Yeshwanthpur,Headache,5
+2025-06-16,Yeshwanthpur,Fatigue,3
+2025-06-16,Yeshwanthpur,Cold or fever,8
+2025-06-16,Yeshwanthpur,Digestive issues,3
+2025-06-16,Yeshwanthpur,Sports injury,4
+2025-06-16,Yeshwanthpur,Sleep-related concern,7
+2025-06-23,Bannerghatta,Headache,14
+2025-06-23,Bannerghatta,Fatigue,4
+2025-06-23,Bannerghatta,Cold or fever,12
+2025-06-23,Bannerghatta,Digestive issues,2
+2025-06-23,Bannerghatta,Sports injury,7
+2025-06-23,Bannerghatta,Sleep-related concern,7
+2025-06-23,Bengaluru Central,Headache,35
+2025-06-23,Bengaluru Central,Fatigue,29
+2025-06-23,Bengaluru Central,Cold or fever,37
+2025-06-23,Bengaluru Central,Digestive issues,22
+2025-06-23,Bengaluru Central,Sports injury,13
+2025-06-23,Bengaluru Central,Sleep-related concern,37
+2025-06-23,Kengeri,Headache,20
+2025-06-23,Kengeri,Fatigue,29
+2025-06-23,Kengeri,Cold or fever,19
+2025-06-23,Kengeri,Digestive issues,22
+2025-06-23,Kengeri,Sports injury,13
+2025-06-23,Kengeri,Sleep-related concern,13
+2025-06-23,Yeshwanthpur,Headache,6
+2025-06-23,Yeshwanthpur,Fatigue,4
+2025-06-23,Yeshwanthpur,Cold or fever,6
+2025-06-23,Yeshwanthpur,Digestive issues,3
+2025-06-23,Yeshwanthpur,Sports injury,2
+2025-06-23,Yeshwanthpur,Sleep-related concern,7
+2025-06-30,Bannerghatta,Headache,12
+2025-06-30,Bannerghatta,Fatigue,11
+2025-06-30,Bannerghatta,Cold or fever,8
+2025-06-30,Bannerghatta,Digestive issues,8
+2025-06-30,Bannerghatta,Sports injury,5
+2025-06-30,Bannerghatta,Sleep-related concern,7
+2025-06-30,Bengaluru Central,Headache,41
+2025-06-30,Bengaluru Central,Fatigue,20
+2025-06-30,Bengaluru Central,Cold or fever,24
+2025-06-30,Bengaluru Central,Digestive issues,20
+2025-06-30,Bengaluru Central,Sports injury,25
+2025-06-30,Bengaluru Central,Sleep-related concern,20
+2025-06-30,Kengeri,Headache,18
+2025-06-30,Kengeri,Fatigue,21
+2025-06-30,Kengeri,Cold or fever,19
+2025-06-30,Kengeri,Digestive issues,9
+2025-06-30,Kengeri,Sports injury,7
+2025-06-30,Kengeri,Sleep-related concern,11
+2025-06-30,Yeshwanthpur,Headache,5
+2025-06-30,Yeshwanthpur,Fatigue,7
+2025-06-30,Yeshwanthpur,Cold or fever,7
+2025-06-30,Yeshwanthpur,Digestive issues,3
+2025-06-30,Yeshwanthpur,Sports injury,0
+2025-06-30,Yeshwanthpur,Sleep-related concern,3
+2025-07-07,Bannerghatta,Headache,7
+2025-07-07,Bannerghatta,Fatigue,17
+2025-07-07,Bannerghatta,Cold or fever,4
+2025-07-07,Bannerghatta,Digestive issues,4
+2025-07-07,Bannerghatta,Sports injury,4
+2025-07-07,Bannerghatta,Sleep-related concern,9
+2025-07-07,Bengaluru Central,Headache,47
+2025-07-07,Bengaluru Central,Fatigue,28
+2025-07-07,Bengaluru Central,Cold or fever,39
+2025-07-07,Bengaluru Central,Digestive issues,21
+2025-07-07,Bengaluru Central,Sports injury,9
+2025-07-07,Bengaluru Central,Sleep-related concern,26
+2025-07-07,Kengeri,Headache,15
+2025-07-07,Kengeri,Fatigue,22
+2025-07-07,Kengeri,Cold or fever,19
+2025-07-07,Kengeri,Digestive issues,9
+2025-07-07,Kengeri,Sports injury,5
+2025-07-07,Kengeri,Sleep-related concern,15
+2025-07-07,Yeshwanthpur,Headache,1
+2025-07-07,Yeshwanthpur,Fatigue,5
+2025-07-07,Yeshwanthpur,Cold or fever,1
+2025-07-07,Yeshwanthpur,Digestive issues,6
+2025-07-07,Yeshwanthpur,Sports injury,2
+2025-07-07,Yeshwanthpur,Sleep-related concern,3
+2025-07-14,Bannerghatta,Headache,5
+2025-07-14,Bannerghatta,Fatigue,10
+2025-07-14,Bannerghatta,Cold or fever,13
+2025-07-14,Bannerghatta,Digestive issues,4
+2025-07-14,Bannerghatta,Sports injury,1
+2025-07-14,Bannerghatta,Sleep-related concern,3
+2025-07-14,Bengaluru Central,Headache,38
+2025-07-14,Bengaluru Central,Fatigue,35
+2025-07-14,Bengaluru Central,Cold or fever,45
+2025-07-14,Bengaluru Central,Digestive issues,21
+2025-07-14,Bengaluru Central,Sports injury,18
+2025-07-14,Bengaluru Central,Sleep-related concern,31
+2025-07-14,Kengeri,Headache,13
+2025-07-14,Kengeri,Fatigue,23
+2025-07-14,Kengeri,Cold or fever,26
+2025-07-14,Kengeri,Digestive issues,12
+2025-07-14,Kengeri,Sports injury,16
+2025-07-14,Kengeri,Sleep-related concern,12
+2025-07-14,Yeshwanthpur,Headache,7
+2025-07-14,Yeshwanthpur,Fatigue,8
+2025-07-14,Yeshwanthpur,Cold or fever,8
+2025-07-14,Yeshwanthpur,Digestive issues,3
+2025-07-14,Yeshwanthpur,Sports injury,4
+2025-07-14,Yeshwanthpur,Sleep-related concern,5
+2025-07-21,Bannerghatta,Headache,12
+2025-07-21,Bannerghatta,Fatigue,10
+2025-07-21,Bannerghatta,Cold or fever,9
+2025-07-21,Bannerghatta,Digestive issues,3
+2025-07-21,Bannerghatta,Sports injury,2
+2025-07-21,Bannerghatta,Sleep-related concern,6
+2025-07-21,Bengaluru Central,Headache,30
+2025-07-21,Bengaluru Central,Fatigue,46
+2025-07-21,Bengaluru Central,Cold or fever,30
+2025-07-21,Bengaluru Central,Digestive issues,28
+2025-07-21,Bengaluru Central,Sports injury,14
+2025-07-21,Bengaluru Central,Sleep-related concern,29
+2025-07-21,Kengeri,Headache,15
+2025-07-21,Kengeri,Fatigue,20
+2025-07-21,Kengeri,Cold or fever,20
+2025-07-21,Kengeri,Digestive issues,14
+2025-07-21,Kengeri,Sports injury,16
+2025-07-21,Kengeri,Sleep-related concern,15
+2025-07-21,Yeshwanthpur,Headache,6
+2025-07-21,Yeshwanthpur,Fatigue,4
+2025-07-21,Yeshwanthpur,Cold or fever,10
+2025-07-21,Yeshwanthpur,Digestive issues,1
+2025-07-21,Yeshwanthpur,Sports injury,2
+2025-07-21,Yeshwanthpur,Sleep-related concern,2
+2025-07-28,Bannerghatta,Headache,6
+2025-07-28,Bannerghatta,Fatigue,10
+2025-07-28,Bannerghatta,Cold or fever,14
+2025-07-28,Bannerghatta,Digestive issues,7
+2025-07-28,Bannerghatta,Sports injury,7
+2025-07-28,Bannerghatta,Sleep-related concern,3
+2025-07-28,Bengaluru Central,Headache,47
+2025-07-28,Bengaluru Central,Fatigue,43
+2025-07-28,Bengaluru Central,Cold or fever,38
+2025-07-28,Bengaluru Central,Digestive issues,29
+2025-07-28,Bengaluru Central,Sports injury,23
+2025-07-28,Bengaluru Central,Sleep-related concern,22
+2025-07-28,Kengeri,Headache,22
+2025-07-28,Kengeri,Fatigue,18
+2025-07-28,Kengeri,Cold or fever,18
+2025-07-28,Kengeri,Digestive issues,17
+2025-07-28,Kengeri,Sports injury,10
+2025-07-28,Kengeri,Sleep-related concern,18
+2025-07-28,Yeshwanthpur,Headache,8
+2025-07-28,Yeshwanthpur,Fatigue,9
+2025-07-28,Yeshwanthpur,Cold or fever,4
+2025-07-28,Yeshwanthpur,Digestive issues,0
+2025-07-28,Yeshwanthpur,Sports injury,6
+2025-07-28,Yeshwanthpur,Sleep-related concern,5
+2025-08-04,Bannerghatta,Headache,17
+2025-08-04,Bannerghatta,Fatigue,15
+2025-08-04,Bannerghatta,Cold or fever,14
+2025-08-04,Bannerghatta,Digestive issues,10
+2025-08-04,Bannerghatta,Sports injury,7
+2025-08-04,Bannerghatta,Sleep-related concern,4
+2025-08-04,Bengaluru Central,Headache,38
+2025-08-04,Bengaluru Central,Fatigue,37
+2025-08-04,Bengaluru Central,Cold or fever,35
+2025-08-04,Bengaluru Central,Digestive issues,24
+2025-08-04,Bengaluru Central,Sports injury,17
+2025-08-04,Bengaluru Central,Sleep-related concern,30
+2025-08-04,Kengeri,Headache,16
+2025-08-04,Kengeri,Fatigue,16
+2025-08-04,Kengeri,Cold or fever,13
+2025-08-04,Kengeri,Digestive issues,20
+2025-08-04,Kengeri,Sports injury,10
+2025-08-04,Kengeri,Sleep-related concern,13
+2025-08-04,Yeshwanthpur,Headache,5
+2025-08-04,Yeshwanthpur,Fatigue,3
+2025-08-04,Yeshwanthpur,Cold or fever,6
+2025-08-04,Yeshwanthpur,Digestive issues,3
+2025-08-04,Yeshwanthpur,Sports injury,3
+2025-08-04,Yeshwanthpur,Sleep-related concern,5
+2025-08-11,Bannerghatta,Headache,9
+2025-08-11,Bannerghatta,Fatigue,6
+2025-08-11,Bannerghatta,Cold or fever,10
+2025-08-11,Bannerghatta,Digestive issues,8
+2025-08-11,Bannerghatta,Sports injury,3
+2025-08-11,Bannerghatta,Sleep-related concern,7
+2025-08-11,Bengaluru Central,Headache,43
+2025-08-11,Bengaluru Central,Fatigue,38
+2025-08-11,Bengaluru Central,Cold or fever,37
+2025-08-11,Bengaluru Central,Digestive issues,28
+2025-08-11,Bengaluru Central,Sports injury,16
+2025-08-11,Bengaluru Central,Sleep-related concern,22
+2025-08-11,Kengeri,Headache,23
+2025-08-11,Kengeri,Fatigue,21
+2025-08-11,Kengeri,Cold or fever,14
+2025-08-11,Kengeri,Digestive issues,13
+2025-08-11,Kengeri,Sports injury,6
+2025-08-11,Kengeri,Sleep-related concern,11
+2025-08-11,Yeshwanthpur,Headache,7
+2025-08-11,Yeshwanthpur,Fatigue,3
+2025-08-11,Yeshwanthpur,Cold or fever,9
+2025-08-11,Yeshwanthpur,Digestive issues,6
+2025-08-11,Yeshwanthpur,Sports injury,1
+2025-08-11,Yeshwanthpur,Sleep-related concern,5
+2025-08-18,Bannerghatta,Headache,7
+2025-08-18,Bannerghatta,Fatigue,8
+2025-08-18,Bannerghatta,Cold or fever,13
+2025-08-18,Bannerghatta,Digestive issues,7
+2025-08-18,Bannerghatta,Sports injury,2
+2025-08-18,Bannerghatta,Sleep-related concern,6
+2025-08-18,Bengaluru Central,Headache,36
+2025-08-18,Bengaluru Central,Fatigue,30
+2025-08-18,Bengaluru Central,Cold or fever,39
+2025-08-18,Bengaluru Central,Digestive issues,24
+2025-08-18,Bengaluru Central,Sports injury,13
+2025-08-18,Bengaluru Central,Sleep-related concern,23
+2025-08-18,Kengeri,Headache,17
+2025-08-18,Kengeri,Fatigue,21
+2025-08-18,Kengeri,Cold or fever,24
+2025-08-18,Kengeri,Digestive issues,10
+2025-08-18,Kengeri,Sports injury,12
+2025-08-18,Kengeri,Sleep-related concern,18
+2025-08-18,Yeshwanthpur,Headache,9
+2025-08-18,Yeshwanthpur,Fatigue,4
+2025-08-18,Yeshwanthpur,Cold or fever,4
+2025-08-18,Yeshwanthpur,Digestive issues,9
+2025-08-18,Yeshwanthpur,Sports injury,4
+2025-08-18,Yeshwanthpur,Sleep-related concern,3
+2025-08-25,Bannerghatta,Headache,14
+2025-08-25,Bannerghatta,Fatigue,12
+2025-08-25,Bannerghatta,Cold or fever,10
+2025-08-25,Bannerghatta,Digestive issues,7
+2025-08-25,Bannerghatta,Sports injury,5
+2025-08-25,Bannerghatta,Sleep-related concern,2
+2025-08-25,Bengaluru Central,Headache,44
+2025-08-25,Bengaluru Central,Fatigue,31
+2025-08-25,Bengaluru Central,Cold or fever,42
+2025-08-25,Bengaluru Central,Digestive issues,29
+2025-08-25,Bengaluru Central,Sports injury,20
+2025-08-25,Bengaluru Central,Sleep-related concern,34
+2025-08-25,Kengeri,Headache,19
+2025-08-25,Kengeri,Fatigue,16
+2025-08-25,Kengeri,Cold or fever,14
+2025-08-25,Kengeri,Digestive issues,9
+2025-08-25,Kengeri,Sports injury,14
+2025-08-25,Kengeri,Sleep-related concern,9
+2025-08-25,Yeshwanthpur,Headache,5
+2025-08-25,Yeshwanthpur,Fatigue,7
+2025-08-25,Yeshwanthpur,Cold or fever,2
+2025-08-25,Yeshwanthpur,Digestive issues,4
+2025-08-25,Yeshwanthpur,Sports injury,6
+2025-08-25,Yeshwanthpur,Sleep-related concern,1
+2025-09-01,Bannerghatta,Headache,8
+2025-09-01,Bannerghatta,Fatigue,9
+2025-09-01,Bannerghatta,Cold or fever,13
+2025-09-01,Bannerghatta,Digestive issues,5
+2025-09-01,Bannerghatta,Sports injury,6
+2025-09-01,Bannerghatta,Sleep-related concern,6
+2025-09-01,Bengaluru Central,Headache,34
+2025-09-01,Bengaluru Central,Fatigue,36
+2025-09-01,Bengaluru Central,Cold or fever,41
+2025-09-01,Bengaluru Central,Digestive issues,16
+2025-09-01,Bengaluru Central,Sports injury,17
+2025-09-01,Bengaluru Central,Sleep-related concern,22
+2025-09-01,Kengeri,Headache,31
+2025-09-01,Kengeri,Fatigue,24
+2025-09-01,Kengeri,Cold or fever,15
+2025-09-01,Kengeri,Digestive issues,10
+2025-09-01,Kengeri,Sports injury,9
+2025-09-01,Kengeri,Sleep-related concern,9
+2025-09-01,Yeshwanthpur,Headache,2
+2025-09-01,Yeshwanthpur,Fatigue,4
+2025-09-01,Yeshwanthpur,Cold or fever,5
+2025-09-01,Yeshwanthpur,Digestive issues,2
+2025-09-01,Yeshwanthpur,Sports injury,2
+2025-09-01,Yeshwanthpur,Sleep-related concern,5
+2025-09-08,Bannerghatta,Headache,11
+2025-09-08,Bannerghatta,Fatigue,7
+2025-09-08,Bannerghatta,Cold or fever,9
+2025-09-08,Bannerghatta,Digestive issues,1
+2025-09-08,Bannerghatta,Sports injury,6
+2025-09-08,Bannerghatta,Sleep-related concern,9
+2025-09-08,Bengaluru Central,Headache,40
+2025-09-08,Bengaluru Central,Fatigue,30
+2025-09-08,Bengaluru Central,Cold or fever,43
+2025-09-08,Bengaluru Central,Digestive issues,18
+2025-09-08,Bengaluru Central,Sports injury,13
+2025-09-08,Bengaluru Central,Sleep-related concern,35
+2025-09-08,Kengeri,Headache,21
+2025-09-08,Kengeri,Fatigue,14
+2025-09-08,Kengeri,Cold or fever,19
+2025-09-08,Kengeri,Digestive issues,9
+2025-09-08,Kengeri,Sports injury,8
+2025-09-08,Kengeri,Sleep-related concern,24
+2025-09-08,Yeshwanthpur,Headache,7
+2025-09-08,Yeshwanthpur,Fatigue,5
+2025-09-08,Yeshwanthpur,Cold or fever,3
+2025-09-08,Yeshwanthpur,Digestive issues,7
+2025-09-08,Yeshwanthpur,Sports injury,1
+2025-09-08,Yeshwanthpur,Sleep-related concern,6
+2025-09-15,Bannerghatta,Headache,11
+2025-09-15,Bannerghatta,Fatigue,14
+2025-09-15,Bannerghatta,Cold or fever,2
+2025-09-15,Bannerghatta,Digestive issues,4
+2025-09-15,Bannerghatta,Sports injury,9
+2025-09-15,Bannerghatta,Sleep-related concern,7
+2025-09-15,Bengaluru Central,Headache,46
+2025-09-15,Bengaluru Central,Fatigue,29
+2025-09-15,Bengaluru Central,Cold or fever,41
+2025-09-15,Bengaluru Central,Digestive issues,24
+2025-09-15,Bengaluru Central,Sports injury,20
+2025-09-15,Bengaluru Central,Sleep-related concern,26
+2025-09-15,Kengeri,Headache,18
+2025-09-15,Kengeri,Fatigue,14
+2025-09-15,Kengeri,Cold or fever,13
+2025-09-15,Kengeri,Digestive issues,15
+2025-09-15,Kengeri,Sports injury,12
+2025-09-15,Kengeri,Sleep-related concern,16
+2025-09-15,Yeshwanthpur,Headache,3
+2025-09-15,Yeshwanthpur,Fatigue,7
+2025-09-15,Yeshwanthpur,Cold or fever,5
+2025-09-15,Yeshwanthpur,Digestive issues,2
+2025-09-15,Yeshwanthpur,Sports injury,3
+2025-09-15,Yeshwanthpur,Sleep-related concern,3
+2025-09-22,Bannerghatta,Headache,6
+2025-09-22,Bannerghatta,Fatigue,9
+2025-09-22,Bannerghatta,Cold or fever,9
+2025-09-22,Bannerghatta,Digestive issues,9
+2025-09-22,Bannerghatta,Sports injury,3
+2025-09-22,Bannerghatta,Sleep-related concern,3
+2025-09-22,Bengaluru Central,Headache,28
+2025-09-22,Bengaluru Central,Fatigue,41
+2025-09-22,Bengaluru Central,Cold or fever,28
+2025-09-22,Bengaluru Central,Digestive issues,18
+2025-09-22,Bengaluru Central,Sports injury,23
+2025-09-22,Bengaluru Central,Sleep-related concern,20
+2025-09-22,Kengeri,Headache,19
+2025-09-22,Kengeri,Fatigue,15
+2025-09-22,Kengeri,Cold or fever,22
+2025-09-22,Kengeri,Digestive issues,7
+2025-09-22,Kengeri,Sports injury,9
+2025-09-22,Kengeri,Sleep-related concern,19
+2025-09-22,Yeshwanthpur,Headache,6
+2025-09-22,Yeshwanthpur,Fatigue,4
+2025-09-22,Yeshwanthpur,Cold or fever,3
+2025-09-22,Yeshwanthpur,Digestive issues,0
+2025-09-22,Yeshwanthpur,Sports injury,5
+2025-09-22,Yeshwanthpur,Sleep-related concern,4
+2025-09-29,Bannerghatta,Headache,12
+2025-09-29,Bannerghatta,Fatigue,11
+2025-09-29,Bannerghatta,Cold or fever,7
+2025-09-29,Bannerghatta,Digestive issues,9
+2025-09-29,Bannerghatta,Sports injury,5
+2025-09-29,Bannerghatta,Sleep-related concern,12
+2025-09-29,Bengaluru Central,Headache,33
+2025-09-29,Bengaluru Central,Fatigue,34
+2025-09-29,Bengaluru Central,Cold or fever,42
+2025-09-29,Bengaluru Central,Digestive issues,22
+2025-09-29,Bengaluru Central,Sports injury,22
+2025-09-29,Bengaluru Central,Sleep-related concern,25
+2025-09-29,Kengeri,Headache,27
+2025-09-29,Kengeri,Fatigue,11
+2025-09-29,Kengeri,Cold or fever,10
+2025-09-29,Kengeri,Digestive issues,9
+2025-09-29,Kengeri,Sports injury,11
+2025-09-29,Kengeri,Sleep-related concern,11
+2025-09-29,Yeshwanthpur,Headache,6
+2025-09-29,Yeshwanthpur,Fatigue,4
+2025-09-29,Yeshwanthpur,Cold or fever,6
+2025-09-29,Yeshwanthpur,Digestive issues,5
+2025-09-29,Yeshwanthpur,Sports injury,4
+2025-09-29,Yeshwanthpur,Sleep-related concern,4
+2025-10-06,Bannerghatta,Headache,12
+2025-10-06,Bannerghatta,Fatigue,5
+2025-10-06,Bannerghatta,Cold or fever,7
+2025-10-06,Bannerghatta,Digestive issues,4
+2025-10-06,Bannerghatta,Sports injury,3
+2025-10-06,Bannerghatta,Sleep-related concern,10
+2025-10-06,Bengaluru Central,Headache,43
+2025-10-06,Bengaluru Central,Fatigue,44
+2025-10-06,Bengaluru Central,Cold or fever,33
+2025-10-06,Bengaluru Central,Digestive issues,26
+2025-10-06,Bengaluru Central,Sports injury,15
+2025-10-06,Bengaluru Central,Sleep-related concern,25
+2025-10-06,Kengeri,Headache,19
+2025-10-06,Kengeri,Fatigue,24
+2025-10-06,Kengeri,Cold or fever,20
+2025-10-06,Kengeri,Digestive issues,6
+2025-10-06,Kengeri,Sports injury,11
+2025-10-06,Kengeri,Sleep-related concern,11
+2025-10-06,Yeshwanthpur,Headache,6
+2025-10-06,Yeshwanthpur,Fatigue,6
+2025-10-06,Yeshwanthpur,Cold or fever,8
+2025-10-06,Yeshwanthpur,Digestive issues,0
+2025-10-06,Yeshwanthpur,Sports injury,4
+2025-10-06,Yeshwanthpur,Sleep-related concern,2
+2025-10-13,Bannerghatta,Headache,15
+2025-10-13,Bannerghatta,Fatigue,16
+2025-10-13,Bannerghatta,Cold or fever,12
+2025-10-13,Bannerghatta,Digestive issues,5
+2025-10-13,Bannerghatta,Sports injury,4
+2025-10-13,Bannerghatta,Sleep-related concern,11
+2025-10-13,Bengaluru Central,Headache,54
+2025-10-13,Bengaluru Central,Fatigue,53
+2025-10-13,Bengaluru Central,Cold or fever,49
+2025-10-13,Bengaluru Central,Digestive issues,16
+2025-10-13,Bengaluru Central,Sports injury,21
+2025-10-13,Bengaluru Central,Sleep-related concern,33
+2025-10-13,Kengeri,Headache,39
+2025-10-13,Kengeri,Fatigue,29
+2025-10-13,Kengeri,Cold or fever,22
+2025-10-13,Kengeri,Digestive issues,19
+2025-10-13,Kengeri,Sports injury,13
+2025-10-13,Kengeri,Sleep-related concern,27
+2025-10-13,Yeshwanthpur,Headache,7
+2025-10-13,Yeshwanthpur,Fatigue,6
+2025-10-13,Yeshwanthpur,Cold or fever,9
+2025-10-13,Yeshwanthpur,Digestive issues,10
+2025-10-13,Yeshwanthpur,Sports injury,6
+2025-10-13,Yeshwanthpur,Sleep-related concern,4
+2025-10-20,Bannerghatta,Headache,10
+2025-10-20,Bannerghatta,Fatigue,9
+2025-10-20,Bannerghatta,Cold or fever,11
+2025-10-20,Bannerghatta,Digestive issues,10
+2025-10-20,Bannerghatta,Sports injury,3
+2025-10-20,Bannerghatta,Sleep-related concern,10
+2025-10-20,Bengaluru Central,Headache,44
+2025-10-20,Bengaluru Central,Fatigue,50
+2025-10-20,Bengaluru Central,Cold or fever,43
+2025-10-20,Bengaluru Central,Digestive issues,27
+2025-10-20,Bengaluru Central,Sports injury,11
+2025-10-20,Bengaluru Central,Sleep-related concern,42
+2025-10-20,Kengeri,Headache,26
+2025-10-20,Kengeri,Fatigue,32
+2025-10-20,Kengeri,Cold or fever,21
+2025-10-20,Kengeri,Digestive issues,11
+2025-10-20,Kengeri,Sports injury,8
+2025-10-20,Kengeri,Sleep-related concern,26
+2025-10-20,Yeshwanthpur,Headache,10
+2025-10-20,Yeshwanthpur,Fatigue,10
+2025-10-20,Yeshwanthpur,Cold or fever,5
+2025-10-20,Yeshwanthpur,Digestive issues,3
+2025-10-20,Yeshwanthpur,Sports injury,2
+2025-10-20,Yeshwanthpur,Sleep-related concern,4
+2025-10-27,Bannerghatta,Headache,17
+2025-10-27,Bannerghatta,Fatigue,10
+2025-10-27,Bannerghatta,Cold or fever,12
+2025-10-27,Bannerghatta,Digestive issues,8
+2025-10-27,Bannerghatta,Sports injury,8
+2025-10-27,Bannerghatta,Sleep-related concern,10
+2025-10-27,Bengaluru Central,Headache,42
+2025-10-27,Bengaluru Central,Fatigue,48
+2025-10-27,Bengaluru Central,Cold or fever,39
+2025-10-27,Bengaluru Central,Digestive issues,35
+2025-10-27,Bengaluru Central,Sports injury,22
+2025-10-27,Bengaluru Central,Sleep-related concern,38
+2025-10-27,Kengeri,Headache,32
+2025-10-27,Kengeri,Fatigue,34
+2025-10-27,Kengeri,Cold or fever,27
+2025-10-27,Kengeri,Digestive issues,16
+2025-10-27,Kengeri,Sports injury,7
+2025-10-27,Kengeri,Sleep-related concern,19
+2025-10-27,Yeshwanthpur,Headache,9
+2025-10-27,Yeshwanthpur,Fatigue,9
+2025-10-27,Yeshwanthpur,Cold or fever,13
+2025-10-27,Yeshwanthpur,Digestive issues,2
+2025-10-27,Yeshwanthpur,Sports injury,2
+2025-10-27,Yeshwanthpur,Sleep-related concern,7
+2025-11-03,Bannerghatta,Headache,8
+2025-11-03,Bannerghatta,Fatigue,7
+2025-11-03,Bannerghatta,Cold or fever,11
+2025-11-03,Bannerghatta,Digestive issues,8
+2025-11-03,Bannerghatta,Sports injury,2
+2025-11-03,Bannerghatta,Sleep-related concern,14
+2025-11-03,Bengaluru Central,Headache,40
+2025-11-03,Bengaluru Central,Fatigue,51
+2025-11-03,Bengaluru Central,Cold or fever,42
+2025-11-03,Bengaluru Central,Digestive issues,26
+2025-11-03,Bengaluru Central,Sports injury,24
+2025-11-03,Bengaluru Central,Sleep-related concern,37
+2025-11-03,Kengeri,Headache,29
+2025-11-03,Kengeri,Fatigue,24
+2025-11-03,Kengeri,Cold or fever,23
+2025-11-03,Kengeri,Digestive issues,24
+2025-11-03,Kengeri,Sports injury,11
+2025-11-03,Kengeri,Sleep-related concern,10
+2025-11-03,Yeshwanthpur,Headache,7
+2025-11-03,Yeshwanthpur,Fatigue,7
+2025-11-03,Yeshwanthpur,Cold or fever,10
+2025-11-03,Yeshwanthpur,Digestive issues,4
+2025-11-03,Yeshwanthpur,Sports injury,2
+2025-11-03,Yeshwanthpur,Sleep-related concern,5
+2025-11-10,Bannerghatta,Headache,13
+2025-11-10,Bannerghatta,Fatigue,12
+2025-11-10,Bannerghatta,Cold or fever,11
+2025-11-10,Bannerghatta,Digestive issues,6
+2025-11-10,Bannerghatta,Sports injury,7
+2025-11-10,Bannerghatta,Sleep-related concern,16
+2025-11-10,Bengaluru Central,Headache,36
+2025-11-10,Bengaluru Central,Fatigue,60
+2025-11-10,Bengaluru Central,Cold or fever,48
+2025-11-10,Bengaluru Central,Digestive issues,29
+2025-11-10,Bengaluru Central,Sports injury,25
+2025-11-10,Bengaluru Central,Sleep-related concern,49
+2025-11-10,Kengeri,Headache,24
+2025-11-10,Kengeri,Fatigue,26
+2025-11-10,Kengeri,Cold or fever,26
+2025-11-10,Kengeri,Digestive issues,14
+2025-11-10,Kengeri,Sports injury,13
+2025-11-10,Kengeri,Sleep-related concern,18
+2025-11-10,Yeshwanthpur,Headache,8
+2025-11-10,Yeshwanthpur,Fatigue,4
+2025-11-10,Yeshwanthpur,Cold or fever,10
+2025-11-10,Yeshwanthpur,Digestive issues,3
+2025-11-10,Yeshwanthpur,Sports injury,8
+2025-11-10,Yeshwanthpur,Sleep-related concern,7
+2025-11-17,Bannerghatta,Headache,15
+2025-11-17,Bannerghatta,Fatigue,9
+2025-11-17,Bannerghatta,Cold or fever,13
+2025-11-17,Bannerghatta,Digestive issues,10
+2025-11-17,Bannerghatta,Sports injury,8
+2025-11-17,Bannerghatta,Sleep-related concern,8
+2025-11-17,Bengaluru Central,Headache,50
+2025-11-17,Bengaluru Central,Fatigue,49
+2025-11-17,Bengaluru Central,Cold or fever,47
+2025-11-17,Bengaluru Central,Digestive issues,29
+2025-11-17,Bengaluru Central,Sports injury,30
+2025-11-17,Bengaluru Central,Sleep-related concern,34
+2025-11-17,Kengeri,Headache,26
+2025-11-17,Kengeri,Fatigue,23
+2025-11-17,Kengeri,Cold or fever,25
+2025-11-17,Kengeri,Digestive issues,13
+2025-11-17,Kengeri,Sports injury,11
+2025-11-17,Kengeri,Sleep-related concern,21
+2025-11-17,Yeshwanthpur,Headache,7
+2025-11-17,Yeshwanthpur,Fatigue,6
+2025-11-17,Yeshwanthpur,Cold or fever,5
+2025-11-17,Yeshwanthpur,Digestive issues,3
+2025-11-17,Yeshwanthpur,Sports injury,2
+2025-11-17,Yeshwanthpur,Sleep-related concern,6
+2025-11-24,Bannerghatta,Headache,13
+2025-11-24,Bannerghatta,Fatigue,12
+2025-11-24,Bannerghatta,Cold or fever,17
+2025-11-24,Bannerghatta,Digestive issues,6
+2025-11-24,Bannerghatta,Sports injury,7
+2025-11-24,Bannerghatta,Sleep-related concern,7
+2025-11-24,Bengaluru Central,Headache,52
+2025-11-24,Bengaluru Central,Fatigue,51
+2025-11-24,Bengaluru Central,Cold or fever,55
+2025-11-24,Bengaluru Central,Digestive issues,31
+2025-11-24,Bengaluru Central,Sports injury,14
+2025-11-24,Bengaluru Central,Sleep-related concern,34
+2025-11-24,Kengeri,Headache,30
+2025-11-24,Kengeri,Fatigue,29
+2025-11-24,Kengeri,Cold or fever,21
+2025-11-24,Kengeri,Digestive issues,11
+2025-11-24,Kengeri,Sports injury,12
+2025-11-24,Kengeri,Sleep-related concern,21
+2025-11-24,Yeshwanthpur,Headache,5
+2025-11-24,Yeshwanthpur,Fatigue,7
+2025-11-24,Yeshwanthpur,Cold or fever,10
+2025-11-24,Yeshwanthpur,Digestive issues,5
+2025-11-24,Yeshwanthpur,Sports injury,3
+2025-11-24,Yeshwanthpur,Sleep-related concern,6
+2025-12-01,Bannerghatta,Headache,15
+2025-12-01,Bannerghatta,Fatigue,17
+2025-12-01,Bannerghatta,Cold or fever,9
+2025-12-01,Bannerghatta,Digestive issues,8
+2025-12-01,Bannerghatta,Sports injury,4
+2025-12-01,Bannerghatta,Sleep-related concern,10
+2025-12-01,Bengaluru Central,Headache,28
+2025-12-01,Bengaluru Central,Fatigue,31
+2025-12-01,Bengaluru Central,Cold or fever,47
+2025-12-01,Bengaluru Central,Digestive issues,19
+2025-12-01,Bengaluru Central,Sports injury,6
+2025-12-01,Bengaluru Central,Sleep-related concern,25
+2025-12-01,Kengeri,Headache,15
+2025-12-01,Kengeri,Fatigue,19
+2025-12-01,Kengeri,Cold or fever,21
+2025-12-01,Kengeri,Digestive issues,12
+2025-12-01,Kengeri,Sports injury,11
+2025-12-01,Kengeri,Sleep-related concern,14
+2025-12-01,Yeshwanthpur,Headache,4
+2025-12-01,Yeshwanthpur,Fatigue,5
+2025-12-01,Yeshwanthpur,Cold or fever,7
+2025-12-01,Yeshwanthpur,Digestive issues,1
+2025-12-01,Yeshwanthpur,Sports injury,0
+2025-12-01,Yeshwanthpur,Sleep-related concern,4
+2025-12-08,Bannerghatta,Headache,12
+2025-12-08,Bannerghatta,Fatigue,13
+2025-12-08,Bannerghatta,Cold or fever,14
+2025-12-08,Bannerghatta,Digestive issues,7
+2025-12-08,Bannerghatta,Sports injury,5
+2025-12-08,Bannerghatta,Sleep-related concern,5
+2025-12-08,Bengaluru Central,Headache,43
+2025-12-08,Bengaluru Central,Fatigue,36
+2025-12-08,Bengaluru Central,Cold or fever,40
+2025-12-08,Bengaluru Central,Digestive issues,25
+2025-12-08,Bengaluru Central,Sports injury,22
+2025-12-08,Bengaluru Central,Sleep-related concern,37
+2025-12-08,Kengeri,Headache,9
+2025-12-08,Kengeri,Fatigue,18
+2025-12-08,Kengeri,Cold or fever,11
+2025-12-08,Kengeri,Digestive issues,6
+2025-12-08,Kengeri,Sports injury,10
+2025-12-08,Kengeri,Sleep-related concern,15
+2025-12-08,Yeshwanthpur,Headache,4
+2025-12-08,Yeshwanthpur,Fatigue,7
+2025-12-08,Yeshwanthpur,Cold or fever,13
+2025-12-08,Yeshwanthpur,Digestive issues,2
+2025-12-08,Yeshwanthpur,Sports injury,2
+2025-12-08,Yeshwanthpur,Sleep-related concern,4
+2025-12-15,Bannerghatta,Headache,10
+2025-12-15,Bannerghatta,Fatigue,9
+2025-12-15,Bannerghatta,Cold or fever,9
+2025-12-15,Bannerghatta,Digestive issues,5
+2025-12-15,Bannerghatta,Sports injury,8
+2025-12-15,Bannerghatta,Sleep-related concern,12
+2025-12-15,Bengaluru Central,Headache,26
+2025-12-15,Bengaluru Central,Fatigue,27
+2025-12-15,Bengaluru Central,Cold or fever,36
+2025-12-15,Bengaluru Central,Digestive issues,21
+2025-12-15,Bengaluru Central,Sports injury,14
+2025-12-15,Bengaluru Central,Sleep-related concern,22
+2025-12-15,Kengeri,Headache,19
+2025-12-15,Kengeri,Fatigue,14
+2025-12-15,Kengeri,Cold or fever,19
+2025-12-15,Kengeri,Digestive issues,16
+2025-12-15,Kengeri,Sports injury,8
+2025-12-15,Kengeri,Sleep-related concern,16
+2025-12-15,Yeshwanthpur,Headache,4
+2025-12-15,Yeshwanthpur,Fatigue,8
+2025-12-15,Yeshwanthpur,Cold or fever,4
+2025-12-15,Yeshwanthpur,Digestive issues,5
+2025-12-15,Yeshwanthpur,Sports injury,1
+2025-12-15,Yeshwanthpur,Sleep-related concern,4
+2025-12-22,Bannerghatta,Headache,6
+2025-12-22,Bannerghatta,Fatigue,5
+2025-12-22,Bannerghatta,Cold or fever,4
+2025-12-22,Bannerghatta,Digestive issues,5
+2025-12-22,Bannerghatta,Sports injury,8
+2025-12-22,Bannerghatta,Sleep-related concern,9
+2025-12-22,Bengaluru Central,Headache,39
+2025-12-22,Bengaluru Central,Fatigue,33
+2025-12-22,Bengaluru Central,Cold or fever,35
+2025-12-22,Bengaluru Central,Digestive issues,21
+2025-12-22,Bengaluru Central,Sports injury,15
+2025-12-22,Bengaluru Central,Sleep-related concern,27
+2025-12-22,Kengeri,Headache,21
+2025-12-22,Kengeri,Fatigue,19
+2025-12-22,Kengeri,Cold or fever,18
+2025-12-22,Kengeri,Digestive issues,9
+2025-12-22,Kengeri,Sports injury,9
+2025-12-22,Kengeri,Sleep-related concern,10
+2025-12-22,Yeshwanthpur,Headache,3
+2025-12-22,Yeshwanthpur,Fatigue,7
+2025-12-22,Yeshwanthpur,Cold or fever,5
+2025-12-22,Yeshwanthpur,Digestive issues,6
+2025-12-22,Yeshwanthpur,Sports injury,4
+2025-12-22,Yeshwanthpur,Sleep-related concern,7
+2025-12-29,Bannerghatta,Headache,14
+2025-12-29,Bannerghatta,Fatigue,7
+2025-12-29,Bannerghatta,Cold or fever,7
+2025-12-29,Bannerghatta,Digestive issues,4
+2025-12-29,Bannerghatta,Sports injury,4
+2025-12-29,Bannerghatta,Sleep-related concern,4
+2025-12-29,Bengaluru Central,Headache,23
+2025-12-29,Bengaluru Central,Fatigue,20
+2025-12-29,Bengaluru Central,Cold or fever,38
+2025-12-29,Bengaluru Central,Digestive issues,26
+2025-12-29,Bengaluru Central,Sports injury,20
+2025-12-29,Bengaluru Central,Sleep-related concern,26
+2025-12-29,Kengeri,Headache,16
+2025-12-29,Kengeri,Fatigue,16
+2025-12-29,Kengeri,Cold or fever,22
+2025-12-29,Kengeri,Digestive issues,10
+2025-12-29,Kengeri,Sports injury,12
+2025-12-29,Kengeri,Sleep-related concern,16
+2025-12-29,Yeshwanthpur,Headache,4
+2025-12-29,Yeshwanthpur,Fatigue,3
+2025-12-29,Yeshwanthpur,Cold or fever,5
+2025-12-29,Yeshwanthpur,Digestive issues,5
+2025-12-29,Yeshwanthpur,Sports injury,2
+2025-12-29,Yeshwanthpur,Sleep-related concern,8
+2026-01-05,Bannerghatta,Headache,14
+2026-01-05,Bannerghatta,Fatigue,11
+2026-01-05,Bannerghatta,Cold or fever,6
+2026-01-05,Bannerghatta,Digestive issues,5
+2026-01-05,Bannerghatta,Sports injury,3
+2026-01-05,Bannerghatta,Sleep-related concern,8
+2026-01-05,Bengaluru Central,Headache,34
+2026-01-05,Bengaluru Central,Fatigue,35
+2026-01-05,Bengaluru Central,Cold or fever,30
+2026-01-05,Bengaluru Central,Digestive issues,15
+2026-01-05,Bengaluru Central,Sports injury,11
+2026-01-05,Bengaluru Central,Sleep-related concern,23
+2026-01-05,Kengeri,Headache,20
+2026-01-05,Kengeri,Fatigue,25
+2026-01-05,Kengeri,Cold or fever,10
+2026-01-05,Kengeri,Digestive issues,18
+2026-01-05,Kengeri,Sports injury,12
+2026-01-05,Kengeri,Sleep-related concern,9
+2026-01-05,Yeshwanthpur,Headache,4
+2026-01-05,Yeshwanthpur,Fatigue,4
+2026-01-05,Yeshwanthpur,Cold or fever,2
+2026-01-05,Yeshwanthpur,Digestive issues,3
+2026-01-05,Yeshwanthpur,Sports injury,2
+2026-01-05,Yeshwanthpur,Sleep-related concern,3
+2026-01-12,Bannerghatta,Headache,6
+2026-01-12,Bannerghatta,Fatigue,5
+2026-01-12,Bannerghatta,Cold or fever,7
+2026-01-12,Bannerghatta,Digestive issues,5
+2026-01-12,Bannerghatta,Sports injury,8
+2026-01-12,Bannerghatta,Sleep-related concern,6
+2026-01-12,Bengaluru Central,Headache,44
+2026-01-12,Bengaluru Central,Fatigue,38
+2026-01-12,Bengaluru Central,Cold or fever,34
+2026-01-12,Bengaluru Central,Digestive issues,24
+2026-01-12,Bengaluru Central,Sports injury,20
+2026-01-12,Bengaluru Central,Sleep-related concern,24
+2026-01-12,Kengeri,Headache,18
+2026-01-12,Kengeri,Fatigue,21
+2026-01-12,Kengeri,Cold or fever,18
+2026-01-12,Kengeri,Digestive issues,12
+2026-01-12,Kengeri,Sports injury,9
+2026-01-12,Kengeri,Sleep-related concern,10
+2026-01-12,Yeshwanthpur,Headache,9
+2026-01-12,Yeshwanthpur,Fatigue,5
+2026-01-12,Yeshwanthpur,Cold or fever,6
+2026-01-12,Yeshwanthpur,Digestive issues,1
+2026-01-12,Yeshwanthpur,Sports injury,1
+2026-01-12,Yeshwanthpur,Sleep-related concern,7
+2026-01-19,Bannerghatta,Headache,11
+2026-01-19,Bannerghatta,Fatigue,6
+2026-01-19,Bannerghatta,Cold or fever,13
+2026-01-19,Bannerghatta,Digestive issues,7
+2026-01-19,Bannerghatta,Sports injury,11
+2026-01-19,Bannerghatta,Sleep-related concern,4
+2026-01-19,Bengaluru Central,Headache,39
+2026-01-19,Bengaluru Central,Fatigue,42
+2026-01-19,Bengaluru Central,Cold or fever,39
+2026-01-19,Bengaluru Central,Digestive issues,31
+2026-01-19,Bengaluru Central,Sports injury,19
+2026-01-19,Bengaluru Central,Sleep-related concern,29
+2026-01-19,Kengeri,Headache,28
+2026-01-19,Kengeri,Fatigue,24
+2026-01-19,Kengeri,Cold or fever,27
+2026-01-19,Kengeri,Digestive issues,14
+2026-01-19,Kengeri,Sports injury,10
+2026-01-19,Kengeri,Sleep-related concern,11
+2026-01-19,Yeshwanthpur,Headache,5
+2026-01-19,Yeshwanthpur,Fatigue,9
+2026-01-19,Yeshwanthpur,Cold or fever,5
+2026-01-19,Yeshwanthpur,Digestive issues,5
+2026-01-19,Yeshwanthpur,Sports injury,2
+2026-01-19,Yeshwanthpur,Sleep-related concern,4
+2026-01-26,Bannerghatta,Headache,11
+2026-01-26,Bannerghatta,Fatigue,5
+2026-01-26,Bannerghatta,Cold or fever,9
+2026-01-26,Bannerghatta,Digestive issues,7
+2026-01-26,Bannerghatta,Sports injury,6
+2026-01-26,Bannerghatta,Sleep-related concern,5
+2026-01-26,Bengaluru Central,Headache,34
+2026-01-26,Bengaluru Central,Fatigue,38
+2026-01-26,Bengaluru Central,Cold or fever,29
+2026-01-26,Bengaluru Central,Digestive issues,15
+2026-01-26,Bengaluru Central,Sports injury,10
+2026-01-26,Bengaluru Central,Sleep-related concern,21
+2026-01-26,Kengeri,Headache,22
+2026-01-26,Kengeri,Fatigue,19
+2026-01-26,Kengeri,Cold or fever,17
+2026-01-26,Kengeri,Digestive issues,15
+2026-01-26,Kengeri,Sports injury,8
+2026-01-26,Kengeri,Sleep-related concern,11
+2026-01-26,Yeshwanthpur,Headache,7
+2026-01-26,Yeshwanthpur,Fatigue,5
+2026-01-26,Yeshwanthpur,Cold or fever,6
+2026-01-26,Yeshwanthpur,Digestive issues,6
+2026-01-26,Yeshwanthpur,Sports injury,3
+2026-01-26,Yeshwanthpur,Sleep-related concern,1
+2026-02-02,Bannerghatta,Headache,9
+2026-02-02,Bannerghatta,Fatigue,9
+2026-02-02,Bannerghatta,Cold or fever,8
+2026-02-02,Bannerghatta,Digestive issues,3
+2026-02-02,Bannerghatta,Sports injury,5
+2026-02-02,Bannerghatta,Sleep-related concern,9
+2026-02-02,Bengaluru Central,Headache,42
+2026-02-02,Bengaluru Central,Fatigue,34
+2026-02-02,Bengaluru Central,Cold or fever,33
+2026-02-02,Bengaluru Central,Digestive issues,22
+2026-02-02,Bengaluru Central,Sports injury,24
+2026-02-02,Bengaluru Central,Sleep-related concern,34
+2026-02-02,Kengeri,Headache,16
+2026-02-02,Kengeri,Fatigue,14
+2026-02-02,Kengeri,Cold or fever,13
+2026-02-02,Kengeri,Digestive issues,11
+2026-02-02,Kengeri,Sports injury,9
+2026-02-02,Kengeri,Sleep-related concern,13
+2026-02-02,Yeshwanthpur,Headache,5
+2026-02-02,Yeshwanthpur,Fatigue,8
+2026-02-02,Yeshwanthpur,Cold or fever,5
+2026-02-02,Yeshwanthpur,Digestive issues,2
+2026-02-02,Yeshwanthpur,Sports injury,2
+2026-02-02,Yeshwanthpur,Sleep-related concern,2
+2026-02-09,Bannerghatta,Headache,11
+2026-02-09,Bannerghatta,Fatigue,6
+2026-02-09,Bannerghatta,Cold or fever,11
+2026-02-09,Bannerghatta,Digestive issues,5
+2026-02-09,Bannerghatta,Sports injury,1
+2026-02-09,Bannerghatta,Sleep-related concern,5
+2026-02-09,Bengaluru Central,Headache,37
+2026-02-09,Bengaluru Central,Fatigue,30
+2026-02-09,Bengaluru Central,Cold or fever,31
+2026-02-09,Bengaluru Central,Digestive issues,25
+2026-02-09,Bengaluru Central,Sports injury,22
+2026-02-09,Bengaluru Central,Sleep-related concern,20
+2026-02-09,Kengeri,Headache,21
+2026-02-09,Kengeri,Fatigue,11
+2026-02-09,Kengeri,Cold or fever,18
+2026-02-09,Kengeri,Digestive issues,8
+2026-02-09,Kengeri,Sports injury,7
+2026-02-09,Kengeri,Sleep-related concern,14
+2026-02-09,Yeshwanthpur,Headache,7
+2026-02-09,Yeshwanthpur,Fatigue,4
+2026-02-09,Yeshwanthpur,Cold or fever,9
+2026-02-09,Yeshwanthpur,Digestive issues,3
+2026-02-09,Yeshwanthpur,Sports injury,3
+2026-02-09,Yeshwanthpur,Sleep-related concern,6
+2026-02-16,Bannerghatta,Headache,11
+2026-02-16,Bannerghatta,Fatigue,11
+2026-02-16,Bannerghatta,Cold or fever,11
+2026-02-16,Bannerghatta,Digestive issues,10
+2026-02-16,Bannerghatta,Sports injury,5
+2026-02-16,Bannerghatta,Sleep-related concern,4
+2026-02-16,Bengaluru Central,Headache,45
+2026-02-16,Bengaluru Central,Fatigue,43
+2026-02-16,Bengaluru Central,Cold or fever,24
+2026-02-16,Bengaluru Central,Digestive issues,25
+2026-02-16,Bengaluru Central,Sports injury,13
+2026-02-16,Bengaluru Central,Sleep-related concern,24
+2026-02-16,Kengeri,Headache,12
+2026-02-16,Kengeri,Fatigue,25
+2026-02-16,Kengeri,Cold or fever,32
+2026-02-16,Kengeri,Digestive issues,13
+2026-02-16,Kengeri,Sports injury,11
+2026-02-16,Kengeri,Sleep-related concern,19
+2026-02-16,Yeshwanthpur,Headache,9
+2026-02-16,Yeshwanthpur,Fatigue,7
+2026-02-16,Yeshwanthpur,Cold or fever,2
+2026-02-16,Yeshwanthpur,Digestive issues,3
+2026-02-16,Yeshwanthpur,Sports injury,4
+2026-02-16,Yeshwanthpur,Sleep-related concern,4
+2026-02-23,Bannerghatta,Headache,11
+2026-02-23,Bannerghatta,Fatigue,7
+2026-02-23,Bannerghatta,Cold or fever,8
+2026-02-23,Bannerghatta,Digestive issues,5
+2026-02-23,Bannerghatta,Sports injury,8
+2026-02-23,Bannerghatta,Sleep-related concern,7
+2026-02-23,Bengaluru Central,Headache,31
+2026-02-23,Bengaluru Central,Fatigue,29
+2026-02-23,Bengaluru Central,Cold or fever,43
+2026-02-23,Bengaluru Central,Digestive issues,23
+2026-02-23,Bengaluru Central,Sports injury,17
+2026-02-23,Bengaluru Central,Sleep-related concern,18
+2026-02-23,Kengeri,Headache,21
+2026-02-23,Kengeri,Fatigue,17
+2026-02-23,Kengeri,Cold or fever,15
+2026-02-23,Kengeri,Digestive issues,17
+2026-02-23,Kengeri,Sports injury,14
+2026-02-23,Kengeri,Sleep-related concern,21
+2026-02-23,Yeshwanthpur,Headache,8
+2026-02-23,Yeshwanthpur,Fatigue,4
+2026-02-23,Yeshwanthpur,Cold or fever,6
+2026-02-23,Yeshwanthpur,Digestive issues,6
+2026-02-23,Yeshwanthpur,Sports injury,3
+2026-02-23,Yeshwanthpur,Sleep-related concern,3
+2026-03-02,Bannerghatta,Headache,5
+2026-03-02,Bannerghatta,Fatigue,12
+2026-03-02,Bannerghatta,Cold or fever,6
+2026-03-02,Bannerghatta,Digestive issues,4
+2026-03-02,Bannerghatta,Sports injury,5
+2026-03-02,Bannerghatta,Sleep-related concern,9
+2026-03-02,Bengaluru Central,Headache,38
+2026-03-02,Bengaluru Central,Fatigue,40
+2026-03-02,Bengaluru Central,Cold or fever,33
+2026-03-02,Bengaluru Central,Digestive issues,18
+2026-03-02,Bengaluru Central,Sports injury,14
+2026-03-02,Bengaluru Central,Sleep-related concern,27
+2026-03-02,Kengeri,Headache,20
+2026-03-02,Kengeri,Fatigue,8
+2026-03-02,Kengeri,Cold or fever,21
+2026-03-02,Kengeri,Digestive issues,11
+2026-03-02,Kengeri,Sports injury,12
+2026-03-02,Kengeri,Sleep-related concern,10
+2026-03-02,Yeshwanthpur,Headache,7
+2026-03-02,Yeshwanthpur,Fatigue,2
+2026-03-02,Yeshwanthpur,Cold or fever,5
+2026-03-02,Yeshwanthpur,Digestive issues,6
+2026-03-02,Yeshwanthpur,Sports injury,0
+2026-03-02,Yeshwanthpur,Sleep-related concern,5
+2026-03-09,Bannerghatta,Headache,9
+2026-03-09,Bannerghatta,Fatigue,4
+2026-03-09,Bannerghatta,Cold or fever,9
+2026-03-09,Bannerghatta,Digestive issues,6
+2026-03-09,Bannerghatta,Sports injury,5
+2026-03-09,Bannerghatta,Sleep-related concern,8
+2026-03-09,Bengaluru Central,Headache,33
+2026-03-09,Bengaluru Central,Fatigue,39
+2026-03-09,Bengaluru Central,Cold or fever,42
+2026-03-09,Bengaluru Central,Digestive issues,19
+2026-03-09,Bengaluru Central,Sports injury,14
+2026-03-09,Bengaluru Central,Sleep-related concern,14
+2026-03-09,Kengeri,Headache,18
+2026-03-09,Kengeri,Fatigue,24
+2026-03-09,Kengeri,Cold or fever,13
+2026-03-09,Kengeri,Digestive issues,10
+2026-03-09,Kengeri,Sports injury,9
+2026-03-09,Kengeri,Sleep-related concern,14
+2026-03-09,Yeshwanthpur,Headache,6
+2026-03-09,Yeshwanthpur,Fatigue,7
+2026-03-09,Yeshwanthpur,Cold or fever,8
+2026-03-09,Yeshwanthpur,Digestive issues,4
+2026-03-09,Yeshwanthpur,Sports injury,5
+2026-03-09,Yeshwanthpur,Sleep-related concern,8
+2026-03-16,Bannerghatta,Headache,18
+2026-03-16,Bannerghatta,Fatigue,11
+2026-03-16,Bannerghatta,Cold or fever,15
+2026-03-16,Bannerghatta,Digestive issues,5
+2026-03-16,Bannerghatta,Sports injury,10
+2026-03-16,Bannerghatta,Sleep-related concern,12
+2026-03-16,Bengaluru Central,Headache,50
+2026-03-16,Bengaluru Central,Fatigue,49
+2026-03-16,Bengaluru Central,Cold or fever,46
+2026-03-16,Bengaluru Central,Digestive issues,38
+2026-03-16,Bengaluru Central,Sports injury,20
+2026-03-16,Bengaluru Central,Sleep-related concern,36
+2026-03-16,Kengeri,Headache,26
+2026-03-16,Kengeri,Fatigue,19
+2026-03-16,Kengeri,Cold or fever,38
+2026-03-16,Kengeri,Digestive issues,17
+2026-03-16,Kengeri,Sports injury,10
+2026-03-16,Kengeri,Sleep-related concern,20
+2026-03-16,Yeshwanthpur,Headache,4
+2026-03-16,Yeshwanthpur,Fatigue,10
+2026-03-16,Yeshwanthpur,Cold or fever,5
+2026-03-16,Yeshwanthpur,Digestive issues,4
+2026-03-16,Yeshwanthpur,Sports injury,5
+2026-03-16,Yeshwanthpur,Sleep-related concern,5
+2026-03-23,Bannerghatta,Headache,10
+2026-03-23,Bannerghatta,Fatigue,20
+2026-03-23,Bannerghatta,Cold or fever,14
+2026-03-23,Bannerghatta,Digestive issues,7
+2026-03-23,Bannerghatta,Sports injury,6
+2026-03-23,Bannerghatta,Sleep-related concern,9
+2026-03-23,Bengaluru Central,Headache,51
+2026-03-23,Bengaluru Central,Fatigue,50
+2026-03-23,Bengaluru Central,Cold or fever,43
+2026-03-23,Bengaluru Central,Digestive issues,32
+2026-03-23,Bengaluru Central,Sports injury,26
+2026-03-23,Bengaluru Central,Sleep-related concern,45
+2026-03-23,Kengeri,Headache,26
+2026-03-23,Kengeri,Fatigue,26
+2026-03-23,Kengeri,Cold or fever,19
+2026-03-23,Kengeri,Digestive issues,10
+2026-03-23,Kengeri,Sports injury,10
+2026-03-23,Kengeri,Sleep-related concern,17
+2026-03-23,Yeshwanthpur,Headache,10
+2026-03-23,Yeshwanthpur,Fatigue,10
+2026-03-23,Yeshwanthpur,Cold or fever,6
+2026-03-23,Yeshwanthpur,Digestive issues,2
+2026-03-23,Yeshwanthpur,Sports injury,4
+2026-03-23,Yeshwanthpur,Sleep-related concern,5
+2026-03-30,Bannerghatta,Headache,9
+2026-03-30,Bannerghatta,Fatigue,14
+2026-03-30,Bannerghatta,Cold or fever,7
+2026-03-30,Bannerghatta,Digestive issues,5
+2026-03-30,Bannerghatta,Sports injury,8
+2026-03-30,Bannerghatta,Sleep-related concern,13
+2026-03-30,Bengaluru Central,Headache,55
+2026-03-30,Bengaluru Central,Fatigue,49
+2026-03-30,Bengaluru Central,Cold or fever,54
+2026-03-30,Bengaluru Central,Digestive issues,24
+2026-03-30,Bengaluru Central,Sports injury,15
+2026-03-30,Bengaluru Central,Sleep-related concern,40
+2026-03-30,Kengeri,Headache,26
+2026-03-30,Kengeri,Fatigue,24
+2026-03-30,Kengeri,Cold or fever,24
+2026-03-30,Kengeri,Digestive issues,16
+2026-03-30,Kengeri,Sports injury,12
+2026-03-30,Kengeri,Sleep-related concern,24
+2026-03-30,Yeshwanthpur,Headache,9
+2026-03-30,Yeshwanthpur,Fatigue,11
+2026-03-30,Yeshwanthpur,Cold or fever,8
+2026-03-30,Yeshwanthpur,Digestive issues,3
+2026-03-30,Yeshwanthpur,Sports injury,4
+2026-03-30,Yeshwanthpur,Sleep-related concern,8
+2026-04-06,Bannerghatta,Headache,10
+2026-04-06,Bannerghatta,Fatigue,7
+2026-04-06,Bannerghatta,Cold or fever,11
+2026-04-06,Bannerghatta,Digestive issues,6
+2026-04-06,Bannerghatta,Sports injury,6
+2026-04-06,Bannerghatta,Sleep-related concern,16
+2026-04-06,Bengaluru Central,Headache,44
+2026-04-06,Bengaluru Central,Fatigue,44
+2026-04-06,Bengaluru Central,Cold or fever,49
+2026-04-06,Bengaluru Central,Digestive issues,39
+2026-04-06,Bengaluru Central,Sports injury,32
+2026-04-06,Bengaluru Central,Sleep-related concern,40
+2026-04-06,Kengeri,Headache,25
+2026-04-06,Kengeri,Fatigue,31
+2026-04-06,Kengeri,Cold or fever,21
+2026-04-06,Kengeri,Digestive issues,16
+2026-04-06,Kengeri,Sports injury,6
+2026-04-06,Kengeri,Sleep-related concern,19
+2026-04-06,Yeshwanthpur,Headache,8
+2026-04-06,Yeshwanthpur,Fatigue,6
+2026-04-06,Yeshwanthpur,Cold or fever,3
+2026-04-06,Yeshwanthpur,Digestive issues,4
+2026-04-06,Yeshwanthpur,Sports injury,2
+2026-04-06,Yeshwanthpur,Sleep-related concern,9
+2026-04-13,Bannerghatta,Headache,12
+2026-04-13,Bannerghatta,Fatigue,11
+2026-04-13,Bannerghatta,Cold or fever,12
+2026-04-13,Bannerghatta,Digestive issues,9
+2026-04-13,Bannerghatta,Sports injury,2
+2026-04-13,Bannerghatta,Sleep-related concern,13
+2026-04-13,Bengaluru Central,Headache,48
+2026-04-13,Bengaluru Central,Fatigue,68
+2026-04-13,Bengaluru Central,Cold or fever,57
+2026-04-13,Bengaluru Central,Digestive issues,18
+2026-04-13,Bengaluru Central,Sports injury,23
+2026-04-13,Bengaluru Central,Sleep-related concern,36
+2026-04-13,Kengeri,Headache,25
+2026-04-13,Kengeri,Fatigue,36
+2026-04-13,Kengeri,Cold or fever,29
+2026-04-13,Kengeri,Digestive issues,16
+2026-04-13,Kengeri,Sports injury,16
+2026-04-13,Kengeri,Sleep-related concern,22
+2026-04-13,Yeshwanthpur,Headache,4
+2026-04-13,Yeshwanthpur,Fatigue,6
+2026-04-13,Yeshwanthpur,Cold or fever,9
+2026-04-13,Yeshwanthpur,Digestive issues,2
+2026-04-13,Yeshwanthpur,Sports injury,5
+2026-04-13,Yeshwanthpur,Sleep-related concern,6
+2026-04-20,Bannerghatta,Headache,16
+2026-04-20,Bannerghatta,Fatigue,22
+2026-04-20,Bannerghatta,Cold or fever,11
+2026-04-20,Bannerghatta,Digestive issues,4
+2026-04-20,Bannerghatta,Sports injury,4
+2026-04-20,Bannerghatta,Sleep-related concern,11
+2026-04-20,Bengaluru Central,Headache,40
+2026-04-20,Bengaluru Central,Fatigue,57
+2026-04-20,Bengaluru Central,Cold or fever,35
+2026-04-20,Bengaluru Central,Digestive issues,17
+2026-04-20,Bengaluru Central,Sports injury,28
+2026-04-20,Bengaluru Central,Sleep-related concern,42
+2026-04-20,Kengeri,Headache,16
+2026-04-20,Kengeri,Fatigue,34
+2026-04-20,Kengeri,Cold or fever,28
+2026-04-20,Kengeri,Digestive issues,16
+2026-04-20,Kengeri,Sports injury,13
+2026-04-20,Kengeri,Sleep-related concern,21
+2026-04-20,Yeshwanthpur,Headache,12
+2026-04-20,Yeshwanthpur,Fatigue,4
+2026-04-20,Yeshwanthpur,Cold or fever,11
+2026-04-20,Yeshwanthpur,Digestive issues,4
+2026-04-20,Yeshwanthpur,Sports injury,6
+2026-04-20,Yeshwanthpur,Sleep-related concern,6
+2026-04-27,Bannerghatta,Headache,9
+2026-04-27,Bannerghatta,Fatigue,9
+2026-04-27,Bannerghatta,Cold or fever,14
+2026-04-27,Bannerghatta,Digestive issues,7
+2026-04-27,Bannerghatta,Sports injury,4
+2026-04-27,Bannerghatta,Sleep-related concern,8
+2026-04-27,Bengaluru Central,Headache,47
+2026-04-27,Bengaluru Central,Fatigue,26
+2026-04-27,Bengaluru Central,Cold or fever,33
+2026-04-27,Bengaluru Central,Digestive issues,25
+2026-04-27,Bengaluru Central,Sports injury,15
+2026-04-27,Bengaluru Central,Sleep-related concern,31
+2026-04-27,Kengeri,Headache,19
+2026-04-27,Kengeri,Fatigue,13
+2026-04-27,Kengeri,Cold or fever,16
+2026-04-27,Kengeri,Digestive issues,12
+2026-04-27,Kengeri,Sports injury,12
+2026-04-27,Kengeri,Sleep-related concern,13
+2026-04-27,Yeshwanthpur,Headache,3
+2026-04-27,Yeshwanthpur,Fatigue,5
+2026-04-27,Yeshwanthpur,Cold or fever,7
+2026-04-27,Yeshwanthpur,Digestive issues,3
+2026-04-27,Yeshwanthpur,Sports injury,1
+2026-04-27,Yeshwanthpur,Sleep-related concern,11
+2026-05-04,Bannerghatta,Headache,13
+2026-05-04,Bannerghatta,Fatigue,10
+2026-05-04,Bannerghatta,Cold or fever,1
+2026-05-04,Bannerghatta,Digestive issues,7
+2026-05-04,Bannerghatta,Sports injury,4
+2026-05-04,Bannerghatta,Sleep-related concern,9
+2026-05-04,Bengaluru Central,Headache,43
+2026-05-04,Bengaluru Central,Fatigue,27
+2026-05-04,Bengaluru Central,Cold or fever,38
+2026-05-04,Bengaluru Central,Digestive issues,25
+2026-05-04,Bengaluru Central,Sports injury,21
+2026-05-04,Bengaluru Central,Sleep-related concern,29
+2026-05-04,Kengeri,Headache,24
+2026-05-04,Kengeri,Fatigue,25
+2026-05-04,Kengeri,Cold or fever,21
+2026-05-04,Kengeri,Digestive issues,12
+2026-05-04,Kengeri,Sports injury,12
+2026-05-04,Kengeri,Sleep-related concern,11
+2026-05-04,Yeshwanthpur,Headache,7
+2026-05-04,Yeshwanthpur,Fatigue,9
+2026-05-04,Yeshwanthpur,Cold or fever,3
+2026-05-04,Yeshwanthpur,Digestive issues,3
+2026-05-04,Yeshwanthpur,Sports injury,4
+2026-05-04,Yeshwanthpur,Sleep-related concern,9
+2026-05-11,Bannerghatta,Headache,8
+2026-05-11,Bannerghatta,Fatigue,12
+2026-05-11,Bannerghatta,Cold or fever,8
+2026-05-11,Bannerghatta,Digestive issues,4
+2026-05-11,Bannerghatta,Sports injury,4
+2026-05-11,Bannerghatta,Sleep-related concern,8
+2026-05-11,Bengaluru Central,Headache,49
+2026-05-11,Bengaluru Central,Fatigue,33
+2026-05-11,Bengaluru Central,Cold or fever,32
+2026-05-11,Bengaluru Central,Digestive issues,27
+2026-05-11,Bengaluru Central,Sports injury,17
+2026-05-11,Bengaluru Central,Sleep-related concern,20
+2026-05-11,Kengeri,Headache,23
+2026-05-11,Kengeri,Fatigue,20
+2026-05-11,Kengeri,Cold or fever,11
+2026-05-11,Kengeri,Digestive issues,9
+2026-05-11,Kengeri,Sports injury,7
+2026-05-11,Kengeri,Sleep-related concern,4
+2026-05-11,Yeshwanthpur,Headache,4
+2026-05-11,Yeshwanthpur,Fatigue,7
+2026-05-11,Yeshwanthpur,Cold or fever,5
+2026-05-11,Yeshwanthpur,Digestive issues,5
+2026-05-11,Yeshwanthpur,Sports injury,1
+2026-05-11,Yeshwanthpur,Sleep-related concern,3
+2026-05-18,Bannerghatta,Headache,14
+2026-05-18,Bannerghatta,Fatigue,9
+2026-05-18,Bannerghatta,Cold or fever,8
+2026-05-18,Bannerghatta,Digestive issues,5
+2026-05-18,Bannerghatta,Sports injury,8
+2026-05-18,Bannerghatta,Sleep-related concern,7
+2026-05-18,Bengaluru Central,Headache,30
+2026-05-18,Bengaluru Central,Fatigue,37
+2026-05-18,Bengaluru Central,Cold or fever,24
+2026-05-18,Bengaluru Central,Digestive issues,25
+2026-05-18,Bengaluru Central,Sports injury,20
+2026-05-18,Bengaluru Central,Sleep-related concern,28
+2026-05-18,Kengeri,Headache,21
+2026-05-18,Kengeri,Fatigue,23
+2026-05-18,Kengeri,Cold or fever,18
+2026-05-18,Kengeri,Digestive issues,7
+2026-05-18,Kengeri,Sports injury,14
+2026-05-18,Kengeri,Sleep-related concern,8
+2026-05-18,Yeshwanthpur,Headache,3
+2026-05-18,Yeshwanthpur,Fatigue,5
+2026-05-18,Yeshwanthpur,Cold or fever,4
+2026-05-18,Yeshwanthpur,Digestive issues,3
+2026-05-18,Yeshwanthpur,Sports injury,5
+2026-05-18,Yeshwanthpur,Sleep-related concern,4
+2026-05-25,Bannerghatta,Headache,7
+2026-05-25,Bannerghatta,Fatigue,10
+2026-05-25,Bannerghatta,Cold or fever,7
+2026-05-25,Bannerghatta,Digestive issues,3
+2026-05-25,Bannerghatta,Sports injury,4
+2026-05-25,Bannerghatta,Sleep-related concern,5
+2026-05-25,Bengaluru Central,Headache,32
+2026-05-25,Bengaluru Central,Fatigue,42
+2026-05-25,Bengaluru Central,Cold or fever,24
+2026-05-25,Bengaluru Central,Digestive issues,20
+2026-05-25,Bengaluru Central,Sports injury,19
+2026-05-25,Bengaluru Central,Sleep-related concern,22
+2026-05-25,Kengeri,Headache,17
+2026-05-25,Kengeri,Fatigue,24
+2026-05-25,Kengeri,Cold or fever,16
+2026-05-25,Kengeri,Digestive issues,14
+2026-05-25,Kengeri,Sports injury,5
+2026-05-25,Kengeri,Sleep-related concern,12
+2026-05-25,Yeshwanthpur,Headache,11
+2026-05-25,Yeshwanthpur,Fatigue,9
+2026-05-25,Yeshwanthpur,Cold or fever,2
+2026-05-25,Yeshwanthpur,Digestive issues,2
+2026-05-25,Yeshwanthpur,Sports injury,2
+2026-05-25,Yeshwanthpur,Sleep-related concern,5
+2026-06-01,Bannerghatta,Headache,9
+2026-06-01,Bannerghatta,Fatigue,13
+2026-06-01,Bannerghatta,Cold or fever,7
+2026-06-01,Bannerghatta,Digestive issues,7
+2026-06-01,Bannerghatta,Sports injury,6
+2026-06-01,Bannerghatta,Sleep-related concern,0
+2026-06-01,Bengaluru Central,Headache,32
+2026-06-01,Bengaluru Central,Fatigue,39
+2026-06-01,Bengaluru Central,Cold or fever,49
+2026-06-01,Bengaluru Central,Digestive issues,31
+2026-06-01,Bengaluru Central,Sports injury,20
+2026-06-01,Bengaluru Central,Sleep-related concern,32
+2026-06-01,Kengeri,Headache,19
+2026-06-01,Kengeri,Fatigue,16
+2026-06-01,Kengeri,Cold or fever,15
+2026-06-01,Kengeri,Digestive issues,12
+2026-06-01,Kengeri,Sports injury,10
+2026-06-01,Kengeri,Sleep-related concern,14
+2026-06-01,Yeshwanthpur,Headache,5
+2026-06-01,Yeshwanthpur,Fatigue,5
+2026-06-01,Yeshwanthpur,Cold or fever,7
+2026-06-01,Yeshwanthpur,Digestive issues,4
+2026-06-01,Yeshwanthpur,Sports injury,2
+2026-06-01,Yeshwanthpur,Sleep-related concern,5
+2026-06-08,Bannerghatta,Headache,6
+2026-06-08,Bannerghatta,Fatigue,15
+2026-06-08,Bannerghatta,Cold or fever,5
+2026-06-08,Bannerghatta,Digestive issues,3
+2026-06-08,Bannerghatta,Sports injury,6
+2026-06-08,Bannerghatta,Sleep-related concern,7
+2026-06-08,Bengaluru Central,Headache,32
+2026-06-08,Bengaluru Central,Fatigue,28
+2026-06-08,Bengaluru Central,Cold or fever,35
+2026-06-08,Bengaluru Central,Digestive issues,12
+2026-06-08,Bengaluru Central,Sports injury,14
+2026-06-08,Bengaluru Central,Sleep-related concern,24
+2026-06-08,Kengeri,Headache,25
+2026-06-08,Kengeri,Fatigue,18
+2026-06-08,Kengeri,Cold or fever,21
+2026-06-08,Kengeri,Digestive issues,21
+2026-06-08,Kengeri,Sports injury,12
+2026-06-08,Kengeri,Sleep-related concern,16
+2026-06-08,Yeshwanthpur,Headache,4
+2026-06-08,Yeshwanthpur,Fatigue,4
+2026-06-08,Yeshwanthpur,Cold or fever,5
+2026-06-08,Yeshwanthpur,Digestive issues,4
+2026-06-08,Yeshwanthpur,Sports injury,4
+2026-06-08,Yeshwanthpur,Sleep-related concern,5
+2026-06-15,Bannerghatta,Headache,11
+2026-06-15,Bannerghatta,Fatigue,12
+2026-06-15,Bannerghatta,Cold or fever,6
+2026-06-15,Bannerghatta,Digestive issues,2
+2026-06-15,Bannerghatta,Sports injury,5
+2026-06-15,Bannerghatta,Sleep-related concern,1
+2026-06-15,Bengaluru Central,Headache,36
+2026-06-15,Bengaluru Central,Fatigue,37
+2026-06-15,Bengaluru Central,Cold or fever,33
+2026-06-15,Bengaluru Central,Digestive issues,26
+2026-06-15,Bengaluru Central,Sports injury,11
+2026-06-15,Bengaluru Central,Sleep-related concern,24
+2026-06-15,Kengeri,Headache,25
+2026-06-15,Kengeri,Fatigue,14
+2026-06-15,Kengeri,Cold or fever,25
+2026-06-15,Kengeri,Digestive issues,14
+2026-06-15,Kengeri,Sports injury,12
+2026-06-15,Kengeri,Sleep-related concern,14
+2026-06-15,Yeshwanthpur,Headache,4
+2026-06-15,Yeshwanthpur,Fatigue,4
+2026-06-15,Yeshwanthpur,Cold or fever,6
+2026-06-15,Yeshwanthpur,Digestive issues,3
+2026-06-15,Yeshwanthpur,Sports injury,6
+2026-06-15,Yeshwanthpur,Sleep-related concern,5
+2026-06-22,Bannerghatta,Headache,9
+2026-06-22,Bannerghatta,Fatigue,5
+2026-06-22,Bannerghatta,Cold or fever,4
+2026-06-22,Bannerghatta,Digestive issues,6
+2026-06-22,Bannerghatta,Sports injury,5
+2026-06-22,Bannerghatta,Sleep-related concern,10
+2026-06-22,Bengaluru Central,Headache,47
+2026-06-22,Bengaluru Central,Fatigue,37
+2026-06-22,Bengaluru Central,Cold or fever,32
+2026-06-22,Bengaluru Central,Digestive issues,23
+2026-06-22,Bengaluru Central,Sports injury,17
+2026-06-22,Bengaluru Central,Sleep-related concern,21
+2026-06-22,Kengeri,Headache,20
+2026-06-22,Kengeri,Fatigue,18
+2026-06-22,Kengeri,Cold or fever,22
+2026-06-22,Kengeri,Digestive issues,9
+2026-06-22,Kengeri,Sports injury,12
+2026-06-22,Kengeri,Sleep-related concern,10
+2026-06-22,Yeshwanthpur,Headache,2
+2026-06-22,Yeshwanthpur,Fatigue,3
+2026-06-22,Yeshwanthpur,Cold or fever,8
+2026-06-22,Yeshwanthpur,Digestive issues,1
+2026-06-22,Yeshwanthpur,Sports injury,1
+2026-06-22,Yeshwanthpur,Sleep-related concern,3
+2026-06-29,Bannerghatta,Headache,7
+2026-06-29,Bannerghatta,Fatigue,11
+2026-06-29,Bannerghatta,Cold or fever,7
+2026-06-29,Bannerghatta,Digestive issues,11
+2026-06-29,Bannerghatta,Sports injury,1
+2026-06-29,Bannerghatta,Sleep-related concern,11
+2026-06-29,Bengaluru Central,Headache,40
+2026-06-29,Bengaluru Central,Fatigue,27
+2026-06-29,Bengaluru Central,Cold or fever,30
+2026-06-29,Bengaluru Central,Digestive issues,23
+2026-06-29,Bengaluru Central,Sports injury,26
+2026-06-29,Bengaluru Central,Sleep-related concern,27
+2026-06-29,Kengeri,Headache,17
+2026-06-29,Kengeri,Fatigue,14
+2026-06-29,Kengeri,Cold or fever,9
+2026-06-29,Kengeri,Digestive issues,18
+2026-06-29,Kengeri,Sports injury,9
+2026-06-29,Kengeri,Sleep-related concern,9
+2026-06-29,Yeshwanthpur,Headache,8
+2026-06-29,Yeshwanthpur,Fatigue,6
+2026-06-29,Yeshwanthpur,Cold or fever,10
+2026-06-29,Yeshwanthpur,Digestive issues,4
+2026-06-29,Yeshwanthpur,Sports injury,2
+2026-06-29,Yeshwanthpur,Sleep-related concern,6
+2026-07-06,Bannerghatta,Headache,10
+2026-07-06,Bannerghatta,Fatigue,10
+2026-07-06,Bannerghatta,Cold or fever,12
+2026-07-06,Bannerghatta,Digestive issues,5
+2026-07-06,Bannerghatta,Sports injury,2
+2026-07-06,Bannerghatta,Sleep-related concern,7
+2026-07-06,Bengaluru Central,Headache,36
+2026-07-06,Bengaluru Central,Fatigue,33
+2026-07-06,Bengaluru Central,Cold or fever,34
+2026-07-06,Bengaluru Central,Digestive issues,22
+2026-07-06,Bengaluru Central,Sports injury,13
+2026-07-06,Bengaluru Central,Sleep-related concern,27
+2026-07-06,Kengeri,Headache,20
+2026-07-06,Kengeri,Fatigue,18
+2026-07-06,Kengeri,Cold or fever,19
+2026-07-06,Kengeri,Digestive issues,15
+2026-07-06,Kengeri,Sports injury,9
+2026-07-06,Kengeri,Sleep-related concern,15
+2026-07-06,Yeshwanthpur,Headache,6
+2026-07-06,Yeshwanthpur,Fatigue,4
+2026-07-06,Yeshwanthpur,Cold or fever,10
+2026-07-06,Yeshwanthpur,Digestive issues,2
+2026-07-06,Yeshwanthpur,Sports injury,4
+2026-07-06,Yeshwanthpur,Sleep-related concern,4
+2026-07-13,Bannerghatta,Headache,5
+2026-07-13,Bannerghatta,Fatigue,9
+2026-07-13,Bannerghatta,Cold or fever,5
+2026-07-13,Bannerghatta,Digestive issues,8
+2026-07-13,Bannerghatta,Sports injury,6
+2026-07-13,Bannerghatta,Sleep-related concern,6
+2026-07-13,Bengaluru Central,Headache,41
+2026-07-13,Bengaluru Central,Fatigue,24
+2026-07-13,Bengaluru Central,Cold or fever,30
+2026-07-13,Bengaluru Central,Digestive issues,20
+2026-07-13,Bengaluru Central,Sports injury,12
+2026-07-13,Bengaluru Central,Sleep-related concern,22
+2026-07-13,Kengeri,Headache,13
+2026-07-13,Kengeri,Fatigue,20
+2026-07-13,Kengeri,Cold or fever,16
+2026-07-13,Kengeri,Digestive issues,12
+2026-07-13,Kengeri,Sports injury,7
+2026-07-13,Kengeri,Sleep-related concern,16
+2026-07-13,Yeshwanthpur,Headache,7
+2026-07-13,Yeshwanthpur,Fatigue,0
+2026-07-13,Yeshwanthpur,Cold or fever,4
+2026-07-13,Yeshwanthpur,Digestive issues,4
+2026-07-13,Yeshwanthpur,Sports injury,4
+2026-07-13,Yeshwanthpur,Sleep-related concern,5
+2026-07-20,Bannerghatta,Headache,5
+2026-07-20,Bannerghatta,Fatigue,5
+2026-07-20,Bannerghatta,Cold or fever,12
+2026-07-20,Bannerghatta,Digestive issues,6
+2026-07-20,Bannerghatta,Sports injury,6
+2026-07-20,Bannerghatta,Sleep-related concern,8
+2026-07-20,Bengaluru Central,Headache,44
+2026-07-20,Bengaluru Central,Fatigue,22
+2026-07-20,Bengaluru Central,Cold or fever,35
+2026-07-20,Bengaluru Central,Digestive issues,24
+2026-07-20,Bengaluru Central,Sports injury,17
+2026-07-20,Bengaluru Central,Sleep-related concern,27
+2026-07-20,Kengeri,Headache,24
+2026-07-20,Kengeri,Fatigue,20
+2026-07-20,Kengeri,Cold or fever,18
+2026-07-20,Kengeri,Digestive issues,10
+2026-07-20,Kengeri,Sports injury,3
+2026-07-20,Kengeri,Sleep-related concern,11
+2026-07-20,Yeshwanthpur,Headache,4
+2026-07-20,Yeshwanthpur,Fatigue,1
+2026-07-20,Yeshwanthpur,Cold or fever,10
+2026-07-20,Yeshwanthpur,Digestive issues,2
+2026-07-20,Yeshwanthpur,Sports injury,1
+2026-07-20,Yeshwanthpur,Sleep-related concern,3
+2026-07-27,Bannerghatta,Headache,7
+2026-07-27,Bannerghatta,Fatigue,6
+2026-07-27,Bannerghatta,Cold or fever,4
+2026-07-27,Bannerghatta,Digestive issues,5
+2026-07-27,Bannerghatta,Sports injury,5
+2026-07-27,Bannerghatta,Sleep-related concern,4
+2026-07-27,Bengaluru Central,Headache,36
+2026-07-27,Bengaluru Central,Fatigue,32
+2026-07-27,Bengaluru Central,Cold or fever,30
+2026-07-27,Bengaluru Central,Digestive issues,22
+2026-07-27,Bengaluru Central,Sports injury,11
+2026-07-27,Bengaluru Central,Sleep-related concern,22
+2026-07-27,Kengeri,Headache,14
+2026-07-27,Kengeri,Fatigue,19
+2026-07-27,Kengeri,Cold or fever,21
+2026-07-27,Kengeri,Digestive issues,13
+2026-07-27,Kengeri,Sports injury,15
+2026-07-27,Kengeri,Sleep-related concern,15
+2026-07-27,Yeshwanthpur,Headache,1
+2026-07-27,Yeshwanthpur,Fatigue,3
+2026-07-27,Yeshwanthpur,Cold or fever,8
+2026-07-27,Yeshwanthpur,Digestive issues,3
+2026-07-27,Yeshwanthpur,Sports injury,6
+2026-07-27,Yeshwanthpur,Sleep-related concern,5
+2026-08-03,Bannerghatta,Headache,18
+2026-08-03,Bannerghatta,Fatigue,5
+2026-08-03,Bannerghatta,Cold or fever,13
+2026-08-03,Bannerghatta,Digestive issues,2
+2026-08-03,Bannerghatta,Sports injury,1
+2026-08-03,Bannerghatta,Sleep-related concern,6
+2026-08-03,Bengaluru Central,Headache,44
+2026-08-03,Bengaluru Central,Fatigue,29
+2026-08-03,Bengaluru Central,Cold or fever,30
+2026-08-03,Bengaluru Central,Digestive issues,28
+2026-08-03,Bengaluru Central,Sports injury,15
+2026-08-03,Bengaluru Central,Sleep-related concern,24
+2026-08-03,Kengeri,Headache,15
+2026-08-03,Kengeri,Fatigue,24
+2026-08-03,Kengeri,Cold or fever,18
+2026-08-03,Kengeri,Digestive issues,19
+2026-08-03,Kengeri,Sports injury,14
+2026-08-03,Kengeri,Sleep-related concern,14
+2026-08-03,Yeshwanthpur,Headache,7
+2026-08-03,Yeshwanthpur,Fatigue,8
+2026-08-03,Yeshwanthpur,Cold or fever,7
+2026-08-03,Yeshwanthpur,Digestive issues,4
+2026-08-03,Yeshwanthpur,Sports injury,2
+2026-08-03,Yeshwanthpur,Sleep-related concern,6
+2026-08-10,Bannerghatta,Headache,10
+2026-08-10,Bannerghatta,Fatigue,5
+2026-08-10,Bannerghatta,Cold or fever,9
+2026-08-10,Bannerghatta,Digestive issues,3
+2026-08-10,Bannerghatta,Sports injury,11
+2026-08-10,Bannerghatta,Sleep-related concern,6
+2026-08-10,Bengaluru Central,Headache,30
+2026-08-10,Bengaluru Central,Fatigue,36
+2026-08-10,Bengaluru Central,Cold or fever,26
+2026-08-10,Bengaluru Central,Digestive issues,24
+2026-08-10,Bengaluru Central,Sports injury,17
+2026-08-10,Bengaluru Central,Sleep-related concern,27
+2026-08-10,Kengeri,Headache,23
+2026-08-10,Kengeri,Fatigue,20
+2026-08-10,Kengeri,Cold or fever,17
+2026-08-10,Kengeri,Digestive issues,14
+2026-08-10,Kengeri,Sports injury,8
+2026-08-10,Kengeri,Sleep-related concern,11
+2026-08-10,Yeshwanthpur,Headache,7
+2026-08-10,Yeshwanthpur,Fatigue,5
+2026-08-10,Yeshwanthpur,Cold or fever,5
+2026-08-10,Yeshwanthpur,Digestive issues,1
+2026-08-10,Yeshwanthpur,Sports injury,3
+2026-08-10,Yeshwanthpur,Sleep-related concern,4
+2026-08-17,Bannerghatta,Headache,8
+2026-08-17,Bannerghatta,Fatigue,9
+2026-08-17,Bannerghatta,Cold or fever,7
+2026-08-17,Bannerghatta,Digestive issues,8
+2026-08-17,Bannerghatta,Sports injury,2
+2026-08-17,Bannerghatta,Sleep-related concern,5
+2026-08-17,Bengaluru Central,Headache,27
+2026-08-17,Bengaluru Central,Fatigue,34
+2026-08-17,Bengaluru Central,Cold or fever,40
+2026-08-17,Bengaluru Central,Digestive issues,22
+2026-08-17,Bengaluru Central,Sports injury,18
+2026-08-17,Bengaluru Central,Sleep-related concern,28
+2026-08-17,Kengeri,Headache,16
+2026-08-17,Kengeri,Fatigue,16
+2026-08-17,Kengeri,Cold or fever,26
+2026-08-17,Kengeri,Digestive issues,16
+2026-08-17,Kengeri,Sports injury,6
+2026-08-17,Kengeri,Sleep-related concern,16
+2026-08-17,Yeshwanthpur,Headache,4
+2026-08-17,Yeshwanthpur,Fatigue,6
+2026-08-17,Yeshwanthpur,Cold or fever,6
+2026-08-17,Yeshwanthpur,Digestive issues,6
+2026-08-17,Yeshwanthpur,Sports injury,3
+2026-08-17,Yeshwanthpur,Sleep-related concern,3
+2026-08-24,Bannerghatta,Headache,14
+2026-08-24,Bannerghatta,Fatigue,15
+2026-08-24,Bannerghatta,Cold or fever,7
+2026-08-24,Bannerghatta,Digestive issues,4
+2026-08-24,Bannerghatta,Sports injury,3
+2026-08-24,Bannerghatta,Sleep-related concern,5
+2026-08-24,Bengaluru Central,Headache,32
+2026-08-24,Bengaluru Central,Fatigue,29
+2026-08-24,Bengaluru Central,Cold or fever,38
+2026-08-24,Bengaluru Central,Digestive issues,17
+2026-08-24,Bengaluru Central,Sports injury,21
+2026-08-24,Bengaluru Central,Sleep-related concern,23
+2026-08-24,Kengeri,Headache,17
+2026-08-24,Kengeri,Fatigue,14
+2026-08-24,Kengeri,Cold or fever,17
+2026-08-24,Kengeri,Digestive issues,15
+2026-08-24,Kengeri,Sports injury,8
+2026-08-24,Kengeri,Sleep-related concern,14
+2026-08-24,Yeshwanthpur,Headache,9
+2026-08-24,Yeshwanthpur,Fatigue,11
+2026-08-24,Yeshwanthpur,Cold or fever,4
+2026-08-24,Yeshwanthpur,Digestive issues,3
+2026-08-24,Yeshwanthpur,Sports injury,7
+2026-08-24,Yeshwanthpur,Sleep-related concern,1
+2026-08-31,Bannerghatta,Headache,12
+2026-08-31,Bannerghatta,Fatigue,8
+2026-08-31,Bannerghatta,Cold or fever,5
+2026-08-31,Bannerghatta,Digestive issues,5
+2026-08-31,Bannerghatta,Sports injury,5
+2026-08-31,Bannerghatta,Sleep-related concern,7
+2026-08-31,Bengaluru Central,Headache,41
+2026-08-31,Bengaluru Central,Fatigue,43
+2026-08-31,Bengaluru Central,Cold or fever,28
+2026-08-31,Bengaluru Central,Digestive issues,20
+2026-08-31,Bengaluru Central,Sports injury,25
+2026-08-31,Bengaluru Central,Sleep-related concern,26
+2026-08-31,Kengeri,Headache,20
+2026-08-31,Kengeri,Fatigue,15
+2026-08-31,Kengeri,Cold or fever,14
+2026-08-31,Kengeri,Digestive issues,10
+2026-08-31,Kengeri,Sports injury,7
+2026-08-31,Kengeri,Sleep-related concern,21
+2026-08-31,Yeshwanthpur,Headache,3
+2026-08-31,Yeshwanthpur,Fatigue,6
+2026-08-31,Yeshwanthpur,Cold or fever,4
+2026-08-31,Yeshwanthpur,Digestive issues,1
+2026-08-31,Yeshwanthpur,Sports injury,3
+2026-08-31,Yeshwanthpur,Sleep-related concern,5
+2026-09-07,Bannerghatta,Headache,9
+2026-09-07,Bannerghatta,Fatigue,11
+2026-09-07,Bannerghatta,Cold or fever,11
+2026-09-07,Bannerghatta,Digestive issues,4
+2026-09-07,Bannerghatta,Sports injury,3
+2026-09-07,Bannerghatta,Sleep-related concern,5
+2026-09-07,Bengaluru Central,Headache,38
+2026-09-07,Bengaluru Central,Fatigue,38
+2026-09-07,Bengaluru Central,Cold or fever,34
+2026-09-07,Bengaluru Central,Digestive issues,20
+2026-09-07,Bengaluru Central,Sports injury,21
+2026-09-07,Bengaluru Central,Sleep-related concern,23
+2026-09-07,Kengeri,Headache,22
+2026-09-07,Kengeri,Fatigue,19
+2026-09-07,Kengeri,Cold or fever,19
+2026-09-07,Kengeri,Digestive issues,6
+2026-09-07,Kengeri,Sports injury,9
+2026-09-07,Kengeri,Sleep-related concern,7
+2026-09-07,Yeshwanthpur,Headache,5
+2026-09-07,Yeshwanthpur,Fatigue,7
+2026-09-07,Yeshwanthpur,Cold or fever,10
+2026-09-07,Yeshwanthpur,Digestive issues,3
+2026-09-07,Yeshwanthpur,Sports injury,2
+2026-09-07,Yeshwanthpur,Sleep-related concern,4
+2026-09-14,Bannerghatta,Headache,7
+2026-09-14,Bannerghatta,Fatigue,13
+2026-09-14,Bannerghatta,Cold or fever,8
+2026-09-14,Bannerghatta,Digestive issues,5
+2026-09-14,Bannerghatta,Sports injury,3
+2026-09-14,Bannerghatta,Sleep-related concern,9
+2026-09-14,Bengaluru Central,Headache,42
+2026-09-14,Bengaluru Central,Fatigue,28
+2026-09-14,Bengaluru Central,Cold or fever,36
+2026-09-14,Bengaluru Central,Digestive issues,14
+2026-09-14,Bengaluru Central,Sports injury,18
+2026-09-14,Bengaluru Central,Sleep-related concern,26
+2026-09-14,Kengeri,Headache,16
+2026-09-14,Kengeri,Fatigue,12
+2026-09-14,Kengeri,Cold or fever,24
+2026-09-14,Kengeri,Digestive issues,16
+2026-09-14,Kengeri,Sports injury,12
+2026-09-14,Kengeri,Sleep-related concern,18
+2026-09-14,Yeshwanthpur,Headache,8
+2026-09-14,Yeshwanthpur,Fatigue,10
+2026-09-14,Yeshwanthpur,Cold or fever,9
+2026-09-14,Yeshwanthpur,Digestive issues,5
+2026-09-14,Yeshwanthpur,Sports injury,4
+2026-09-14,Yeshwanthpur,Sleep-related concern,4
+2026-09-21,Bannerghatta,Headache,11
+2026-09-21,Bannerghatta,Fatigue,7
+2026-09-21,Bannerghatta,Cold or fever,16
+2026-09-21,Bannerghatta,Digestive issues,5
+2026-09-21,Bannerghatta,Sports injury,2
+2026-09-21,Bannerghatta,Sleep-related concern,8
+2026-09-21,Bengaluru Central,Headache,34
+2026-09-21,Bengaluru Central,Fatigue,35
+2026-09-21,Bengaluru Central,Cold or fever,31
+2026-09-21,Bengaluru Central,Digestive issues,21
+2026-09-21,Bengaluru Central,Sports injury,15
+2026-09-21,Bengaluru Central,Sleep-related concern,25
+2026-09-21,Kengeri,Headache,18
+2026-09-21,Kengeri,Fatigue,18
+2026-09-21,Kengeri,Cold or fever,23
+2026-09-21,Kengeri,Digestive issues,11
+2026-09-21,Kengeri,Sports injury,9
+2026-09-21,Kengeri,Sleep-related concern,12
+2026-09-21,Yeshwanthpur,Headache,2
+2026-09-21,Yeshwanthpur,Fatigue,5
+2026-09-21,Yeshwanthpur,Cold or fever,8
+2026-09-21,Yeshwanthpur,Digestive issues,3
+2026-09-21,Yeshwanthpur,Sports injury,2
+2026-09-21,Yeshwanthpur,Sleep-related concern,2
+2026-09-28,Bannerghatta,Headache,10
+2026-09-28,Bannerghatta,Fatigue,7
+2026-09-28,Bannerghatta,Cold or fever,10
+2026-09-28,Bannerghatta,Digestive issues,12
+2026-09-28,Bannerghatta,Sports injury,4
+2026-09-28,Bannerghatta,Sleep-related concern,10
+2026-09-28,Bengaluru Central,Headache,43
+2026-09-28,Bengaluru Central,Fatigue,30
+2026-09-28,Bengaluru Central,Cold or fever,45
+2026-09-28,Bengaluru Central,Digestive issues,31
+2026-09-28,Bengaluru Central,Sports injury,21
+2026-09-28,Bengaluru Central,Sleep-related concern,17
+2026-09-28,Kengeri,Headache,23
+2026-09-28,Kengeri,Fatigue,18
+2026-09-28,Kengeri,Cold or fever,16
+2026-09-28,Kengeri,Digestive issues,8
+2026-09-28,Kengeri,Sports injury,14
+2026-09-28,Kengeri,Sleep-related concern,14
+2026-09-28,Yeshwanthpur,Headache,5
+2026-09-28,Yeshwanthpur,Fatigue,7
+2026-09-28,Yeshwanthpur,Cold or fever,7
+2026-09-28,Yeshwanthpur,Digestive issues,1
+2026-09-28,Yeshwanthpur,Sports injury,0
+2026-09-28,Yeshwanthpur,Sleep-related concern,6
+2026-10-05,Bannerghatta,Headache,15
+2026-10-05,Bannerghatta,Fatigue,7
+2026-10-05,Bannerghatta,Cold or fever,10
+2026-10-05,Bannerghatta,Digestive issues,2
+2026-10-05,Bannerghatta,Sports injury,5
+2026-10-05,Bannerghatta,Sleep-related concern,8
+2026-10-05,Bengaluru Central,Headache,41
+2026-10-05,Bengaluru Central,Fatigue,30
+2026-10-05,Bengaluru Central,Cold or fever,28
+2026-10-05,Bengaluru Central,Digestive issues,21
+2026-10-05,Bengaluru Central,Sports injury,18
+2026-10-05,Bengaluru Central,Sleep-related concern,36
+2026-10-05,Kengeri,Headache,25
+2026-10-05,Kengeri,Fatigue,13
+2026-10-05,Kengeri,Cold or fever,16
+2026-10-05,Kengeri,Digestive issues,6
+2026-10-05,Kengeri,Sports injury,13
+2026-10-05,Kengeri,Sleep-related concern,16
+2026-10-05,Yeshwanthpur,Headache,5
+2026-10-05,Yeshwanthpur,Fatigue,2
+2026-10-05,Yeshwanthpur,Cold or fever,10
+2026-10-05,Yeshwanthpur,Digestive issues,5
+2026-10-05,Yeshwanthpur,Sports injury,1
+2026-10-05,Yeshwanthpur,Sleep-related concern,3
+2026-10-12,Bannerghatta,Headache,7
+2026-10-12,Bannerghatta,Fatigue,10
+2026-10-12,Bannerghatta,Cold or fever,13
+2026-10-12,Bannerghatta,Digestive issues,9
+2026-10-12,Bannerghatta,Sports injury,6
+2026-10-12,Bannerghatta,Sleep-related concern,9
+2026-10-12,Bengaluru Central,Headache,40
+2026-10-12,Bengaluru Central,Fatigue,31
+2026-10-12,Bengaluru Central,Cold or fever,37
+2026-10-12,Bengaluru Central,Digestive issues,25
+2026-10-12,Bengaluru Central,Sports injury,17
+2026-10-12,Bengaluru Central,Sleep-related concern,18
+2026-10-12,Kengeri,Headache,23
+2026-10-12,Kengeri,Fatigue,13
+2026-10-12,Kengeri,Cold or fever,22
+2026-10-12,Kengeri,Digestive issues,12
+2026-10-12,Kengeri,Sports injury,8
+2026-10-12,Kengeri,Sleep-related concern,12
+2026-10-12,Yeshwanthpur,Headache,3
+2026-10-12,Yeshwanthpur,Fatigue,5
+2026-10-12,Yeshwanthpur,Cold or fever,6
+2026-10-12,Yeshwanthpur,Digestive issues,8
+2026-10-12,Yeshwanthpur,Sports injury,1
+2026-10-12,Yeshwanthpur,Sleep-related concern,1
+2026-10-19,Bannerghatta,Headache,12
+2026-10-19,Bannerghatta,Fatigue,13
+2026-10-19,Bannerghatta,Cold or fever,12
+2026-10-19,Bannerghatta,Digestive issues,5
+2026-10-19,Bannerghatta,Sports injury,6
+2026-10-19,Bannerghatta,Sleep-related concern,8
+2026-10-19,Bengaluru Central,Headache,38
+2026-10-19,Bengaluru Central,Fatigue,36
+2026-10-19,Bengaluru Central,Cold or fever,39
+2026-10-19,Bengaluru Central,Digestive issues,32
+2026-10-19,Bengaluru Central,Sports injury,24
+2026-10-19,Bengaluru Central,Sleep-related concern,34
+2026-10-19,Kengeri,Headache,23
+2026-10-19,Kengeri,Fatigue,15
+2026-10-19,Kengeri,Cold or fever,23
+2026-10-19,Kengeri,Digestive issues,10
+2026-10-19,Kengeri,Sports injury,16
+2026-10-19,Kengeri,Sleep-related concern,27
+2026-10-19,Yeshwanthpur,Headache,12
+2026-10-19,Yeshwanthpur,Fatigue,6
+2026-10-19,Yeshwanthpur,Cold or fever,4
+2026-10-19,Yeshwanthpur,Digestive issues,6
+2026-10-19,Yeshwanthpur,Sports injury,3
+2026-10-19,Yeshwanthpur,Sleep-related concern,12
+2026-10-26,Bannerghatta,Headache,13
+2026-10-26,Bannerghatta,Fatigue,11
+2026-10-26,Bannerghatta,Cold or fever,12
+2026-10-26,Bannerghatta,Digestive issues,11
+2026-10-26,Bannerghatta,Sports injury,2
+2026-10-26,Bannerghatta,Sleep-related concern,10
+2026-10-26,Bengaluru Central,Headache,55
+2026-10-26,Bengaluru Central,Fatigue,41
+2026-10-26,Bengaluru Central,Cold or fever,50
+2026-10-26,Bengaluru Central,Digestive issues,37
+2026-10-26,Bengaluru Central,Sports injury,24
+2026-10-26,Bengaluru Central,Sleep-related concern,36
+2026-10-26,Kengeri,Headache,24
+2026-10-26,Kengeri,Fatigue,20
+2026-10-26,Kengeri,Cold or fever,29
+2026-10-26,Kengeri,Digestive issues,16
+2026-10-26,Kengeri,Sports injury,14
+2026-10-26,Kengeri,Sleep-related concern,12
+2026-10-26,Yeshwanthpur,Headache,6
+2026-10-26,Yeshwanthpur,Fatigue,10
+2026-10-26,Yeshwanthpur,Cold or fever,5
+2026-10-26,Yeshwanthpur,Digestive issues,5
+2026-10-26,Yeshwanthpur,Sports injury,4
+2026-10-26,Yeshwanthpur,Sleep-related concern,6
+2026-11-02,Bannerghatta,Headache,13
+2026-11-02,Bannerghatta,Fatigue,17
+2026-11-02,Bannerghatta,Cold or fever,16
+2026-11-02,Bannerghatta,Digestive issues,7
+2026-11-02,Bannerghatta,Sports injury,7
+2026-11-02,Bannerghatta,Sleep-related concern,12
+2026-11-02,Bengaluru Central,Headache,48
+2026-11-02,Bengaluru Central,Fatigue,57
+2026-11-02,Bengaluru Central,Cold or fever,48
+2026-11-02,Bengaluru Central,Digestive issues,32
+2026-11-02,Bengaluru Central,Sports injury,14
+2026-11-02,Bengaluru Central,Sleep-related concern,40
+2026-11-02,Kengeri,Headache,28
+2026-11-02,Kengeri,Fatigue,18
+2026-11-02,Kengeri,Cold or fever,25
+2026-11-02,Kengeri,Digestive issues,20
+2026-11-02,Kengeri,Sports injury,15
+2026-11-02,Kengeri,Sleep-related concern,28
+2026-11-02,Yeshwanthpur,Headache,15
+2026-11-02,Yeshwanthpur,Fatigue,6
+2026-11-02,Yeshwanthpur,Cold or fever,8
+2026-11-02,Yeshwanthpur,Digestive issues,4
+2026-11-02,Yeshwanthpur,Sports injury,2
+2026-11-02,Yeshwanthpur,Sleep-related concern,7
+2026-11-09,Bannerghatta,Headache,16
+2026-11-09,Bannerghatta,Fatigue,12
+2026-11-09,Bannerghatta,Cold or fever,12
+2026-11-09,Bannerghatta,Digestive issues,13
+2026-11-09,Bannerghatta,Sports injury,6
+2026-11-09,Bannerghatta,Sleep-related concern,10
+2026-11-09,Bengaluru Central,Headache,44
+2026-11-09,Bengaluru Central,Fatigue,51
+2026-11-09,Bengaluru Central,Cold or fever,39
+2026-11-09,Bengaluru Central,Digestive issues,29
+2026-11-09,Bengaluru Central,Sports injury,20
+2026-11-09,Bengaluru Central,Sleep-related concern,38
+2026-11-09,Kengeri,Headache,19
+2026-11-09,Kengeri,Fatigue,38
+2026-11-09,Kengeri,Cold or fever,28
+2026-11-09,Kengeri,Digestive issues,18
+2026-11-09,Kengeri,Sports injury,14
+2026-11-09,Kengeri,Sleep-related concern,19
+2026-11-09,Yeshwanthpur,Headache,3
+2026-11-09,Yeshwanthpur,Fatigue,10
+2026-11-09,Yeshwanthpur,Cold or fever,6
+2026-11-09,Yeshwanthpur,Digestive issues,5
+2026-11-09,Yeshwanthpur,Sports injury,3
+2026-11-09,Yeshwanthpur,Sleep-related concern,7
+2026-11-16,Bannerghatta,Headache,12
+2026-11-16,Bannerghatta,Fatigue,10
+2026-11-16,Bannerghatta,Cold or fever,12
+2026-11-16,Bannerghatta,Digestive issues,6
+2026-11-16,Bannerghatta,Sports injury,4
+2026-11-16,Bannerghatta,Sleep-related concern,8
+2026-11-16,Bengaluru Central,Headache,51
+2026-11-16,Bengaluru Central,Fatigue,46
+2026-11-16,Bengaluru Central,Cold or fever,31
+2026-11-16,Bengaluru Central,Digestive issues,32
+2026-11-16,Bengaluru Central,Sports injury,27
+2026-11-16,Bengaluru Central,Sleep-related concern,32
+2026-11-16,Kengeri,Headache,21
+2026-11-16,Kengeri,Fatigue,24
+2026-11-16,Kengeri,Cold or fever,29
+2026-11-16,Kengeri,Digestive issues,12
+2026-11-16,Kengeri,Sports injury,11
+2026-11-16,Kengeri,Sleep-related concern,20
+2026-11-16,Yeshwanthpur,Headache,6
+2026-11-16,Yeshwanthpur,Fatigue,5
+2026-11-16,Yeshwanthpur,Cold or fever,1
+2026-11-16,Yeshwanthpur,Digestive issues,5
+2026-11-16,Yeshwanthpur,Sports injury,3
+2026-11-16,Yeshwanthpur,Sleep-related concern,7
+2026-11-23,Bannerghatta,Headache,9
+2026-11-23,Bannerghatta,Fatigue,15
+2026-11-23,Bannerghatta,Cold or fever,13
+2026-11-23,Bannerghatta,Digestive issues,5
+2026-11-23,Bannerghatta,Sports injury,6
+2026-11-23,Bannerghatta,Sleep-related concern,7
+2026-11-23,Bengaluru Central,Headache,49
+2026-11-23,Bengaluru Central,Fatigue,60
+2026-11-23,Bengaluru Central,Cold or fever,45
+2026-11-23,Bengaluru Central,Digestive issues,36
+2026-11-23,Bengaluru Central,Sports injury,24
+2026-11-23,Bengaluru Central,Sleep-related concern,50
+2026-11-23,Kengeri,Headache,24
+2026-11-23,Kengeri,Fatigue,18
+2026-11-23,Kengeri,Cold or fever,21
+2026-11-23,Kengeri,Digestive issues,21
+2026-11-23,Kengeri,Sports injury,8
+2026-11-23,Kengeri,Sleep-related concern,13
+2026-11-23,Yeshwanthpur,Headache,7
+2026-11-23,Yeshwanthpur,Fatigue,6
+2026-11-23,Yeshwanthpur,Cold or fever,11
+2026-11-23,Yeshwanthpur,Digestive issues,3
+2026-11-23,Yeshwanthpur,Sports injury,4
+2026-11-23,Yeshwanthpur,Sleep-related concern,8

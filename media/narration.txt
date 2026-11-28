@@ -1,0 +1,17 @@
+Welcome to the Student Health and Wellbeing Monitoring Dashboard for Christ University. It shows patterns for groups of students, such as departments, programmes, academic years and residence. It never shows names or personal details of any individual student. The data in this version is simulated sample data.
+
+On the left are the filters. Choose a campus, school, department, programme level and programme, academic year, semester, residence, period and period type, and pick a focus metric such as sleep, stress, mood, physical activity or wellbeing. Every card, chart and table updates at once, and the reset button brings everything back.
+
+The Overall Overview tab begins with eight key indicator cards: total students monitored, the overall wellbeing index, average sleep, average stress, the share of high stress students, health centre visits, counselling sessions and physical activity. Below them, the weekly trend can be shown as a line or an area chart, with a date range and a smoothing slider. Next to it is a donut chart of stress levels, followed by a department comparison. All averages are weighted by the number of students in each group.
+
+The Health and Lifestyle tab looks at sleep, steps, screen time, water intake and exercise. You can switch between a histogram and a violin plot to see how values are spread, and two bubble charts show how habits such as sleep and screen time relate to stress and mood.
+
+The Mental Wellbeing tab tracks stress, anxiety and mood. You can follow weekly changes, see a stacked area chart of low, moderate and high stress, compare the academic years with a violin plot, and see how exams change stress with a box plot.
+
+The Department Comparison tab lets you choose departments with tags and rank groups by department, programme, campus, year or residence. It adds summary metrics, a radar chart of each department's profile, a treemap of students and wellbeing, risk levels, and a heatmap of stress over time.
+
+The Health Services tab covers health centre visits by campus and department, the most common health complaints, facility usage, counselling sessions by issue, and how long students wait for counselling.
+
+The Insights and Data tab writes out the main observations from the data you have filtered, shows a correlation heatmap, and lets you view the filtered table and export it as a C S V or J S O N file.
+
+Finally, the Guide and Assistant tab holds this video and audio guide, and a chat box where you can ask simple questions about the filtered data. Thank you for watching.
